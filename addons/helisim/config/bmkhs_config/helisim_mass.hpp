@@ -19,8 +19,6 @@
     fwdCgLimit          = 0.967;    //m, FS 96.8 in
     aftCgLimit          = 0.787;    //m, FS 103.9 in
     comCorrection[]     = {0.000, 0.000, 1.674};   //z: the SOG model's CoM height, from seats.sqf
-    //Casual mode center of mass
-    casualModeCom[]     = {0.000, 0.810, 0.975};
 
 /////////////////////////////////////////////////////////////////////////////////////////////
 // Indexed mass items ///////////////////////////////////////////////////////////////////////

@@ -34,10 +34,6 @@
 //
 //  coneAngle    - deg at full collective. Coning lifts the tips, so the thrust position
 //                 moves inboard and the disc carries a vertical arm.
-//  flapBackRollMax / flapBackPitchMax - deg at an advance ratio of 1.0. The advancing blade
-//                 lifts more than the retreating one, so the disc tilts as speed builds.
-//                 Applied as blade flap, which moves both the thrust position and its
-//                 direction - it is NOT also applied to the lift coefficient.
 //  rollLiftCoef / pitchLiftCoef - the cyclic lift coefficient, independent of the
 //                 collective's. This is what makes the fore/aft and left/right blades carry
 //                 different lift, so the pitch and roll moments come out of real forces at
@@ -54,6 +50,8 @@
 
     numSimpleRotors = 2;
     //Rotor limits, Nr - {normal low, normal high, high rotor, maximum}; below and above normal is transient.
+    //Gross mass the main rotor tables were fitted at - 2,200 lb. Core adjusts lift for weight from it.
+    fitGrossMass = 998; //kg
     nrLimits[] = {0.98, 1.02, 1.05, 1.10};
     class SimpleRotors {
         class SimpleRotor01 {
@@ -79,8 +77,6 @@
             rollFlapMax      =   7.0;
 
             coneAngle        = 12.0;  //deg at full collective
-            flapBackRollMax  = 15.0;  //deg per unit advance ratio
-            flapBackPitchMax =  9.0;  //deg per unit advance ratio
             rollLiftCoef     = 0.238;   //0.166 x 1.3 x 1.1 - flight tests 2026-10-27
             pitchLiftCoef    = 0.451;   //0.315 x 1.3 x 1.1 - flight tests 2026-10-27
             gndEffValue      = 1.225;
@@ -135,8 +131,6 @@
             rollFlapMax      = 0.0;
 
             coneAngle        = 0.0;
-            flapBackRollMax  = 0.0;
-            flapBackPitchMax = 0.0;
             rollLiftCoef     = 0.0;
             pitchLiftCoef    = 0.0;
             gndEffValue      = 1.0;

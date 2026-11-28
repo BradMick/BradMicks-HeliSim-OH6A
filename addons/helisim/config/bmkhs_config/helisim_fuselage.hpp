@@ -13,7 +13,9 @@
 
     fmPlacement[]   = {0, -1.500, 0.000, 0.000, 0.200, -2.700, 0.000};
     fuselageAirfoil = "NACA 0012";
-    //Front drag 0.278 flat (tail moved 2026-10-27): rotortables.py --cruise-pitch -6, 115 kt (max range) trims 6 deg nose low.
+    //Front drag 0.278 at 0 ft (tail moved 2026-10-27): rotortables.py --cruise-pitch -6, 115 kt (max range) trims 6 deg nose low.
+    //The rows above 0 ft are that value raised as the AH-64D's fitted rows rise over its own 0 ft row
+    //(+20.4, +27.4, +37.5, +53.3 %) - a stand-in until they are solved against the -10's max range chart.
 
     class FuselagePanels {
         class FuselagePanel01 {
@@ -69,10 +71,10 @@
             facing = "forward";
             dragCoefTable[] = {
                  {   0, 0.278}
-                ,{2000, 0.278}
-                ,{4000, 0.278}
-                ,{6000, 0.278}
-                ,{8000, 0.278}
+                ,{2000, 0.335}
+                ,{4000, 0.354}
+                ,{6000, 0.382}
+                ,{8000, 0.426}
             };
             panels[] = {
                  {{ 0.260, 0.996, 2.519},{-0.260, 0.996, 2.519},{-0.260, 0.989, 2.279},{ 0.260, 0.989, 2.279}}

@@ -3,7 +3,7 @@
 Where the pack is, what is settled, and what is next. Updated after every task.
 
 Started 2026-10-26 on HeliSim Core 1.4.0.0. Built from the Bo 105 pack (`E:\bmkhs_bo105`,
-`f514bc9`), following Core's `docs/AIRCRAFT_GUIDE.md`. On GitHub, `BradMick/BradMicks-HeliSim-OH6A`; needs HeliSim Core 1.4.3.0.
+`f514bc9`), following Core's `docs/AIRCRAFT_GUIDE.md`. On GitHub, `BradMick/BradMicks-HeliSim-OH6A`; needs HeliSim Core 1.6.0.0.
 
 ## Where it is
 
@@ -11,6 +11,29 @@ Started 2026-10-26 on HeliSim Core 1.4.0.0. Built from the Bo 105 pack (`E:\bmkh
 |---|---|---|
 | 1 | Pack scaffold from the Bo 105, renamed, Bo 105 values as `TODO(OH6A)` placeholders | **Done** - `hemtt check` clean |
 | 2 | Fuselage and wings generated from the OH-6A's `fm.p3d` | **Done** - `hemtt check` clean; not yet seen in game |
+
+## HeliSim Core 1.6.0.0 (2026-11-28)
+
+Brought up to what Core 1.6.0.0 reads. `hemtt check` clean; not yet flown on 1.6.
+
+- Added: `pidRateCommandPitch[]` / `Roll[]` / `Yaw[]`, the AH-64D's values (Core's keyboard and mouse
+  rate command needs them in every pack); `fitGrossMass = 998` (2,200 lb, the fit record's weight).
+- Removed, no longer read by Core: `autoAttRollLimit`, `pidAutoAttPitch[]`, `pidAutoAttRoll[]`,
+  `casualModeCom[]`, and `flapBackRollMax` / `flapBackPitchMax` on both rotors (unread since Core
+  1.4.0.0, which works flap back out from the rotor).
+- The rotor tables were not refitted: on Core 1.6.0.0's rig they still give the fit record's
+  torque at every speed from 20 to 160 kt (2,200 lb, sea level, 15 C).
+- No `class Wheels` (skids), so none of the taxi rows or `cyclicFade[]` apply.
+
+Open:
+- The front fuselage drag's rows above 0 ft are a stand-in: 0.278 raised as the AH-64D's fitted rows
+  rise over its own 0 ft row (+20.4, +27.4, +37.5, +53.3 % at 2,000 to 8,000 ft) = 0.335, 0.354,
+  0.382, 0.426. On Core's rig at 2,200 lb and 20 C, speed at the sea level max range torque (55%)
+  is 115.0 / 112.5 / 111.3 / 109.1 / 102.3 kt at 0 / 2,000 / 4,000 / 6,000 / 8,000 ft (flat it was
+  115.0 / 114.5 / 113.8 / 111.6 / 110.2). They still want solving against the -10's max range
+  chart with Core's `drag_trim.py`; the chart's speed and torque by FAT and altitude are needed.
+- `pidAutoPedalHdg[]` and `pidAutoPedalNtt[]` still carry 30.0 and 18.75 as their fourth number,
+  from before it meant the most the integral can push. The AH-64D uses 0.15.
 
 ## Aerosurfaces (task 2)
 
