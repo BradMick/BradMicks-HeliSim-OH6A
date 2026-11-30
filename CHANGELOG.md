@@ -13,6 +13,7 @@ Needs BradMick's HeliSim 1.6.0.0.
   `pidAutoAttRoll[]` and `casualModeCom[]`, and from both rotors `flapBackRollMax` and
   `flapBackPitchMax` - HeliSim has worked the disc's flap back out from the rotor itself since
   1.4.0.0.
+- `autoAttLevelPitch` is now `autoTaxiPitchFloor`, the name HeliSim 1.6 reads it by.
 
 ### Rotor
 - **Torque follows gross weight and the air's density.** `fitGrossMass` is declared, 998 kg, the
