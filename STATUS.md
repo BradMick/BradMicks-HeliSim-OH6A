@@ -3,7 +3,7 @@
 Where the pack is, what is settled, and what is next. Updated after every task.
 
 Started 2026-10-26 on HeliSim Core 1.4.0.0. Built from the Bo 105 pack (`E:\bmkhs_bo105`,
-`f514bc9`), following Core's `docs/AIRCRAFT_GUIDE.md`. On GitHub, `BradMick/BradMicks-HeliSim-OH6A`; needs HeliSim Core 1.6.0.0.
+`f514bc9`), following Core's `docs/AIRCRAFT_GUIDE.md`. On GitHub, `BradMick/BradMicks-HeliSim-OH6A`; needs HeliSim Core 1.6.1.0.
 
 ## Where it is
 
@@ -11,6 +11,20 @@ Started 2026-10-26 on HeliSim Core 1.4.0.0. Built from the Bo 105 pack (`E:\bmkh
 |---|---|---|
 | 1 | Pack scaffold from the Bo 105, renamed, Bo 105 values as `TODO(OH6A)` placeholders | **Done** - `hemtt check` clean |
 | 2 | Fuselage and wings generated from the OH-6A's `fm.p3d` | **Done** - `hemtt check` clean; not yet seen in game |
+
+## HeliSim Core 1.6.1.0, Core's rigid body (2026-12-14)
+
+Fitting the whole aircraft by Core's `docs/AIRCRAFT_GUIDE.md`; record in Core's
+`python/dev/fits/oh6a.txt`, targets in `python/dev/fits/oh6a_targets.txt` (NASA CR-3144 at 2,200 lb).
+- `useCoreRigidBody = 1`; inertia from CR-3144 (CHANGELOG).
+- The main rotor on fm.p3d's points (Aerosurfaces, below), shaft 3 deg forward.
+- Compressor map regenerated with `--smooth`; `fuelIdle` 0.531.
+- Steps 2-4 (cyclic 0.0287 / 0.0458, main rotor tables, side force) kept as the starting point.
+- Centre of mass read in game (923.12 kg, no fuel) and trimmed to 998 kg with 74.88 kg of fuel by
+  Core's own sum: 0.054 0.984 -0.691.
+- Flown 2026-12-14 (build 9:53:42, Core 1.6.1.0). The user: "the tail rotor is definitely
+  overpowered and very, very broken". The tail rows and the loop gains are still the old ones.
+- Open: steps 1 to 10 of the fit, from step 1 again on the game's centre of mass.
 
 ## HeliSim Core 1.6.0.0 (2026-11-28)
 
@@ -39,8 +53,9 @@ Open:
 
 Generated 2026-10-26 by Core's `fm_generateAeroSurfacePoints.py`, then placed from the in-game
 nudge with `--add`: pitch -1.500, forward 0.200, down -2.700 (turn, roll, yaw, right 0). The same
-nudge set the rotor hubs - main `pivot[]` {0, 0.860, -0.280}, tail {-0.850, -4.177, -0.675} -
-and `comCorrection[]` {0, -1.550, 1.674}.
+nudge set the rotor hubs - main `pivot[]` {0, 0.860, -0.280} until 2026-12-14, tail
+{-0.850, -4.177, -0.675}. The main rotor is now on fm.p3d's points, placed, less
+`boundingCenter`: `pivot[]` {-0.003, 0.886, -0.031}, `rotation[]` {-4.50, 0, 0}, `mastLength` 0.35.
 
 | Surface | Facing | Quads |
 |---|---|---|
@@ -53,7 +68,9 @@ and `comCorrection[]` {0, -1.550, 1.674}.
 fm.p3d's stray point in `fuselageTop01` is fixed, but the 2026-10-27 save has the selection back
 as `horizontalStab` - regenerated from a scratch copy with it renamed. **Rename it to
 `horizontalStabilizer` in Object Builder.** That save also added point-only references
-(`refDatum`, CG limits, rotor masts and pivots), which the generator skips.
+(`refDatum`, CG limits, rotor masts and pivots), which the generator skips. Its 31 animation
+frames (stale copies of the points, the tail surfaces as before the in-game nudge) were removed
+2026-12-14.
 
 Datum and CG limits (2026-10-27) from fm.p3d's `refDatum`, `fwdCgLimit`, `aftCgLimit`, put through
 the fm placement (midpoint of each line): `fsDatum` 3.426, `fwdCgLimit` 0.967 (FS 96.8 in),

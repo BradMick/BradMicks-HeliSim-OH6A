@@ -11,6 +11,9 @@ class BMKHS_HeliSim {
     //How many engines. No hitpoints are declared, so this is where the count comes from.
     numEngines = 1;
 
+    //Core's rigid body flies the aircraft: inertia in helisim_mass.hpp.
+    useCoreRigidBody = 1;
+
     #include "bmkhs_config\helisim_airfoils.hpp"
     #include "bmkhs_config\helisim_engine.hpp"
     #include "bmkhs_config\helisim_flightControls.hpp"

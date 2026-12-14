@@ -19,6 +19,11 @@
     fwdCgLimit          = 0.967;    //m, FS 96.8 in
     aftCgLimit          = 0.787;    //m, FS 103.9 in
     comCorrection[]     = {0.000, 0.000, 1.674};   //z: the SOG model's CoM height, from seats.sqf
+    //Inertia tensor about the center of mass, model space, kg m2: inertia[] {pitch, roll, yaw},
+    //inertiaProducts[] {xy, xz, yz}. Read with useCoreRigidBody. NASA CR-3144 Fig. II-3b, 998 kg:
+    //Ix 415, Iy 1186, Iz 934, Ixz 127 in its FRL axes, turned 1.5 deg into the model frame (fm.p3d's placement).
+    inertia[]           = {1186, 422, 927};
+    inertiaProducts[]   = {0, 0, 140};
 
 /////////////////////////////////////////////////////////////////////////////////////////////
 // Indexed mass items ///////////////////////////////////////////////////////////////////////
