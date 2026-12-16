@@ -80,7 +80,7 @@
             coneAngle        = 3.7;   //deg at full collective: 2.5 in the hover, CR-3144 Table II-1 (PDF p34) blade inertia 63.49 kg m2
             gndEffValue      = 1.225;
             reacTqScalar     = 1.00;
-            autoTorque       = 0.0307;    //per fpm of descent - the user's value, 2026-12-16
+            autoTorque       = 0.0399;    //per fpm of descent - the user's value, 2026-12-16. Not flown.
 
             //Rows are the stick, + forward and + left; the blades' lift changes by the stick times the cell.
             //ratefit.py --targets python/dev/fits/oh6a_targets.txt --wings-level-from 200, 2026-12-15: 80 deg/s pitch and 100

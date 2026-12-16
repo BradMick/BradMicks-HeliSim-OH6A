@@ -14,7 +14,11 @@ Started 2026-10-26 on HeliSim Core 1.4.0.0. Built from the Bo 105 pack (`E:\bmkh
 
 ## HeliSim Core 1.6.2.0, Core's rigid body (2026-12-15) - FLOWN, AND GOOD
 
-**Core and pack 2026-12-16 06:19: pedal taps, and the feet on the skids. FLOWN 06:24, GOOD** (record: `oh6a.txt`,
+**Changed since, the pack only, COMMITTED, NOT FLOWN:** the main rotor's `autoTorque` 0.0307 -> 0.0399, the user's 30% (record: `oh6a.txt`,
+"AFTER THE FLIGHT" 26). Core stays as flown.
+- **To fly:** collective down from height. The rotor reached 104.1% on 0.0307 and the pack's high mark is 105%, so it may pass it.
+
+**Core and pack 2026-12-16 06:19: pedal taps, and the feet on the skids. FLOWN 06:24, GOOD, COMMITTED** (record: `oh6a.txt`,
 "AFTER THE FLIGHT" 25). Fly both together: the old pack on this Core logs a missing `autoPedalLiftoff` and lifts off at neutral.
 
 | With auto pedal on | 05:50 build | This build |
@@ -30,7 +34,7 @@ Started 2026-10-26 on HeliSim Core 1.4.0.0. Built from the Bo 105 pack (`E:\bmkh
   changed: the heading row is the one flown at 05:50.
 - **The flight** (`Arma3_x64_2026-12-16_06-24-08.rpt`, 236 s, 1,089 kg). The user: "everything else is perfect", and 30% more auto torque.
   Two minutes on the skids at neutral; off them the nose drifted 3 deg right, 2.9 deg/s at most. Each tap 1 deg. Keys held 1.4 s left
-  and 2.2 s right: 42 and 55 deg/s. Collective down at 61 to 29 kt: the rotor 99 to 104%, to 3,970 fpm down.
+  and 2.2 s right: 42 and 55 deg/s. Collective down at 61 to 28 kt, power back on near 200 ft: the rotor 99 to 104%, to 3,970 fpm down.
 - **Not flown:** the HOTAS to the keys in the hover.
 - **Not cured:** a right key held 4 s reaches 56. Past the hover a held key gives 16 to 42 for 45, and on the bench a right key from the
   60 kt trim comes back 45 deg on release. Slowing into the hover Core takes the heading even if the nose is turning, and the
