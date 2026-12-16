@@ -3,7 +3,7 @@
 Where the pack is, what is settled, and what is next. Updated after every task.
 
 Started 2026-10-26 on HeliSim Core 1.4.0.0. Built from the Bo 105 pack (`E:\bmkhs_bo105`,
-`f514bc9`), following Core's `docs/AIRCRAFT_GUIDE.md`. On GitHub, `BradMick/BradMicks-HeliSim-OH6A`; needs HeliSim Core 1.6.1.0.
+`f514bc9`), following Core's `docs/AIRCRAFT_GUIDE.md`. On GitHub, `BradMick/BradMicks-HeliSim-OH6A`; needs HeliSim Core 1.6.2.0, not released yet.
 
 ## Where it is
 
@@ -12,19 +12,253 @@ Started 2026-10-26 on HeliSim Core 1.4.0.0. Built from the Bo 105 pack (`E:\bmkh
 | 1 | Pack scaffold from the Bo 105, renamed, Bo 105 values as `TODO(OH6A)` placeholders | **Done** - `hemtt check` clean |
 | 2 | Fuselage and wings generated from the OH-6A's `fm.p3d` | **Done** - `hemtt check` clean; not yet seen in game |
 
-## HeliSim Core 1.6.1.0, Core's rigid body (2026-12-14)
+## HeliSim Core 1.6.2.0, Core's rigid body (2026-12-15) - FLOWN, AND GOOD
 
-Fitting the whole aircraft by Core's `docs/AIRCRAFT_GUIDE.md`; record in Core's
-`python/dev/fits/oh6a.txt`, targets in `python/dev/fits/oh6a_targets.txt` (NASA CR-3144 at 2,200 lb).
-- `useCoreRigidBody = 1`; inertia from CR-3144 (CHANGELOG).
-- The main rotor on fm.p3d's points (Aerosurfaces, below), shaft 3 deg forward.
+**The build to fly now, Core and pack, 21:10, FLOWN 21:11** (record: `oh6a.txt`, "AFTER THE FLIGHT" 18 and 19). The user: "i
+think we're more or less there". Two autos from 101 and 83 kt with the collective on the floor, the nose up on the stick, no snap.
+- **Found in it:** auto pedal swings the nose in the hover, stop to stop and to 139 deg/s, with no key pressed. Its hover row is
+  still the Bo 105's.
+- **Changed, pack only:** both cyclic tables, fitted by airspeed on the new damping. On the rig full stick gives 80 pitch and
+  100 roll each way under power, 0 to 130 kt; forward in the hover gives 94.
+- **Collective down, full aft on the rig:** 83 / 63 / 37 deg/s at 70 / 100 / 130 kt, where the 20:54 build gave 48 / 20 / 16.
+- **Watch:** collective down, forward is 120 to 144 and roll 199 to 240. The 73 kt decel on its old stick peaks at 49 deg/s, 31
+  on the 20:54 build. Torque runs high past 110 kt, 87 for 71 at 130.
+- **Still to do:** the main rotor tables on this cyclic, then the tail, then the cyclic again; auto pedal's hover row.
+
+**The build before it, Core and pack, 20:54, FLOWN 20:55** (record: `oh6a.txt`, "AFTER THE FLIGHT" 17 and 18). The user: "flies better, still no
+authority, needs retuning for even respones". Collective down at 100 to 125 kt, full aft only balanced the stabilizer.
+- **Changed, Core only:** the rotor's pitch and roll damping grows with the lift a descent gives it, so a decel with the
+  collective down does not run away. The pack is the 20:14 one, 0.0429 / 0.0420 in every cell.
+- **On the rig:** the 73 kt snap flown again peaks at 31 deg/s nose up, flown 81. The 17:05 descent brings the nose up at 19 to
+  24 deg/s in the first second, where the flight had about -2; full aft held for 3 s still goes past the vertical.
+
+**The build before it, Core and pack, 20:06, FLOWN 20:14** (record: `oh6a.txt`, "AFTER THE FLIGHT" 15 and 16). Fly both
+together; either one with an older build of the other reads the cyclic wrong.
+- **The flight's log:** collective down at 100 kt, three-quarter aft just held the nose. Collective on the floor at 73 kt, 0.76
+  aft did little for a second, then the nose ran from -6 to +53 deg in 2 s. Pitch under power is quick at 43 to 70 kt.
+- **Why:** the 16:36 build, flown 17:05, had no nose up with the collective down. The user: "everything is great, except i
+  have zero control authority in an auto".
+- **Changed:** Core's original cyclic formula is back (the stick times its coefficient, on top of whatever the collective
+  gives), and `pitchLiftCoefTable[]` / `rollLiftCoefTable[]` hold the user's 0.0429 / 0.0420 at every stick and airspeed.
+  The user proved those in autorotations on 2026-12-14, on the airframe of that day. The rotor's added damping is out.
+- **On the rig:** the 17:05 descent flown again brings the nose up at 19 to 28 deg/s in the first 0.8 s, where the flight
+  had about -2. Held full aft it flips after about 1.2 s. Full stick in the hover: 189 forward / 104 aft, 138 left / 185
+  right, for 80 and 100.
+- **Still to do:** the airspeed fit from those numbers, then every table after the cyclic. The keyboard rows are still sized
+  for 80 and 100, so keyboard pitch and roll may be too strong.
+
+**The flight, 15:24, on the pack's 15:19 build and Core's 15:21** (`Arma3_x64_2026-12-15_15-22-21.rpt`, 1,089 kg). The
+user: "a perfectly, absolutely pleasant to fly helicopter", "auto pedal needs work sure, and the keyboard gains could use
+some tweaking". 410 s, to 127.7 kt, 88 deg of bank, climbs and descents past 3,000 fpm, no script errors. On seven steady
+stretches the rig's torque is 0.7 to 1.4 points over the flight's.
+
+**Next, from that log** (record: `oh6a.txt`, "AFTER THE FLIGHT" 11):
+- **Auto pedal fights the turn.** `pidAutoPedalAero[]`'s third value, 0.1, is the Bo 105's. On Core's rigid body it is pedal
+  per deg/s of yaw rate, so a turn at 8 deg/s of yaw puts in 0.8 of pedal against it. 280 to 301 s: 0.97 right in a left
+  turn, then the left stop for 4 s in a right one, with 5 to 9 deg of sideslip.
+  **Row changed, never flown, and replaced since (the whole fit again, below):** `{0.3, 0.25, 0.1, 0.2}` ->
+  `{0.3, 0.05, 0.03, 0.4}`, picked with Core's `loopbench.py` on this log's own turns, on the old tail (the user: "use the
+  bench tool"; record 12). On the bench:
+
+  | | Flown row | New row |
+  |---|---|---|
+  | Left turn: sideslip / most pedal | 10.1 deg / 0.87 | 6.8 deg / 0.35 |
+  | Right turn: most left pedal | 1.00, the stop | 0.07 |
+  | Level at 52 / 100 / 130 kt, sideslip after a minute | 4.7 / 1.9 / 1.0 deg | 0.5 / 0.3 / 0.4 deg |
+  | Collective dropped at 112 kt: sideslip after 12 s | 7.4 deg | 9.7 deg, still rising |
+
+  It holds the pedal and damps the yaw; it does not center the ball, which the pedal barely moves on this aircraft. After
+  dropping the collective the pilot has to add right pedal. No row tried won everywhere; this one is for the turns.
+- **Not enough pedal at speed** (found by the user, 2026-12-15). As flown, full left pedal at 100 kt makes 2.7 kNm, the real
+  aircraft 6.3 to 7.6; right 1.75 against 3.1 to 3.7. From 60 kt no pedal centers the ball. `tailfit.py` gave every
+  airspeed the hover's push, and the nose is nearly twice as stiff as NASA's (`oh6a.txt`, "AFTER THE FLIGHT" 13).
+- **The whole fit again, BUILT 16:36, FLOWN 17:05: no nose up with the collective down. Its cyclic is replaced (above)** (the user: "re do the entire process, from step 1 again"; "100, 80, 60/30 /
+  refit and rebuild, get me flying"; record 14). It flies on Core's 15:21 build.
+  - Changed: the fins' lift for their short span, 0.840 -> 0.575 and 0.883 -> 0.505; every rotor table; the keyboard
+    rows; auto pedal's forward row again, now `{0.15, 0.025, 0.015, 0.4}`.
+
+  | Full control, 0 to 130 kt | Flown 15:24 | 16:36 build | Target |
+  |---|---|---|---|
+  | Pitch, deg/s | 120 | 78 to 84 | 80 |
+  | Roll | 120 | 100 | 100 |
+  | Pedals past the hover | about 20 left and 13 right at 100 kt, by hand | 60, at 30 kt right 53 | 60 |
+  | Half pedal past the hover | not measured | 32 to 37, right 21 to 23 at 20 to 40 kt | 30 |
+  | Pedals in the hover | 99 | 99 | left alone |
+
+  - The ball can be centered from 20 to 110 kt (was 50), at 11 to 15 deg of crab from 50 kt up. Not at 120 or 130.
+  - Auto pedal damps the yaw and keeps the crab small; it does not center the ball, and it does not catch a dropped
+    collective. Which of the two it should do is the user's call.
+  - The hover stick trims 0.245 aft (was 0.138). The nose is 1.2 deg higher at 130 kt.
+  - 120 and 60 deg/s are kept for modern aircraft (the user; Core's `AIRCRAFT_GUIDE.md`, "Rates by type of aircraft").
+- **Keyboard roll goes to the stick's stop.** Core asks 15 deg/s only for a key press's first 0.15 s, then 120, and full stick
+  now gives 100. Presses longer than that peaked at 78, 51 and 36 deg/s in the flight. The gains are not the cause; the choice
+  is the user's (`oh6a.txt`, OPEN 2). Pitch was close: 59 for the 60 a held key asks.
+- The hover and nose-to-tail auto pedal rows were hardly flown: auto pedal was off in the hover.
+
+**The flight before, 07:15 on the builds below.** The user: "i have control of the aircraft", with "some anomalies in yaw
+and pitch". The yaw swings came from the canted stabilizer. A pushover at 65 kt in a climb tumbled, because the
+rotor lost its damping with its lift. A hard pull-up at 135 s is still open.
+
+**Changed after it, and flown at 15:24** (record: `oh6a.txt`, "AFTER THE FLIGHT"):
+- Core: the rotor keeps its damping when it loses lift; swept panels have their true area (the fins were 12% and
+  3% too big); every surface acts as one element, the wings, fins and stabilizer now too (the user: "every,
+  single. one"); both halves of the split fin go when the fin or boom is lost.
+- Pack: the stabilizer's `dynPressureRatio` 0.678 -> 0.444, its real area and a short span's lift (the user).
+- Pack: a new fm.p3d, the file of record (the user, 2026-12-15 14:22). The fuselage and the mast are drawn square to
+  each other: "this aligns with the in game model", after a first version 3 deg nose up was checked in game. Placed by
+  the user with the in-game nudge: forward 0.050, down -2.470, no pitch. The game's 3D model is longer in the tail
+  than the manuals' drawings; the flight model follows fm.p3d, not the 3D model ("the FM is what matters", the user).
+  The stabilizer is 0.8 deg leading edge up (was level).
+
+  | Area, m2 | Old | New |
+  |---|---|---|
+  | Front / top / side | 2.09 / 4.64 / 6.42 | 2.33 / 5.07 / 6.83 |
+  | Stabilizer / upper fin / lower fin | 1.00 / 0.43 / 0.14 | 0.79 / 0.39 / 0.16 |
+
+- Pack: what follows from the new model, from fm.p3d's reference points and CR-3144's table (the user, 2026-12-15:
+  "yes, lean the mast 3 degrees forward and write it"). The old hubs were placed to the 3D model.
+
+  | | Was | Is | CR-3144 |
+  |---|---|---|---|
+  | Tail rotor hub behind the main hub, m | 5.04 | 4.60 | 4.62 |
+  | Main hub behind the CG at 998 kg, m | 0.12 | 0.02 | 0 |
+  | Main hub above the CG, m | 1.07 | 0.96 | 0.85 |
+  | Mast | upright | 3 deg forward | 3 deg forward |
+
+  Datum 3.280, limits 0.820 / 0.640 and every mass arm 0.146 m aft, so each station and the balance are unchanged (FS
+  99.1 at 998 kg). Center of mass z 1.674 -> 1.810, CR-3144's WL 49.6 in place of the game's: its effect on the ground
+  is untested. Inertia CR-3144's own, no turn. Stabilizer 0.560, upper fin 0.840, lower fin 0.883: the same working
+  sizes. Front drag 0.238, the same drag on the bigger panel. The targets' nose angles are CR-3144's as printed, 1.77 /
+  -2.86 / -6.01. fm.p3d against the table, in: main hub 4.3 high, tail hub 4.3 low, stabilizer 2.0 high, upper fin 0,
+  lower fin 6.0 low.
+- Pack: the main rotor's `coneAngle` 12 -> 3.7 (the user). 12 was the Bo 105's; 3.7 gives this rotor's own 2.5 deg in
+  the hover, from CR-3144's blade inertia. It was holding the nose up in cruise.
+
+**The user, 2026-12-15, asked for it finished so it could be flown.** Every table is refitted on the new airframe and in the
+pack, flown at 15:24. Record: `oh6a.txt`, "AFTER THE FLIGHT" 9 and 10. Built 2026-12-15 15:19, Core and pack, with Core's
+changes above and the loop gains still the Bo 105's.
+1. Top and side fuselage tables tuned for the OH-6A (`helisim_fuselage.hpp`). Near straight flight both push back less:
+   the top about a tenth of before within 10 deg, the side about a fifth at 10 deg and 63% from 20 deg up.
+2. The cyclic and the main rotor, three passes each. The main rotor settled from 0 to 130 kt. 130 kt is the red line on
+   the -10's chart, so the top of the envelope.
+3. The tail, for 60 deg/s and 40% margin as before. A second run printed the same rows.
+
+**The rig's stability check, for awareness** (the user: "it's not a verdict, it's an awareness tool"; its pass mark has no
+outside source). It prints UNSTABLE in pitch at 0, 10, 20, 100, 110 and 130 kt; the flight, to 127.7 kt, was pleasant. Most
+off trim in 40 s with the controls frozen, deg:
+
+| kt | 0 | 10 | 20 | 30 | 40-70 | 80 | 90 | 100 | 110 | 120 | 130 |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| Now | 5.3 | 5.4 | 2.9 | 0.9 | 0.3 | 0.5 | 0.1 | 9.8 | 4.7 | 0.0 | 3.8 |
+| Old tables, new airframe | 6.8 | 3.4 | 2.4 | 0.6 | 0.3 | 5.3 | 3.6 | 0.0 | 32.5 | no trim | no trim |
+
+30 and 80 kt are still growing, too little to be flagged. A real helicopter does not hold in the hover with the controls
+held either (Core's `stability.py`). The build flown at 07:15 failed at 0, 10, 20 and 130 kt.
+
+Full stick is 120 deg/s each way, 0 to 130 kt, but for aft at 120 kt (124) and 130 (118). **Aft part stick is late**, and
+fitting again does not cure it. Forward / aft, deg/s (from before the rotor's last pass and the new tail):
+
+| kt | Quarter (30 wanted) | Half (60) | Three-quarter (90) |
+|---|---|---|---|
+| 0 | 28 / 38 | 61 / 67 | 91 / 91 |
+| 40 | 30 / 18 | 60 / 36 | 92 / 53 |
+| 70 | 25 / 16 | 52 / 29 | 88 / 68 |
+| 100 | 27 / 6 | 53 / 13 | 89 / 33 |
+| 120 | 16 / 7 | 46 / 13 | 83 / 21 |
+| 130 | 26 / 7 | 51 / 14 | 86 / 22 |
+
+Roll is even at every stick. **Past the red line, at 140 kt, full aft reaches 187 deg/s.**
+
+`trim6.py`, rig / CR-3144. Every speed from 0 to 130 kt trims, torque within 0.3 of the chart, each fitted pedal on target:
+| | 0 kt | 100 kt | 130 kt |
+|---|---|---|---|
+| Pitch | 1.6 / 1.8 | -2.2 / -2.9 | -2.9 / -6.0 |
+| Bank | -2.6 / -3.0 | -1.7 / -2.1 | -3.4 / -3.0 |
+| Forward stick | -0.14 / -0.13 | 0.14 / 0.39 | 0.41 / 0.72 |
+| Left stick | 0.10 / 0.04 | 0.16 / 0.17 | 0.20 / 0.34 |
+
+Full pedal from the hover, 1 s:
+
+| | Left | Right |
+|---|---|---|
+| Sea level, 15 C, 2,200 lb | 99.4 deg/s | 99.4 |
+| 4,000 ft, 35 C, 2,139 lb, the heaviest hover | 60.0 (target 60) | 120.9 |
+
+- Quarter pedal turns 3.9% slower right than left, three-quarters 2.8%.
+- An inch of pedal from the hover: 0.92 kNm left, 0.51 right. The real aircraft's is about 0.99 both
+  ways, so its full throws are not equal; ours are, by the user's choice.
+- The pedal at 110 kt is 0.39 right for 0.32: the tail has no column there. The main rotor's lift falls 18% from 110 to
+  120 kt; what that does in flight is untested.
+- At 4,000 ft and 35 C the rig hovers at 2,139 lb at most, under the 2,200 lb the rotors are fitted at:
+  the main rotor's lift table runs out at 65% torque, where the engine still holds 72%. No flight test
+  figure found to check it against.
+
+Fitted by Core's `docs/AIRCRAFT_GUIDE.md`, "Fitting the whole aircraft"; record in Core's
+`python/dev/fits/oh6a.txt`, targets in `python/dev/fits/oh6a_targets.txt` (998 kg, NASA CR-3144; the
+cruise pedals from the Army's flight test, AD0855043 fig. 68).
+
+**Flies only on the local Core 1.6.2 build** (`D:\bmkhs_helisim\.hemttout\build`, 2026-12-15 15:19). It still calls
+itself 1.6.1.0, as the Workshop one does, and the Workshop one does not read the cyclic's tables. Write down which
+one a flight was on. The 07:15 flight was on Core's 07:12 build, with none of Core's changes above, and the pack's 07:14.
+
+New in the 07:14 build. Its figures are its own; the tables have been refitted since (above):
+- The cyclic's lift tables, `pitchLiftCoefTable[]` and `rollLiftCoefTable[]`, five rows by nine airspeeds, from
+  `ratefit.py`: 120 deg/s at full stick each way, as flown on the rig, 0 to 130 kt (the user's target). **Part
+  stick was not even in pitch**, and the user chose to fly it. Most
+  reached in 1.5 s, forward / aft, deg/s:
+
+  | kt | Half stick (60 wanted) | Three-quarter (90) | Full (120) |
+  |---|---|---|---|
+  | 0 | 51 / 50 | 86 / 80 | 120 / 120 |
+  | 40 | 47 / 23 | 90 / 62 | 120 / 120 |
+  | 70 | 33 / 25 | 81 / 38 | 120 / 120 |
+  | 100 | 34 / 17 | 73 / 27 | 120 / 120 |
+  | 120 | 1 / 12 | 26 / 16 | 120 / 120 |
+  | 130 | 36 / 24 | 66 / 34 | 120 / 119 |
+  | 140 | 28 / 40 | 45 / 74 | 101 / 240, Core's limit |
+
+  Roll is close to even from 0 to 130 kt. Two possible causes in pitch, neither tested: the tail is far stiffer
+  than CR-3144's, and Core multiplies the rotor's lift by the air coming up through the disc.
+- The tail is NASA's size (CR-3144 Table II-1; the user, 2026-12-15): `dynPressureRatio` 0.678 on the
+  stabilizer and 0.758 on the upper fin, now 0.560 and 0.840 (above). The fin is two surfaces so each scales alone. In
+  that build both keep flying after the fin or boom is lost; fixed since (above).
+- `reacTqScalar` 1.00 on both rotors (the user; was 0.50 / 0.25).
+- Main rotor tables from `rotortables.py`.
+- Tail rows from Core 1.6.2's `tailfit.py` for the user's two numbers, 60 deg/s and 40% pedal margin:
+  five rows, no `controlMap[]`. Full pedal from the hover, 1 s:
+
+  | | Left | Right |
+  |---|---|---|
+  | Sea level, 15 C, 2,200 lb | 95.8 deg/s | 95.8 |
+  | 4,000 ft, 35 C, 2,135 lb, the heaviest hover | 60.0 (target 60) | 116.4 |
+
+  These rows were fitted before the fin was resized, so its cruise pedal sat up to 0.053 off target (70 and 90 kt:
+  0.327 for 0.380).
+
+Open:
+- No side force: `sidefit.py` gives a negative hover row (-0.0180) at the game's center of mass, from
+  the door gunner and ammunition sitting 5.4 cm right. With the center of mass on the centerline the
+  rows are 0 / 0.0196 / 0.0502. The user's choice, after the stability is settled.
+- Guide step 9, the loop gains: `helisim_flightControls.hpp` the keyboard rows are scaled for the new tables and auto pedal's
+  forward row is picked on the bench, both flown 21:11. Auto pedal's hover and nose-to-tail rows are still the Bo 105's. The new tail makes the hover's pedal stronger: 3.4 kNm per
+  unit of pedal left and 1.9 right, from 1.2 and 1.6.
+- **fm.p3d and the pack's two files agree** (2026-12-15, the new model). Its quads are stored as triangles, which Core
+  1.6.2's generator joins; an older generator refuses it.
+- The two fins' scales are by area only; the stabilizer's also has the short span's lift. By the same estimate the fins'
+  would be lower still.
+
+Carried in from before:
+- `useCoreRigidBody = 1`; inertia from NASA CR-3144 (CHANGELOG).
 - Compressor map regenerated with `--smooth`; `fuelIdle` 0.531.
-- Steps 2-4 (cyclic 0.0287 / 0.0458, main rotor tables, side force) kept as the starting point.
-- Centre of mass read in game (923.12 kg, no fuel) and trimmed to 998 kg with 74.88 kg of fuel by
-  Core's own sum: 0.054 0.984 -0.691.
-- Flown 2026-12-14 (build 9:53:42, Core 1.6.1.0). The user: "the tail rotor is definitely
-  overpowered and very, very broken". The tail rows and the loop gains are still the old ones.
-- Open: steps 1 to 10 of the fit, from step 1 again on the game's centre of mass.
+- Flown 2026-12-14, all the user's values: cyclic 0.0429 pitch / 0.0420 roll, `autoTorque` 0.0279,
+  vertical fin NACA 0012, stabilizer cant 25 deg. That flight had tail columns from two fits: the
+  tail's push reversed near 65 and 125 kt, and it spun and crashed.
+- 274c9fe's: both rotors on the in-game nudge's hubs, front drag 0.265, fm.p3d with its animation
+  frames.
+- The 2026-12-14 whole-aircraft fit on the rigid body was undone the same day. The user: "undo all
+  of this, except for the engine changes. undo 100% of everything".
+- ca4ca10 (the rigid body with a refitted cyclic and rotor tables) was flown once 2026-12-14. The
+  user: "the tail rotor is definitely overpowered and very, very broken".
 
 ## HeliSim Core 1.6.0.0 (2026-11-28)
 
@@ -51,26 +285,24 @@ Open:
 
 ## Aerosurfaces (task 2)
 
+A new fm.p3d replaced this section's on 2026-12-15 (top of this file). The counts below are its own; every hub, datum,
+limit and model y below is the old one's, and each y is now 0.146 less at the same station.
+
 Generated 2026-10-26 by Core's `fm_generateAeroSurfacePoints.py`, then placed from the in-game
 nudge with `--add`: pitch -1.500, forward 0.200, down -2.700 (turn, roll, yaw, right 0). The same
-nudge set the rotor hubs - main `pivot[]` {0, 0.860, -0.280} until 2026-12-14, tail
-{-0.850, -4.177, -0.675}. The main rotor is now on fm.p3d's points, placed, less
-`boundingCenter`: `pivot[]` {-0.003, 0.886, -0.031}, `rotation[]` {-4.50, 0, 0}, `mastLength` 0.35.
+nudge set the rotor hubs - main `pivot[]` {0, 0.860, -0.280}, tail {-0.850, -4.177, -0.675} -
+and `comCorrection[]` {0, -1.550, 1.674}.
 
 | Surface | Facing | Quads |
 |---|---|---|
-| `fuselageTop` | up | 8 (01 is a triangle) |
-| `fuselageSide` | right | 14 (08 is a triangle) |
-| `fuselageFront` | forward | 7 |
-| `horizontalStabilizer` | up | 1 - right side only, ~24 deg dihedral, NACA 0012 |
-| `verticalFin` | right | 2 - upper fin and ventral fin, NACA 4418 |
+| `fuselageTop` | up | 8 |
+| `fuselageSide` | right | 12 (01 is a triangle) |
+| `fuselageFront` | forward | 8 |
+| `horizontalStabilizer` | up | 1 - right side only, 25 deg dihedral, 0.8 deg leading edge up, NACA 0012 |
+| `verticalFinUpper`, `verticalFinLower` | right | 1 each, NACA 0012 (the user, 2026-12-14) |
 
-fm.p3d's stray point in `fuselageTop01` is fixed, but the 2026-10-27 save has the selection back
-as `horizontalStab` - regenerated from a scratch copy with it renamed. **Rename it to
-`horizontalStabilizer` in Object Builder.** That save also added point-only references
-(`refDatum`, CG limits, rotor masts and pivots), which the generator skips. Its 31 animation
-frames (stale copies of the points, the tail surfaces as before the in-game nudge) were removed
-2026-12-14.
+fm.p3d's stray point in `fuselageTop01` is fixed. The 2026-10-27 save added point-only references
+(`refDatum`, CG limits, rotor masts and pivots), which the generator skips.
 
 Datum and CG limits (2026-10-27) from fm.p3d's `refDatum`, `fwdCgLimit`, `aftCgLimit`, put through
 the fm placement (midpoint of each line): `fsDatum` 3.426, `fwdCgLimit` 0.967 (FS 96.8 in),
@@ -114,7 +346,7 @@ Main rotor tables (2026-10-27) fitted with `rotortables.py`, record in Core's
 `python/dev/fits/oh6a.txt`: hovers 2200 lb 62%, 2550 lb 76%, peak 2640 lb 80%; the -10's
 2200 lb cruise curve, max range 115 kt. Fit OK, every point within 0.5%. Hover collective 0.686.
 Front drag 0.278 flat (0.330 before the tail surfaces moved aft, 2026-10-27; the wings then moved
-a further 0.2 m aft, 0.1 m up from the in-game nudge, in fm.p3d), fitted to 6 deg nose
+a further 0.2 m aft, 0.1 m up from the in-game nudge, in fm.p3d; taken back 2026-12-15), fitted to 6 deg nose
 low at max range (book: 5-7 deg); tables refitted with it - 100 kt 5.2,
 115 kt 6.0, 130 kt 6.6 deg in the rig.
 

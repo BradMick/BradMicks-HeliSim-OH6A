@@ -2,14 +2,34 @@
 
 ## 0.1.2.0
 
-Needs BradMick's HeliSim 1.6.1.0.
+Needs BradMick's HeliSim 1.6.2.0. On an earlier one the cyclic only tilts the disc.
 
 ### Flight model
-- **Core's rigid body flies the aircraft.** `useCoreRigidBody = 1`. The inertia is NASA
-  CR-3144's (Fig. II-3b) at 2,200 lb - Ix 415, Iy 1,186, Iz 934, Ixz 127 kg m2 about the fuselage
-  reference line - turned the 1.5 deg the model sits nose up of that line: `inertia[]`
-  {1186, 422, 927}, `inertiaProducts[]` {0, 0, 140}. Arma's own rate damping no longer acts, so
-  the cyclic and the main rotor tables are refitted (Rotor).
+- **Core's rigid body flies the aircraft.** `useCoreRigidBody = 1`. The inertia is NASA CR-3144's
+  (Fig. II-3b) at 2,200 lb - Ix 415, Iy 1,186, Iz 934, Ixz 127 kg m2 about the fuselage reference
+  line, which is the model's level: `inertia[]` {1186, 415, 934}, `inertiaProducts[]` {0, 0, 127}
+  (flown 2026-12-15 turned 1.5 deg). Arma's own rate damping no longer acts. The cyclic and both
+  rotors' tables are refitted for it (Rotor).
+- **Flown on the new airframe and tables, 2026-12-15 15:24**, to 128 kt and 88 deg of bank. The user: "a totally flyable
+  and enjoyable helicopter to fly now". With the controls frozen for 40 s the rig's nose still wanders up to 5 deg in
+  the hover and 10 at 100 kt; nothing of it was reported in flight.
+- **The cyclic keeps its authority with the collective down.** The stick's lift is its own again, on top of whatever
+  the collective gives. Fitted tables flown 2026-12-15 17:05 left no nose up in an autorotation. Flown 2026-12-15 20:14.
+- **A decel with the collective down no longer snaps the nose up.** At 73 kt it ran to 81 deg/s (flown 2026-12-15 20:14).
+  HeliSim 1.6.2 now grows the rotor's damping with the lift a descent gives it: 31 deg/s in the rig on the same stick. Flown
+  2026-12-15 20:55, "flies better".
+- **Full pedal turns 60 deg/s past the hover, the same each way, 20 to 130 kt** (the user, 2026-12-15, beside the Army's flight
+  test, AD0855043). Both rotors' tables are refitted. The pedals used to run out at speed: full left at 100 kt makes 9.6 kNm,
+  was 2.7, and the ball can be centered to 110 kt, was 50. Half pedal gives 32 to 37 deg/s, but 21 to 23 to the right at 20 to
+  40 kt. Flown 2026-12-15 17:05.
+- **The fins lift as the short wings they are.** `dynPressureRatio` 0.840 -> 0.575 upper, 0.883 -> 0.505 lower, from the aspect
+  ratios in CR-3144's Table II-1. Flown 2026-12-15 17:05.
+- **Auto pedal no longer fights a turn above 50 kt** (`pidAutoPedalAero[]` {0.3, 0.25, 0.1, 0.2} -> {0.15, 0.025, 0.015, 0.4}).
+  It ran to the pedal stop against a steep turn. Picked on the bench; flown 2026-12-15 21:11. It holds the pedal and damps the yaw rather
+  than centering the ball, so after dropping the collective the pilot adds right pedal.
+- The keyboard's rate command rows are scaled for the new tables: pitch and roll x 1.15, pedals x 0.5. Flown 2026-12-15 21:11.
+- **Known problem: keyboard roll is quick.** A key held past 0.15 s asks 120 deg/s and puts the stick on its stop; short
+  presses reached 36 to 78 deg/s.
 
 ### Flight controls
 - **Keyboard and mouse fly on HeliSim 1.6.** HeliSim 1.6 flies the cyclic and the pedals from a
@@ -27,24 +47,37 @@ Needs BradMick's HeliSim 1.6.1.0.
   2,200 lb the main rotor tables were fitted at. A heavier aircraft takes more torque in forward
   flight, and thin air counts as weight. Sea level at 15 C and 2,200 lb is unchanged, and so is
   the hover at every weight.
-- **Main rotor on fm.p3d's position, shaft 3 deg forward.** fm.p3d's main rotor mast
-  points turned 3 deg forward about the hub (NASA CR-3144 Fig. II-1), then placed: `pivot[]`
-  {0, 0.860, -0.280} -> {-0.003, 0.886, -0.031}, `rotation[]` pitch 0 -> -4.50 (the 3 deg plus the
-  1.5 deg the model sits nose up), `mastLength` 0.66 -> 0.35. fm.p3d's hub is at FS 103.1;
-  CR-3144 gives FS 100.
-- **Cyclic refitted for the rigid body.** `pitchLiftCoef` 0.451 -> 0.0287 and
-  `rollLiftCoef` 0.238 -> 0.0458, for 120 deg/s at full stick in the hover: found with a scratch
-  script running Core's `ratefit.py` solve from a lower start. `ratefit.py` as written, run on
-  them, gives pitch 0.0287 (full throw -182.6 / +57.4 deg/s) and roll 0.0460 (-99.6 / +140.4).
-- **Main rotor tables refitted on the rigid body.** Core's `rotortables.py` with the new
-  cyclic, front drag 0.265 kept: every point within 0.5% of the torque curve; 130 kt trims 1.5 deg
-  nose low in the rig.
-- **Side force declared.** `sideForceCorrection[]` from Core's `sidefit.py`, for
-  CR-3144's hover bank and its 100 kt bank and sideslip: -0.0375 at 0 kt, -0.0136 at 100. The
-  130 kt row is 0.0000: that speed did not solve.
 - Both rotors' table columns are in kt (were m/s); `autoTorque` 80.0 -> 0.4064 per fpm of descent.
-- fm.p3d's 31 animation frames removed: stale copies of its points, the tail surfaces where they
-  sat before the in-game nudge. Nothing else in the file changed.
+- `autoTorque` 0.4064 -> 0.0279 per fpm (the user, 2026-12-14). Flown 2026-12-14.
+- **The cyclic's lift is a table by stick and airspeed.** `pitchLiftCoefTable[]` and `rollLiftCoefTable[]` take the place of
+  `pitchLiftCoef` and `rollLiftCoef`. Fitted from the user's 0.0429 pitch and 0.0420 roll: full stick gives 80 deg/s of pitch
+  and 100 of roll each way, 0 to 130 kt, in the rig, but for 94 forward in the hover. With the collective down full aft gives
+  63 deg/s at 100 kt, 20 before the fit. Flown 2026-12-15 21:11, two autorotations in it.
+- **Known problem: auto pedal swings the nose in the hover.** Under 15 kt it ran the pedal stop to stop and the nose to 139 deg/s.
+  Its hover row is still the Bo 105's.
+- **Known problem: with the collective down, forward stick and roll are quick.** In the rig full forward gives 120 to 144 deg/s
+  past the hover and full roll 199 to 240.
+- **The blades cone as the OH-6A's do.** The main rotor's `coneAngle` 12 -> 3.7 (the user, 2026-12-15). 12 was the
+  Bo 105's; 3.7 gives 2.5 deg in the hover, from NASA CR-3144's blade inertia (Table II-1). With the new airframe
+  and tables the rig's nose sits 2.2 deg low at 100 kt and 2.9 at 130; CR-3144 gives 2.9 and 6.0. Flown 2026-12-15 15:24.
+- **Known problem: full aft stick held at speed takes the nose past the vertical.** In the rig at 107 kt with the collective at
+  0.28, after 3 s of it.
+- **The rotors turn the airframe with their full torque.** `reacTqScalar` 0.50 -> 1.00 on the main
+  rotor and 0.25 -> 1.00 on the tail rotor, as the AH-64D and EC665 have it (the user, 2026-12-14).
+  Flown 2026-12-15.
+- **Main rotor tables refitted** with `rotortables.py`. Flown 2026-12-15, then refitted three times on the new
+  airframe to the -10's 2,200 lb torque chart: within 0.3% torque from 0 to 130 kt. The refit flown 2026-12-15 15:24.
+- **Full pedal turns the aircraft the same left and right.** The tail rotor is refitted with Core
+  1.6.2's `tailfit.py` from two numbers, the user's (2026-12-15): 60 deg/s 1 s after full left pedal
+  at 4,000 ft and 35 C in the heaviest hover, and 40% of the pedal travel left in the hover. In the
+  rig at sea level, 15 C and 2,200 lb, full pedal gives 99.4 deg/s each way (18 left and 102 right
+  before) and half pedal 56.3. Right is 4% weaker than left at a quarter pedal and 3% at
+  three-quarters. Flown 2026-12-15 at 95.8 each way, then refitted on the new airframe. The refit flown 2026-12-15 15:24.
+- The hover holds 0.20 left pedal (was 0.50), and the cruise pedals are the Army's flight test's
+  (AD0855043, fig. 68): 0.37 right at 40 kt, 0.38 from 70 to 90, 0.18 at 130.
+- The tail rotor's `controlMap[]` is gone: its tables have five rows and carry the shape.
+- The rows flown on 2026-12-14 came from two fits, and the tail's push reversed near 65 and 125 kt. The
+  18 left and 102 right are a later single fit's, never flown.
 
 ### Engine
 - **Compressor map regenerated** with Core 1.6.1.0's `compressor_map.py --smooth`: MCP 693 C at
@@ -55,13 +88,38 @@ Needs BradMick's HeliSim 1.6.1.0.
   `chordLinePos` 0.50 declared. The top and side surfaces take Padfield's Table 4B.4 rows as
   `coefTable[]`, in place of altitude `dragCoefTable` rows. Front drag 0.278 -> 0.265 at sea
   level, for 6 deg nose low at 115 kt; the main rotor tables refitted to match.
+- **Top and side tables tuned for the OH-6A.** The top makes almost no lift within 10 deg (NASA
+  TN D-1363). The side's drag broadside on is 1.220 -> 0.770, from the Army's sideward flight
+  (AD0855043 fig 144), the rows from 20 to 160 deg by the same ratio, and its side force at 10 deg
+  is what CR-3144's leaves for the fuselage. Flown 2026-12-15 15:24.
 - **Slower at altitude.** The front fuselage drag was one value at every pressure altitude. Its
   rows above 0 ft now rise as the AH-64D's fitted rows do - 20.9% more at 2,000 ft, 28.3% at
   4,000, 38.7% at 6,000 and 54.9% at 8,000 (0.320 / 0.340 / 0.367 / 0.410) - so at the sea level
   max range torque the aircraft loses speed with height: 115.4 kt at sea level, 113.1 at 2,000 ft,
   111.8 at 4,000, 109.7 at 6,000 and 106.0 at 8,000 on a 20 C day (the flat rows gave 115.4 /
   115.8 / 115.0 / 113.9 / 112.2). A stand-in until the rows are solved against the OH-6A's own
-  chart. Sea level is unchanged.
+  chart. Sea level is unchanged. These speeds are from before the new airframe's refit and have not been rerun.
+- Vertical fin airfoil NACA 4418 -> NACA 0012 (the user, 2026-12-14). Flown 2026-12-14.
+- Stabilizer canted 25 deg (CR-3144 Table II-1), edges level (the user, 2026-12-14). Flown 2026-12-14.
+- **The tail is the real one's size.** The stabilizer works as 0.678 m2 (was 1.00) and the upper fin as
+  0.328 (was 0.433), by `dynPressureRatio`; the lower fin was right at 0.139. The fin is now two surfaces,
+  `verticalFinUpper` and `verticalFinLower` (CR-3144 Table II-1; the user, 2026-12-15). Flown 2026-12-15.
+- **The stabilizer lifts as a short one does.** Its `dynPressureRatio` goes from 0.678 to 0.444: the airfoil
+  table's 0.110 per deg is an endless wing's, and a span this short makes about 0.072, an estimate. It holds
+  the nose about a third less firmly at 100 kt, and its drag and top lift fall as much (the user,
+  2026-12-15). Flown 2026-12-15 15:24.
+- **New aerosurface model.** fm.p3d is drawn new, level, to line up with the aircraft in game (the user,
+  2026-12-15). The top fuselage is one level plane from nose to boom end; the cabin and the boom sat at two heights and
+  two angles. Front, top and side are 12%, 9% and 6% larger. The stabilizer is 0.79 m2 (was 1.00) and sits 0.8 deg
+  leading edge up, CR-3144's angle, in place of level. The tail's scales are redone for its areas and keep the same
+  working sizes: stabilizer 0.560, upper fin 0.840, lower fin 0.883. Front drag 0.265 -> 0.238, the same drag on the
+  bigger panel. Flown 2026-12-15 15:24.
+- **The rotors and the center of mass sit where the real ones do.** They were placed to the game's 3D model, whose tail
+  is longer than the aircraft's. From fm.p3d and CR-3144 (the user, 2026-12-15): the tail rotor is 4.60 m behind the
+  main hub (was 5.04; CR-3144 4.62), the main hub 0.02 m behind the center of mass at 2,200 lb (was 0.12) and 0.96 m
+  above it (was 1.07; 0.85), and the mast leans 3 deg forward (was upright). The datum, limits and every load moved
+  together, so the balance is unchanged. The rotor you see does not move. The rotor and cyclic tables are refitted for
+  it. Flown 2026-12-15 15:24.
 
 ## 0.1.1.0
 

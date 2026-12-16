@@ -1,7 +1,8 @@
 /////////////////////////////////////////////////////////////////////////////////////////////
 // Flight Controls //////////////////////////////////////////////////////////////////////////
 /////////////////////////////////////////////////////////////////////////////////////////////
-//TODO(OH6A): the Bo 105's gains (the EC665 Tiger's) as a placeholder - retune once the OH-6A flies.
+//TODO(OH6A): pidAutoPedalHdg and pidAutoPedalNtt are still the Bo 105's (the EC665 Tiger's). The pitch, roll
+//and yaw rate command rows are the Bo 105's, scaled.
     inputLagValue     = 0.95;
     //Auto taxi pitch floor
     autoTaxiPitchFloor = -5.0;    //deg
@@ -17,11 +18,14 @@
     };
 
     //Keyboard rate command, sized to this aircraft's control authority: control per deg/s of rate error
-    pidRateCommandPitch[] = {0.0300, 0.1500, 0.00030, 1.0};
-    pidRateCommandRoll[]  = {0.0150, 0.0750, 0.00015, 1.0};
-    pidRateCommandYaw[]   = {0.0200, 0.0500, 0.00020, 1.0};
+    //2026-12-15, for the 80 / 100 / 60 deg/s tables: pitch and roll x 1.15, old over new power; yaw x 0.5, between
+    //the hover and cruise. Flown 2026-12-15 21:11.
+    pidRateCommandPitch[] = {0.0345, 0.1725, 0.000345, 1.0};
+    pidRateCommandRoll[]  = {0.01725, 0.08625, 0.0001725, 1.0};
+    pidRateCommandYaw[]   = {0.0100, 0.0250, 0.00010, 1.0};
 
     //Auto-pedal
     pidAutoPedalHdg[]   = {0.0500, 0.0025, 0.0125, 30.000};
     pidAutoPedalNtt[]   = {0.0150, 0.0040, 0.0025, 18.750};
-    pidAutoPedalAero[]  = {0.3000, 0.2500, 0.1000, 0.2000};
+    //loopbench.py on the 60 deg/s tail, 2026-12-15: damps the yaw, does not center the ball. Flown 2026-12-15 21:11.
+    pidAutoPedalAero[]  = {0.1500, 0.0250, 0.0150, 0.4000};

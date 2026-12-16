@@ -1,13 +1,14 @@
 /////////////////////////////////////////////////////////////////////////////////////////////
 // Wings ////////////////////////////////////////////////////////////////////////////////////
 /////////////////////////////////////////////////////////////////////////////////////////////
-//Written by fm_generateAeroSurfacePoints.py from fm.p3d - re-running resets every value.
-//Placement: turn 0 pitch -1.500 roll 0.000 yaw 0.000 forward 0.200 down -2.700 right 0.000
+//Written by fm_generateAeroSurfacePoints.py from fm.p3d - re-running replaces the panels, facings and placement only.
+//Placement: turn 0 pitch 0.000 roll 0.000 yaw 0.000 forward 0.050 down -2.470 right 0.000
 //
 //  name             - "leftWing", "rightWing", "horizontalStabilizer", "stabilator",
-//                     "verticalFin", "leftVerticalFin" or "rightVerticalFin".
+//                     "verticalFin", "leftVerticalFin" or "rightVerticalFin"; here "verticalFinUpper"
+//                     and "verticalFinLower".
 //  facing           - the way the lift acts.
-//  numElements      - elements along the span.
+//  numElements      - strips each quad is cut into along its span.
 //  airfoil          - section name.
 //  chordLinePos     - chord fraction from the leading edge the force acts at.
 //  panels[]         - quads, corners {right, forward, up} m.
@@ -20,19 +21,40 @@
             numElements    = 4;
             airfoil        = "NACA 0012";
             chordLinePos   = 0.25;
+            //As fm.p3d draws it: cant 25 deg, leading edge 0.8 deg up, both CR-3144 Table II-1's (PDF p34), on a level
+            //fuselage. Edges level until 2026-12-15. Flown 2026-12-15 15:24.
+            //Scale: area, CR-3144 Table II-1 (PDF p34) 0.678 m2 over fm.p3d's 0.792, x short-span lift 0.072 over the
+            //airfoil table's 0.110 per deg, an estimate. Cuts its drag and top lift too. Flown 2026-12-15 15:24.
+            dynPressureRatio = 0.560;
             panels[] = {
-                 {{-0.050,-3.869, 1.761},{ 1.620,-3.912, 2.480},{ 1.620,-4.461, 2.446},{-0.050,-4.417, 1.727}}
+                 {{ 0.099,-3.610, 1.873},{ 1.730,-3.610, 2.633},{ 1.733,-4.050, 2.628},{ 0.101,-4.050, 1.867}}
             };
         };
+        //Fin split so each half scales alone. Core drops every surface whose name starts with verticalFin when the
+        //fin or the boom is lost (fn_wingUpdate.sqf).
         class Wing02 {
-            name           = "verticalFin";
+            name           = "verticalFinUpper";
             facing         = "right";
             numElements    = 4;
-            airfoil        = "NACA 4418";
+            airfoil        = "NACA 0012";   //symmetric fin, the user 2026-12-14 (the generator writes 4418)
             chordLinePos   = 0.25;
+            //Scale: area, CR-3144 Table II-1 (PDF p34) 0.328 m2 over fm.p3d's 0.391, x short-span lift AR / (AR + 2) at its
+            //aspect ratio 4.35, an estimate. Cuts its drag and top lift too. Flown 2026-12-15 17:05.
+            dynPressureRatio = 0.575;
             panels[] = {
-                 {{ 0.000,-4.547, 2.989},{ 0.000,-3.877, 1.801},{ 0.000,-4.357, 1.814},{ 0.000,-4.807, 2.996}}
-                ,{{ 0.000,-3.963, 1.583},{ 0.000,-4.198, 1.009},{ 0.000,-4.358, 1.013},{ 0.000,-4.283, 1.592}}
+                 {{ 0.000,-4.250, 3.150},{ 0.000,-3.610, 1.910},{ 0.000,-4.040, 1.910},{ 0.000,-4.450, 3.150}}
+            };
+        };
+        class Wing03 {
+            name           = "verticalFinLower";
+            facing         = "right";
+            numElements    = 4;
+            airfoil        = "NACA 0012";   //symmetric fin, the user 2026-12-14 (the generator writes 4418)
+            chordLinePos   = 0.25;
+            //Scale: as the upper fin's, 0.139 m2 over 0.158, aspect ratio 2.67. Flown 2026-12-15 17:05.
+            dynPressureRatio = 0.505;
+            panels[] = {
+                 {{ 0.000,-3.630, 1.760},{ 0.000,-3.890, 1.060},{ 0.000,-4.010, 1.060},{ 0.000,-3.960, 1.760}}
             };
         };
     };
