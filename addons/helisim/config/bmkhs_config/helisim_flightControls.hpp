@@ -17,9 +17,14 @@
         gate[] = {};
     };
 
+    //Keyboard and mouse rates, deg/s: {tap, held}. Held is three quarters of what full control gives, 80 / 100 / 60.
+    rateCommandPitch[] = {15, 60};
+    rateCommandRoll[]  = {15, 75};
+    rateCommandYaw[]   = {15, 45};    //auto pedal
+
     //Keyboard rate command, sized to this aircraft's control authority: control per deg/s of rate error
     //2026-12-15, for the 80 / 100 / 60 deg/s tables: pitch and roll x 1.15, old over new power; yaw x 0.5, between
-    //the hover and cruise. Flown 2026-12-15 21:11.
+    //the hover and cruise. Flown 2026-12-15 21:11. Checked against the refit after it: no row needed to change.
     pidRateCommandPitch[] = {0.0345, 0.1725, 0.000345, 1.0};
     pidRateCommandRoll[]  = {0.01725, 0.08625, 0.0001725, 1.0};
     pidRateCommandYaw[]   = {0.0100, 0.0250, 0.00010, 1.0};

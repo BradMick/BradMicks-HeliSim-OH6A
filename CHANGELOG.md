@@ -28,10 +28,12 @@ Needs BradMick's HeliSim 1.6.2.0. On an earlier one the cyclic only tilts the di
   It ran to the pedal stop against a steep turn. Picked on the bench; flown 2026-12-15 21:11. It holds the pedal and damps the yaw rather
   than centering the ball, so after dropping the collective the pilot adds right pedal.
 - The keyboard's rate command rows are scaled for the new tables: pitch and roll x 1.15, pedals x 0.5. Flown 2026-12-15 21:11.
-- **Known problem: keyboard roll is quick.** A key held past 0.15 s asks 120 deg/s and puts the stick on its stop; short
-  presses reached 36 to 78 deg/s.
 
 ### Flight controls
+- **The keys and the mouse ask for the OH-6A's own rates.** `rateCommandPitch[]` {15, 60}, `rateCommandRoll[]` {15, 75} and
+  `rateCommandYaw[]` {15, 45}, auto pedal's: deg/s for a tap and for a held key, three quarters of what full control gives.
+  HeliSim 1.6.2 reads them from the aircraft. A held roll key asked 120, more than the 100 full stick gives, and put the
+  stick on its stop. Flown 2026-12-16: a held roll key reached 71.5.
 - **Keyboard and mouse fly on HeliSim 1.6.** HeliSim 1.6 flies the cyclic and the pedals from a
   rate command and needs its gains from every aircraft: `pidRateCommandPitch[]`,
   `pidRateCommandRoll[]` and `pidRateCommandYaw[]` are declared. Without them the keyboard and
@@ -51,10 +53,12 @@ Needs BradMick's HeliSim 1.6.2.0. On an earlier one the cyclic only tilts the di
 - `autoTorque` 0.4064 -> 0.0279 per fpm (the user, 2026-12-14). Flown 2026-12-14.
 - **The cyclic's lift is a table by stick and airspeed.** `pitchLiftCoefTable[]` and `rollLiftCoefTable[]` take the place of
   `pitchLiftCoef` and `rollLiftCoef`. Fitted from the user's 0.0429 pitch and 0.0420 roll: full stick gives 80 deg/s of pitch
-  and 100 of roll each way, 0 to 130 kt, in the rig, but for 94 forward in the hover. With the collective down full aft gives
-  63 deg/s at 100 kt, 20 before the fit. Flown 2026-12-15 21:11, two autorotations in it.
+  and 100 of roll each way, 0 to 130 kt, in the rig, but for 94 forward in the hover. With the collective down full aft gave
+  63 deg/s at 100 kt, 20 before the fit. Flown 2026-12-15 21:11, two autorotations in it. Fitted again with the rotor and the
+  tail since: 66 at 100 kt. Flown 2026-12-16, an autorotation from 68 kt with no snap; full aft not used.
 - **Known problem: auto pedal swings the nose in the hover.** Under 15 kt it ran the pedal stop to stop and the nose to 139 deg/s.
-  Its hover row is still the Bo 105's.
+  Flown 2026-12-16 it is steady left alone, but a held pedal key asking 45 deg/s reached 98 on the second of two turns, and the nose
+  swung 28 right to 25 left after a release. Part of it is HeliSim's, and the hover row is still the Bo 105's.
 - **Known problem: with the collective down, forward stick and roll are quick.** In the rig full forward gives 120 to 144 deg/s
   past the hover and full roll 199 to 240.
 - **The blades cone as the OH-6A's do.** The main rotor's `coneAngle` 12 -> 3.7 (the user, 2026-12-15). 12 was the
@@ -67,6 +71,10 @@ Needs BradMick's HeliSim 1.6.2.0. On an earlier one the cyclic only tilts the di
   Flown 2026-12-15.
 - **Main rotor tables refitted** with `rotortables.py`. Flown 2026-12-15, then refitted three times on the new
   airframe to the -10's 2,200 lb torque chart: within 0.3% torque from 0 to 130 kt. The refit flown 2026-12-15 15:24.
+- **Every rotor table fitted once more, in the guide's order, on the cyclic that keeps its authority.** The 21:11 build's
+  rotors were fitted on the cyclic before it, and torque ran high past 100 kt: 87% at 130 for the chart's 71. Now within 0.9%
+  from 0 to 130 kt. Full pedal 60 deg/s each way past the hover, 99 in it, as before. No gain changed. Flown 2026-12-16: 57% torque
+  at 114 kt, the rig's number at that weight. Full stick and full pedal were not tried.
 - **Full pedal turns the aircraft the same left and right.** The tail rotor is refitted with Core
   1.6.2's `tailfit.py` from two numbers, the user's (2026-12-15): 60 deg/s 1 s after full left pedal
   at 4,000 ft and 35 C in the heaviest hover, and 40% of the pedal travel left in the hover. In the

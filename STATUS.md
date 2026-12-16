@@ -14,7 +14,52 @@ Started 2026-10-26 on HeliSim Core 1.4.0.0. Built from the Bo 105 pack (`E:\bmkh
 
 ## HeliSim Core 1.6.2.0, Core's rigid body (2026-12-15) - FLOWN, AND GOOD
 
-**The build to fly now, Core and pack, 21:10, FLOWN 21:11** (record: `oh6a.txt`, "AFTER THE FLIGHT" 18 and 19). The user: "i
+**The latest build, Core and pack, FLOWN 2026-12-16** (`Arma3_x64_2026-12-16_04-48-35.rpt`, 378 s, 1,088 kg; record: `oh6a.txt`,
+"AFTER THE FLIGHT" 20 to 22). Fly both together: on an older Core the keys ask the old rates, and an older pack on this Core has
+dead keys.
+
+| | Flown | Wanted |
+|---|---|---|
+| Roll key held 0.23 s | 71.5 deg/s | 75 |
+| Pitch key held 0.22 s | 34 | 60, not held long enough |
+| Left pedal key held 1.6 s in the hover | 58.6 | 45 |
+| Right pedal key held 1.4 s, straight after it | **98** | 45 |
+| Torque at 114 kt, 240 fpm down | 57.4% | the rig's 57.2, level |
+| Collective on the floor at 68 kt | nose up to +20, 27 deg/s at most, no snap | no snap |
+
+- **Next: auto pedal's pedal keys in the hover.** Left alone it is steady. A key pressed while the foot is still stopping the last
+  turn takes the foot's place then as the hover's pedal, 0.5 too far right here. After a release the heading is taken with the nose
+  still turning, so it swings back. Both are Core's, `fn_inputAutoPedal`. The rest is the pack's two yaw rows. No tool flies the hover.
+- **Not tried:** full stick or pedal, a pitch key held, the pedal keys past the hover, the mouse. 80 / 100 / 60 are still the rig's.
+
+Two things were new in it.
+
+**1. The rates the keys and the mouse ask for are in the pack** (the user: "we need the ability to set the rates for the keyboard
+auto pedal and rate command"). `helisim_flightControls.hpp`, {tap, held} in deg/s; they were Core's, the same for every aircraft.
+
+| Row | Tap | Held | Held before | Full control gives |
+|---|---|---|---|---|
+| `rateCommandPitch[]` | 15 | 60 | 60 | 80 |
+| `rateCommandRoll[]` | 15 | 75 | 120 | 100 |
+| `rateCommandYaw[]`, auto pedal | 15 | 45 | 45 | 60 |
+
+**2. The fit run start to finish, 2026-12-15.** The 21:10 build stopped after
+the cyclic, on rotor and tail tables fitted to the one before it. This is the guide's whole order, "Refitting an aircraft, start
+to finish", steps 1 to 12.
+- **Changed, pack only:** the main rotor's lift, up to 25% more at 130 kt; both cyclic tables; the tail's. No gain row.
+
+  | On the rig | 21:10 build | Now | Target |
+  |---|---|---|---|
+  | Torque at 100 / 120 / 130 kt, % | 46.3 / 68.3 / 87.3 | 43.2 / 59.1 / 70.4 | 44 / 60 / 71 |
+  | Full stick, pitch and roll, 20 to 130 kt, deg/s | 80 and 100 | 80 and 100 | 80 and 100 |
+  | Full aft with the collective down, 70 / 100 / 130 kt | 83 / 63 / 37 | 83 / 66 / 43 | no number |
+  | Full pedal, in the hover / past it | 99 / 60 | 99 / 60 | left alone / 60 |
+
+- **Not cured by it:** auto pedal swings the nose in the hover; its hover row is still the Bo 105's and no tool fits it.
+  Forward in the hover is 94. The trim stick sits short of NASA's, 0.11 forward at 100 kt for 0.39.
+- **Still to fly:** full stick and full pedal held for a second, and level flight at 100 to 130 kt held for 5 s.
+
+**The build before it, Core and pack, 21:10, FLOWN 21:11** (record: `oh6a.txt`, "AFTER THE FLIGHT" 18 and 19). The user: "i
 think we're more or less there". Two autos from 101 and 83 kt with the collective on the floor, the nose up on the stick, no snap.
 - **Found in it:** auto pedal swings the nose in the hover, stop to stop and to 139 deg/s, with no key pressed. Its hover row is
   still the Bo 105's.
@@ -23,9 +68,9 @@ think we're more or less there". Two autos from 101 and 83 kt with the collectiv
 - **Collective down, full aft on the rig:** 83 / 63 / 37 deg/s at 70 / 100 / 130 kt, where the 20:54 build gave 48 / 20 / 16.
 - **Watch:** collective down, forward is 120 to 144 and roll 199 to 240. The 73 kt decel on its old stick peaks at 49 deg/s, 31
   on the 20:54 build. Torque runs high past 110 kt, 87 for 71 at 130.
-- **Still to do:** the main rotor tables on this cyclic, then the tail, then the cyclic again; auto pedal's hover row.
+- The main rotor, the tail and the cyclic again were left to do: done since (above).
 
-**The build before it, Core and pack, 20:54, FLOWN 20:55** (record: `oh6a.txt`, "AFTER THE FLIGHT" 17 and 18). The user: "flies better, still no
+**The build before that, Core and pack, 20:54, FLOWN 20:55** (record: `oh6a.txt`, "AFTER THE FLIGHT" 17 and 18). The user: "flies better, still no
 authority, needs retuning for even respones". Collective down at 100 to 125 kt, full aft only balanced the stabilizer.
 - **Changed, Core only:** the rotor's pitch and roll damping grows with the lift a descent gives it, so a decel with the
   collective down does not run away. The pack is the 20:14 one, 0.0429 / 0.0420 in every cell.
@@ -90,9 +135,8 @@ stretches the rig's torque is 0.7 to 1.4 points over the flight's.
     collective. Which of the two it should do is the user's call.
   - The hover stick trims 0.245 aft (was 0.138). The nose is 1.2 deg higher at 130 kt.
   - 120 and 60 deg/s are kept for modern aircraft (the user; Core's `AIRCRAFT_GUIDE.md`, "Rates by type of aircraft").
-- **Keyboard roll goes to the stick's stop.** Core asks 15 deg/s only for a key press's first 0.15 s, then 120, and full stick
-  now gives 100. Presses longer than that peaked at 78, 51 and 36 deg/s in the flight. The gains are not the cause; the choice
-  is the user's (`oh6a.txt`, OPEN 2). Pitch was close: 59 for the 60 a held key asks.
+- **Keyboard roll goes to the stick's stop.** Changed since: the held rate is the pack's, 75 (above). Core asked 15 deg/s only for a key press's first 0.15 s, then 120, and full stick
+  now gives 100. Presses longer than that peaked at 78, 51 and 36 deg/s in the flight. The gains were not the cause. Pitch was close: 59 for the 60 a held key asks.
 - The hover and nose-to-tail auto pedal rows were hardly flown: auto pedal was off in the hover.
 
 **The flight before, 07:15 on the builds below.** The user: "i have control of the aircraft", with "some anomalies in yaw
