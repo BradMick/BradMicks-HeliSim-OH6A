@@ -1,8 +1,8 @@
 /////////////////////////////////////////////////////////////////////////////////////////////
 // Flight Controls //////////////////////////////////////////////////////////////////////////
 /////////////////////////////////////////////////////////////////////////////////////////////
-//TODO(OH6A): pidAutoPedalHdg and pidAutoPedalNtt are still the Bo 105's (the EC665 Tiger's). The pitch, roll
-//and yaw rate command rows are the Bo 105's, scaled.
+//TODO(OH6A): pidAutoPedalNtt is still the Bo 105's (the EC665 Tiger's). The pitch, roll and yaw rate command
+//rows are the Bo 105's, scaled.
     inputLagValue     = 0.95;
     //Auto taxi pitch floor
     autoTaxiPitchFloor = -5.0;    //deg
@@ -30,7 +30,9 @@
     pidRateCommandYaw[]   = {0.0100, 0.0250, 0.00010, 1.0};
 
     //Auto-pedal
-    pidAutoPedalHdg[]   = {0.0500, 0.0025, 0.0125, 30.000};
+    //Pedal at lift-off, + right, fed in as the skids get light. From the 2026-12-15 21:11 and 2026-12-16 04:48 logs, 1,088 kg. Flown 2026-12-16.
+    autoPedalLiftoff    = -0.15;
+    pidAutoPedalHdg[]   = {0.0200, 0.0050, 0.0200, 1.0000};
     pidAutoPedalNtt[]   = {0.0150, 0.0040, 0.0025, 18.750};
     //loopbench.py on the 60 deg/s tail, 2026-12-15: damps the yaw, does not center the ball. Flown 2026-12-15 21:11.
     pidAutoPedalAero[]  = {0.1500, 0.0250, 0.0150, 0.4000};

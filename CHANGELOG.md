@@ -50,15 +50,25 @@ Needs BradMick's HeliSim 1.6.2.0. On an earlier one the cyclic only tilts the di
   flight, and thin air counts as weight. Sea level at 15 C and 2,200 lb is unchanged, and so is
   the hover at every weight.
 - Both rotors' table columns are in kt (were m/s); `autoTorque` 80.0 -> 0.4064 per fpm of descent.
-- `autoTorque` 0.4064 -> 0.0279 per fpm (the user, 2026-12-14). Flown 2026-12-14.
+- `autoTorque` 0.4064 -> 0.0279 per fpm (the user, 2026-12-14). Flown 2026-12-14. Then 0.0307, 10% more (the user), flown
+  2026-12-16 06:24.
 - **The cyclic's lift is a table by stick and airspeed.** `pitchLiftCoefTable[]` and `rollLiftCoefTable[]` take the place of
   `pitchLiftCoef` and `rollLiftCoef`. Fitted from the user's 0.0429 pitch and 0.0420 roll: full stick gives 80 deg/s of pitch
   and 100 of roll each way, 0 to 130 kt, in the rig, but for 94 forward in the hover. With the collective down full aft gave
   63 deg/s at 100 kt, 20 before the fit. Flown 2026-12-15 21:11, two autorotations in it. Fitted again with the rotor and the
   tail since: 66 at 100 kt. Flown 2026-12-16, an autorotation from 68 kt with no snap; full aft not used.
-- **Known problem: auto pedal swings the nose in the hover.** Under 15 kt it ran the pedal stop to stop and the nose to 139 deg/s.
-  Flown 2026-12-16 it is steady left alone, but a held pedal key asking 45 deg/s reached 98 on the second of two turns, and the nose
-  swung 28 right to 25 left after a release. Part of it is HeliSim's, and the hover row is still the Bo 105's.
+- **Auto pedal holds the nose in the hover.** Under 15 kt it could run the pedal stop to stop and the nose to 139 deg/s with no key
+  pressed, and a held pedal key asking 45 deg/s reached 98 on the second of two turns, the nose swinging after the release.
+  `pidAutoPedalHdg[]` {0.05, 0.0025, 0.0125, 30} -> {0.02, 0.005, 0.02, 1.0}, and HeliSim 1.6.2 eases a pedal turn in and
+  holds the heading it stops on. On the bench a held key reaches 43 to 44, 47 on a quick reversal, and the nose comes back 4 to 9 deg.
+  The row flown 2026-12-16 05:50.
+- **A tapped pedal key moves the heading 1 degree in the hover**, three taps three, with auto pedal on. It did almost nothing. Held past a
+  quarter second it is a turn, as before. HeliSim 1.6.2. Flown 2026-12-16 06:24.
+- **Auto pedal rests at neutral on the skids and feeds in left pedal for lift-off**, 0.15 of it as the rotor takes the last quarter of
+  the weight: `autoPedalLiftoff = -0.15`, which HeliSim 1.6.2 asks of every aircraft with skids. It used to wind over to full right in
+  about three minutes, and the nose swung right at lift-off. Sized from flights at 1,088 kg. Flown 2026-12-16 06:24: the nose drifted 3 deg.
+- **Known problem: past the hover a held pedal key is uneven** with auto pedal on. Of the 45 deg/s it asks it gives 16 to 42, by speed and by
+  the key before it, and the nose comes back as much as 45 deg on release. Bench figures.
 - **Known problem: with the collective down, forward stick and roll are quick.** In the rig full forward gives 120 to 144 deg/s
   past the hover and full roll 199 to 240.
 - **The blades cone as the OH-6A's do.** The main rotor's `coneAngle` 12 -> 3.7 (the user, 2026-12-15). 12 was the

@@ -14,7 +14,50 @@ Started 2026-10-26 on HeliSim Core 1.4.0.0. Built from the Bo 105 pack (`E:\bmkh
 
 ## HeliSim Core 1.6.2.0, Core's rigid body (2026-12-15) - FLOWN, AND GOOD
 
-**The latest build, Core and pack, FLOWN 2026-12-16** (`Arma3_x64_2026-12-16_04-48-35.rpt`, 378 s, 1,088 kg; record: `oh6a.txt`,
+**Core and pack 2026-12-16 06:19: pedal taps, and the feet on the skids. FLOWN 06:24, GOOD** (record: `oh6a.txt`,
+"AFTER THE FLIGHT" 25). Fly both together: the old pack on this Core logs a missing `autoPedalLiftoff` and lifts off at neutral.
+
+| With auto pedal on | 05:50 build | This build |
+|---|---|---|
+| On the skids | the heading hold wound the pedal over to the right | neutral, no heading held |
+| Light, from 75% of the weight | nothing | left pedal feeds in, 0.15 at lift-off |
+| Key tapped in the hover, 0.25 s or less | next to nothing | the heading moves 1 deg; on the bench 1.0 to 1.1, three taps 3.1 |
+| Key held 1.5 s, right / left, bench | 42 / 43 deg/s | 43 / 44 |
+| Quick reversal, bench | 47 then 54 | 47 then 47 |
+| HOTAS to keys in the hover | from an old pedal and heading | from where they are |
+
+- **Pack:** `autoPedalLiftoff = -0.15` (new), sized from flights at 1,088 kg, and `autoTorque` 0.0279 -> 0.0307, the user's 10%. No gain row
+  changed: the heading row is the one flown at 05:50.
+- **The flight** (`Arma3_x64_2026-12-16_06-24-08.rpt`, 236 s, 1,089 kg). The user: "everything else is perfect", and 30% more auto torque.
+  Two minutes on the skids at neutral; off them the nose drifted 3 deg right, 2.9 deg/s at most. Each tap 1 deg. Keys held 1.4 s left
+  and 2.2 s right: 42 and 55 deg/s. Collective down at 61 to 29 kt: the rotor 99 to 104%, to 3,970 fpm down.
+- **Not flown:** the HOTAS to the keys in the hover.
+- **Not cured:** a right key held 4 s reaches 56. Past the hover a held key gives 16 to 42 for 45, and on the bench a right key from the
+  60 kt trim comes back 45 deg on release. Slowing into the hover Core takes the heading even if the nose is turning, and the
+  nose-to-tail row is still the Bo 105's.
+
+**The build before it, Core 05:48, the pack as at 05:34: the DLL branch's auto pedal. FLOWN 2026-12-16 05:50** (record 24 and 25). The user:
+no tap authority on the pedals in the hover.
+- **Core:** in the hover a held pedal key's rate builds at 30 deg/s2, a turn starts from the last settled pedal, and the heading is
+  taken once the nose has stopped or the foot has arrived. All of it is the DLL branch's, flown on the AH-6J in DCS.
+- **Pack, one row:** `pidAutoPedalHdg[]` {0.05, 0.0025, 0.0125, 30} -> {0.02, 0.005, 0.02, 1.0}. Not the AH-6J's.
+
+  | On the bench | 04:48 build | 05:48 build | Wanted |
+  |---|---|---|---|
+  | Right / left key, 1.5 s, from a steady hover | 64 / no clean start | 42 / 43 deg/s | 45 |
+  | The 04:48 flight's two presses, left / right | 58 / 92 (flown 59 / 98) | 47 / 51 | 45 |
+  | Nose back after the release, right / left, from a steady hover | 66 deg / no clean start | 4 / 9 | 0 |
+  | Key tapped 0.12 s | 2 to 3 deg/s | 0.3 to 0.5 | 15 |
+  | The 21:11 flight's swing with no key, most yaw | 126 (flown 138) | 44, the rate it starts at | no swing |
+
+- **Not cured by it, changed in the build above:** sitting on the skids with auto pedal on, the nose creeps left and the heading hold winds
+  the foot over against it, to full right by three minutes. In this flight it was at 0.21 right when it lifted off, and the nose went
+  to 14 deg/s right.
+
+**The build before that, 05:30, FLOWN 2026-12-16 05:35, DOES NOT WORK** (`Arma3_x64_2026-12-16_05-35-37.rpt`; record 24). It waited for the
+nose and the foot both to stop before holding a heading. One 0.12 s tap of right pedal spun the aircraft to 86 deg/s with no heading held.
+
+**The build before that, 04:48, Core and pack, FLOWN 2026-12-16** (`Arma3_x64_2026-12-16_04-48-35.rpt`, 378 s, 1,088 kg; record: `oh6a.txt`,
 "AFTER THE FLIGHT" 20 to 22). Fly both together: on an older Core the keys ask the old rates, and an older pack on this Core has
 dead keys.
 
@@ -27,9 +70,9 @@ dead keys.
 | Torque at 114 kt, 240 fpm down | 57.4% | the rig's 57.2, level |
 | Collective on the floor at 68 kt | nose up to +20, 27 deg/s at most, no snap | no snap |
 
-- **Next: auto pedal's pedal keys in the hover.** Left alone it is steady. A key pressed while the foot is still stopping the last
-  turn takes the foot's place then as the hover's pedal, 0.5 too far right here. After a release the heading is taken with the nose
-  still turning, so it swings back. Both are Core's, `fn_inputAutoPedal`. The rest is the pack's two yaw rows. No tool flies the hover.
+- **Auto pedal's pedal keys in the hover**, changed in the builds above. Left alone it was steady in this flight, not in the 21:11
+  one. A key pressed while the foot was still stopping the last turn took the foot's place then as the hover's pedal, 0.5 too far
+  right here. After a release the heading was taken with the nose still turning, so it swung back.
 - **Not tried:** full stick or pedal, a pitch key held, the pedal keys past the hover, the mouse. 80 / 100 / 60 are still the rig's.
 
 Two things were new in it.
@@ -55,8 +98,7 @@ to finish", steps 1 to 12.
   | Full aft with the collective down, 70 / 100 / 130 kt | 83 / 63 / 37 | 83 / 66 / 43 | no number |
   | Full pedal, in the hover / past it | 99 / 60 | 99 / 60 | left alone / 60 |
 
-- **Not cured by it:** auto pedal swings the nose in the hover; its hover row is still the Bo 105's and no tool fits it.
-  Forward in the hover is 94. The trim stick sits short of NASA's, 0.11 forward at 100 kt for 0.39.
+- **Not cured by it:** auto pedal swings the nose in the hover (changed since, above). Forward in the hover is 94. The trim stick sits short of NASA's, 0.11 forward at 100 kt for 0.39.
 - **Still to fly:** full stick and full pedal held for a second, and level flight at 100 to 130 kt held for 5 s.
 
 **The build before it, Core and pack, 21:10, FLOWN 21:11** (record: `oh6a.txt`, "AFTER THE FLIGHT" 18 and 19). The user: "i
@@ -284,7 +326,8 @@ Open:
   the door gunner and ammunition sitting 5.4 cm right. With the center of mass on the centerline the
   rows are 0 / 0.0196 / 0.0502. The user's choice, after the stability is settled.
 - Guide step 9, the loop gains: `helisim_flightControls.hpp` the keyboard rows are scaled for the new tables and auto pedal's
-  forward row is picked on the bench, both flown 21:11. Auto pedal's hover and nose-to-tail rows are still the Bo 105's. The new tail makes the hover's pedal stronger: 3.4 kNm per
+  forward row is picked on the bench, both flown 21:11. Auto pedal's hover row is picked on the bench, flown 05:50; its nose-to-tail row
+  is still the Bo 105's. The new tail makes the hover's pedal stronger: 3.4 kNm per
   unit of pedal left and 1.9 right, from 1.2 and 1.6.
 - **fm.p3d and the pack's two files agree** (2026-12-15, the new model). Its quads are stored as triangles, which Core
   1.6.2's generator joins; an older generator refuses it.
@@ -324,8 +367,8 @@ Open:
   is 115.0 / 112.5 / 111.3 / 109.1 / 102.3 kt at 0 / 2,000 / 4,000 / 6,000 / 8,000 ft (flat it was
   115.0 / 114.5 / 113.8 / 111.6 / 110.2). They still want solving against the -10's max range
   chart with Core's `drag_trim.py`; the chart's speed and torque by FAT and altitude are needed.
-- `pidAutoPedalHdg[]` and `pidAutoPedalNtt[]` still carry 30.0 and 18.75 as their fourth number,
-  from before it meant the most the integral can push. The AH-64D uses 0.15.
+- `pidAutoPedalNtt[]` still carries 18.75 as its fourth number, from before it meant the most the
+  integral can push. Core's guide: the whole pedal, 1.0.
 
 ## Aerosurfaces (task 2)
 
