@@ -12,7 +12,7 @@ Started 2026-10-26 on HeliSim Core 1.4.0.0. Built from the Bo 105 pack (`E:\bmkh
 | 1 | Pack scaffold from the Bo 105, renamed, Bo 105 values as `TODO(OH6A)` placeholders | **Done** - `hemtt check` clean |
 | 2 | Fuselage and wings generated from the OH-6A's `fm.p3d` | **Done** - `hemtt check` clean; not yet seen in game |
 
-## Open: the airstart's torque spike - next, before the UH-60
+## The airstart's torque spike - changed in Core 2026-12-17, the OH-6A's own log still to read
 
 Placed in the air with the engine on, the aircraft starts running and flies. The author, 2026-12-16: it works 90%, and the last 10% is
 a big torque spike as it catches up. The fix is Core's, planned for 2026-12-17. From `Arma3_x64_2026-12-16_21-40-38.rpt`, placed at
@@ -23,8 +23,12 @@ a big torque spike as it catches up. The fix is Core's, planned for 2026-12-17. 
 | Torque, % | 3.4 | 2.2 | 17.2 | 52.7 | 81.5 | 99.8 | 67.8 | 63.7 |
 | Rotor, % | 100.0 | 98.3 | 93.1 | 91.3 | 93.5 | 98.0 | 99.2 | 99.1 |
 
-The engine starts making almost no torque, so the rotor sags and the engine overshoots bringing it back. The cause in the code is not
-confirmed. To check first: `bmkhs_fnc_engineSeedRunning` starts the gas generator at idle speed, not at the speed the trim's torque needs.
+The engine starts making almost no torque, so the rotor sags and the engine overshoots bringing it back. From the code: the gas generator
+started at idle speed, its governor held the fuel at idle for the first moments, and the fuel then went wide open once the rotor had sagged.
+
+**Changed in Core 2026-12-17.** The engine now starts settled at the trim's torque. The author flew it 2026-12-17: the airstart works.
+That flight's log has only the AH-64D in it, with no spike. To see in an OH-6A log: torque near the trim's from the first row, and the
+rotor at about 99%, where it settled before. Nothing in this pack changed.
 
 ## HeliSim Core 1.6.2.0, Core's rigid body (2026-12-15) - FLOWN, AND GOOD
 
