@@ -26,18 +26,12 @@
 //  BLADE
 //  bladeRadius  - m
 //  bladeChord   - m
-//  bladeMass    - kg, one blade
+//  bladeMass    - kg, one blade. Core takes it as an even bar for the rotor's inertia about the mast.
+//  hingeOffsetRatio - main rotor: the flap hinge's distance from the mast over bladeRadius. Read by Core's branch dynamic-flapping only.
 //
-//  DISC TILT - min / mid / max in deg, interpolated from the centred stick. A rotor whose
-//  disc does not tilt declares zeroes.
-//
-//  coneAngle    - deg at full collective. Coning lifts the tips, so the thrust position
-//                 moves inboard and the disc carries a vertical arm.
-//  pitchLiftCoefTable / rollLiftCoefTable - main rotors only: the cyclic's lift coefficient by
-//                 stick (rows) and airspeed (columns, kt). The stick times it is added to the
-//                 blades' lift, whatever the collective. This is what makes
-//                 the fore/aft and left/right blades carry different lift, so the pitch and
-//                 roll moments come out of real forces at real positions.
+//  DISC
+//  lonCyclic / latCyclic - main rotor: min / mid / max blade pitch in deg, from the centred stick, + forward and
+//                 + left. Read by Core's branch dynamic-flapping only.
 //  gndEffValue  - thrust multiplier on the deck, fading to 1.0 by one rotor diameter up.
 //                 A rotor that does not sit in ground effect declares 1.0.
 //  reacTqScalar - scales the tangential blade drag that produces the yaw reaction. The same
@@ -68,40 +62,28 @@
 
             bladeRadius      = 4.015;     //m, 26.33 ft diameter
             bladeChord       = 0.1715;    //m, 6.75 in
-            bladeMass        = 7.500;     //kg, 16.5 lb
+            //AIAA 41018 p. 1045 gives the blade 1.16 slugs, 16.9 kg, heavier at the root. 13.2 is the even bar that gives the four blades
+            //  283 kg m2 about the mast, worked out, hub left out (Core's fits/oh6a.txt, AFTER THE FLIGHT 28). Was 7.5. Flown 2026-12-17 17:00, not retuned
+            bladeMass        = 13.200;    //kg
+            hingeOffsetRatio = 0.0349;    //0.46 ft / 13.17 ft, AIAA 41018 p. 1045. Flown 2026-12-17 17:00, not retuned
 
-            pitchFlapMin     = -10.0;     //deg
-            pitchFlapMid     =   0.0;
-            pitchFlapMax     =  20.0;
-            rollFlapMin      = -10.5;
-            rollFlapMid      =   0.0;
-            rollFlapMax      =   7.0;
-
-            coneAngle        = 3.7;   //deg at full collective: 2.5 in the hover, CR-3144 Table II-1 (PDF p34) blade inertia 63.49 kg m2
             gndEffValue      = 1.225;
             reacTqScalar     = 1.00;
             autoTorque       = 0.0399;    //per fpm of descent - the user's value, 2026-12-16. Not flown.
 
-            //Rows are the stick, + forward and + left; the blades' lift changes by the stick times the cell.
-            //ratefit.py --targets python/dev/fits/oh6a_targets.txt --wings-level-from 200, 2026-12-15: 80 deg/s pitch and 100
-            //  roll at full stick each way, 0 to 130 kt. Settled with the rotor and tail tables below. Flown 2026-12-16. Forward in the
-            //  hover is at the least a cell may be and reaches 94. 140 kt is 130's. Needs Core's damping of 2026-12-15 20:54.
-            pitchLiftCoefTable[] = {
-                         {"A/S",      0,     20,     40,     70,     90,    100,    120,    130,    140}
-                        ,{-1.00, 0.0587, 0.0022, 0.0634, 0.0837, 0.0994, 0.0926, 0.0909, 0.0880, 0.0880}
-                        ,{ 0.00, 0.0020, 0.0022, 0.0466, 0.0811, 0.0994, 0.0926, 0.0909, 0.0880, 0.0880}
-                        ,{ 1.00, 0.0020, 0.0122, 0.0466, 0.0811, 0.1188, 0.1377, 0.1788, 0.1996, 0.1996}
-                        };
-            rollLiftCoefTable[] = {
-                         {"A/S",      0,     20,     40,     70,     90,    100,    120,    130,    140}
-                        ,{-1.00, 0.0260, 0.0246, 0.0259, 0.0355, 0.0420, 0.0430, 0.0439, 0.0466, 0.0466}
-                        ,{ 0.00, 0.0260, 0.0246, 0.0259, 0.0355, 0.0420, 0.0430, 0.0439, 0.0466, 0.0466}
-                        ,{ 1.00, 0.0491, 0.0483, 0.0500, 0.0611, 0.0711, 0.0745, 0.0827, 0.0905, 0.0905}
-                        };
+            //Cyclic blade pitch in deg at the stick's stops and center, + forward and + left: CR-3144 Fig. II-2 (PDF p36), half the travel
+            //  each way, taking the blade angle as zero at the stick's center, which the report does not say. Core's branch dynamic-flapping reads these.
+            //  What the released Core reads, the cyclic tables, pitchFlap*, rollFlap* and coneAngle, is at 54e5854. Flown 2026-12-17 17:00, not retuned
+            lonCyclicMin     = -9.0;      //deg
+            lonCyclicMid     =  0.0;
+            lonCyclicMax     =  9.0;
+            latCyclicMin     = -5.0625;
+            latCyclicMid     =  0.0;
+            latCyclicMax     =  5.0625;
 
             //rotortables.py --bc 0.003 -0.074 2.365 --cg 0.054 0.837 -0.555 --hover 2200lb:62 2550lb:76 2640lb:80
             //  --curve 0:62 10:56 20:48 30:40 40:35 50:32 60:31 70:31 80:34 90:38 100:44 110:50 120:60 130:71
-            //  140:82 150:93 160:104 --mr 115, 2026-12-15, on the cyclic above. Flown 2026-12-16.
+            //  140:82 150:93 160:104 --mr 115, 2026-12-15, on the cyclic flown 2026-12-16 (54e5854). Flown 2026-12-16.
             //140-160 kt extended along the chart's last slope. No --cruise-pitch.
             liftCoefTable[] = {
                         {"A/S",     0,     10,     20,     30,     40,     50,     60,     70,     80,     90,    100,    110,    120,    130,    140,    150,    160,    180}
@@ -138,15 +120,6 @@
             bladeChord       = 0.1346;    //m, 5.3 in
             bladeMass        = 0.500;     //kg, 1.1 lb
 
-            //The tail disc does not tilt - pedal changes its pitch, not its plane.
-            pitchFlapMin     = 0.0;
-            pitchFlapMid     = 0.0;
-            pitchFlapMax     = 0.0;
-            rollFlapMin      = 0.0;
-            rollFlapMid      = 0.0;
-            rollFlapMax      = 0.0;
-
-            coneAngle        = 0.0;
             gndEffValue      = 1.0;
             reacTqScalar     = 1.00;
             autoTorque       = 0.0;

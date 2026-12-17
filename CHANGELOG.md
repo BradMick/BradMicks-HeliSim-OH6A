@@ -12,6 +12,14 @@ Needs BradMick's HeliSim 1.6.2.0. On an earlier one the cyclic only tilts the di
   on the ground with its engine running, not cold, seen 2026-12-17.
 
 ### Flight model
+- **The main rotor has its real weight.** `bladeMass` 7.5 -> 13.2 kg, worked out from a 16.9 kg blade (AIAA 41018 p. 1045): it speeds up
+  and slows down about 1.75 times slower. A lost blade pulls harder and wears the transmission. Flown 2026-12-17, on HeliSim's branch `dynamic-flapping` only.
+- **The disc's tilt and cone come from the blades**, branch `dynamic-flapping` only. `pitchLiftCoefTable[]`, `rollLiftCoefTable[]`, `pitchFlap*`,
+  `rollFlap*` and `coneAngle` are out; `lonCyclic*`, `latCyclic*` and `hingeOffsetRatio` take their place. Only HeliSim Core's branch `dynamic-flapping` reads the new
+  ones. The flown values are at `54e5854`. Flown 2026-12-17 with no table refitted: it flies well and is largely stable, with some instabilities.
+- **The fuselage has its own pitching moment**, branch `dynamic-flapping` only. The fuselage top's `coefTable[]` rows have a fourth number,
+  CM, from NASA TN D-1363 fig 15(c), and a row at 6 deg: 18 rows for 17. Only HeliSim Core's branch `dynamic-flapping` reads it. In the rig the pitch stiffness
+  is nearer the real aircraft's, and the forward cyclic, nose attitude and torque in cruise are further from it. Flown 2026-12-17.
 - **Core's rigid body flies the aircraft.** `useCoreRigidBody = 1`. The inertia is NASA CR-3144's
   (Fig. II-3b) at 2,200 lb - Ix 415, Iy 1,186, Iz 934, Ixz 127 kg m2 about the fuselage reference
   line, which is the model's level: `inertia[]` {1186, 415, 934}, `inertiaProducts[]` {0, 0, 127}

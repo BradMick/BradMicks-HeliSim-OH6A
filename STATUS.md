@@ -12,6 +12,27 @@ Started 2026-10-26 on HeliSim Core 1.4.0.0. Built from the Bo 105 pack (`E:\bmkh
 | 1 | Pack scaffold from the Bo 105, renamed, Bo 105 values as `TODO(OH6A)` placeholders | **Done** - `hemtt check` clean |
 | 2 | Fuselage and wings generated from the OH-6A's `fm.p3d` | **Done** - `hemtt check` clean; not yet seen in game |
 
+## Flapping blades and the blade's real weight - FLOWN, 2026-12-17, not retuned
+
+Branch `dynamic-flapping`, here and in HeliSim Core. Record: `oh6a.txt`, "AFTER THE FLIGHT" 28 to 37. How it works: Core's `docs/DYNAMIC_FLAPPING.md`.
+
+- The rig flies Core's flapping rotor of 2026-12-03 (`aa7ff41`) on the rigid body, with the blades' resistance to turning
+  added, following the lift as Core's damping does. Core's SQF has it on its branch `dynamic-flapping` since 2026-12-17.
+- `bladeMass` 7.5 -> 13.2, the main rotor: the rotor speeds up and slows down about 1.75 times slower. Works with today's Core.
+- `hingeOffsetRatio` 0.0349, `lonCyclic` 9.0 deg and `latCyclic` 5.0625 deg each way, the real aircraft's travel: read by Core's branch `dynamic-flapping` only.
+- `pitchFlap*`, `rollFlap*` and `coneAngle` are out, both rotors. The tilt and the cone are solved from the blades' lift, weight and spin.
+- A lost main blade pulls 68 kN, was 39, and now wears the transmission's mounts, which take 50.
+- **Flies only on Core's `dynamic-flapping` build** (`D:\bmkhs_helisim\.hemttout\build`, 2026-12-17 16:56). The two cyclic tables, `pitchFlap*`, `rollFlap*` and `coneAngle`, which the released Core reads, are not in it. They are at `54e5854`, on `release/0.1.2`. No table is refitted for this rotor.
+- The fuselage top's table has a fourth column, CM, the fuselage's own pitching moment (NASA TN D-1363, fig 15(c)). Core's branch and its rig
+  read it.
+- **Flown about 17:00** (`Arma3_x64_2026-12-17_16-58-34.rpt`), 234 s, to 120 kt: it flies well and is largely stable, with some
+  instabilities; nothing is retuned for this rotor. No script error in the log. Next is the retune.
+- In the rig, with that column and nothing refitted, it trims from 0 to 130 kt; 140 kt trimmed before the column and does not now.
+  Pitch stiffness is -181 Nm per deg at 100 kt and -306 at 130 (the real aircraft -16 and -30; -328 and -588 before the column).
+  Forward cyclic in level flight is 0.151 at 100 kt and 0.520 at 130 (real 0.39 and 0.72; 0.239 and 0.687 before), torque 48.1% and
+  87.2% (real 44 and 71). It resists pitching at 69% of the real aircraft's figure in the hover, 81% at 100 kt and 86% at 130.
+  Full aft gives 74 to 82 deg/s from 70 kt up, but with the collective down less than the flown cyclic. Numbers in the record.
+
 ## Hot Start in the editor - FLOWN, 2026-12-17
 
 A checkbox on `vn_air_oh6a_base`, from Core's `edenAttributes.hpp`. Ticked, on the ground, with a player aboard, the aircraft starts
@@ -514,8 +535,8 @@ First flight tests (2026-10-27): flies well. Changed after them - cyclic `rollLi
 `pitchLiftCoef` x 1.3 then x 1.1 (0.238 / 0.451); tail `liftCoefTable` x 1.5 then x 1.2, then x 0.7 and x 1.1 after later flights (x 1.386); tail drag at full left pedal
 0.2519 -> 0.0760, from ~50% torque to ~15% (estimate, no OH-6A figure).
 
-Blade masses (2026-10-27): main 7.5 kg, tail 0.5 kg (were the Bo 105's 25 / 1.49). Main rotor
-inertia 525 -> 161 kg m2 - Nr decays and recovers about three times faster.
+Blade masses: main 13.2 kg, tail 0.5 kg. The main was 7.5, 161 kg m2, until 2026-12-17; it is now 283 kg m2, worked out from
+AIAA 41018 p. 1045. Flown 2026-12-17 on Core's branch `dynamic-flapping` only. See the top of this file.
 
 Drivetrain (2026-10-27): engine output 6000 rpm, main rotor 484 rpm, tail rotor 3120 rpm -
 `gearRatio` 12.397 / 1.923 in `helisim_simpleRotor.hpp`, same in `rotorGearRatio[]`.
