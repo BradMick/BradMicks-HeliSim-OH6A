@@ -287,8 +287,8 @@ Fitted by Core's `docs/AIRCRAFT_GUIDE.md`, "Fitting the whole aircraft"; record 
 `python/dev/fits/oh6a.txt`, targets in `python/dev/fits/oh6a_targets.txt` (998 kg, NASA CR-3144; the
 cruise pedals from the Army's flight test, AD0855043 fig. 68).
 
-**Flies only on the local Core 1.6.2 build** (`D:\bmkhs_helisim\.hemttout\build`, 2026-12-15 15:19). It still calls
-itself 1.6.1.0, as the Workshop one does, and the Workshop one does not read the cyclic's tables. Write down which
+**Flies only on the local Core 1.6.2 build** (`D:\bmkhs_helisim\.hemttout\build`, 2026-12-15 15:19). Up to
+2026-12-16 it called itself 1.6.1.0, as the Workshop one does, and the Workshop one does not read the cyclic's tables. Write down which
 one a flight was on. The 07:15 flight was on Core's 07:12 build, with none of Core's changes above, and the pack's 07:14.
 
 New in the 07:14 build. Its figures are its own; the tables have been refitted since (above):
