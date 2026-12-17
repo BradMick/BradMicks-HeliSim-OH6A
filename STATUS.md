@@ -12,6 +12,22 @@ Started 2026-10-26 on HeliSim Core 1.4.0.0. Built from the Bo 105 pack (`E:\bmkh
 | 1 | Pack scaffold from the Bo 105, renamed, Bo 105 values as `TODO(OH6A)` placeholders | **Done** - `hemtt check` clean |
 | 2 | Fuselage and wings generated from the OH-6A's `fm.p3d` | **Done** - `hemtt check` clean; not yet seen in game |
 
+## The tail's zero on the expected pedal - FLOWN, 2026-12-17
+
+Record: `oh6a.txt`, "AFTER THE FLIGHT" 27. Three tail rows in place of five, solved by HeliSim Core's `tailfit.py`. The stops are the flown
+ones. Zero puts level flight at the expected pedal. `autoPedalLiftoff` -0.15 -> -0.17, the same thrust. No gain changed.
+
+| On the rig, deg/s | Flown table | Now |
+|---|---|---|
+| Hover, right pedal, quarter / half / full | 29 / 56 / 99 | 40 / 59 / 99 |
+| Hover, left | 30 / 56 / 99 | 30 / 56 / 99 |
+| 100 kt, left | 20 / 35 / 60 | 32 / 43 / 60 |
+| 100 kt, right | 19 / 35 / 60 | 20 / 36 / 60 |
+| Pedal key held 1.5 s in the hover, right / left, bench | 43 / 44 | 45 / 43 |
+
+- **Flown** on real pedals, `Arma3_x64_2026-12-17_10-03-35.rpt`, accepted. Auto pedal, the pedal keys and the -0.17 at lift-off are NOT FLOWN.
+- **As flown:** right pedal is weak at 20 to 40 kt, 9 at a quarter and 21 to 23 at half. Centered pedals on the ground push the nose left.
+
 ## The airstart's torque spike - FIXED in Core and FLOWN, 2026-12-17
 
 Placed in the air with the engine on, the aircraft starts running and flies. The author, 2026-12-16: it works 90%, and the last 10% is

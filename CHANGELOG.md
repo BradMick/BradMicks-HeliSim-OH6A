@@ -22,6 +22,10 @@ Needs BradMick's HeliSim 1.6.2.0. On an earlier one the cyclic only tilts the di
   test, AD0855043). Both rotors' tables are refitted. The pedals used to run out at speed: full left at 100 kt makes 9.6 kNm,
   was 2.7, and the ball can be centered to 110 kt, was 50. Half pedal gives 32 to 37 deg/s, but 21 to 23 to the right at 20 to
   40 kt. Flown 2026-12-15 17:05.
+- **Right pedal in the hover answers sooner, and the pedals sit where the real ones do.** The tail rotor's table is three rows, full left,
+  0 and full right. 0 puts level flight at the pedal expected: 0.20 left in the hover, 0.37 right at 100 kt, from the Army's flight test
+  (AD0855043) but for the hover's, the author's. In the rig a quarter of right pedal from the hover gives 40 deg/s, was 29, and a quarter
+  of left at 100 kt 32, was 20. Full pedal is as it was. Flown 2026-12-17, on real pedals.
 - **The fins lift as the short wings they are.** `dynPressureRatio` 0.840 -> 0.575 upper, 0.883 -> 0.505 lower, from the aspect
   ratios in CR-3144's Table II-1. Flown 2026-12-15 17:05.
 - **Auto pedal no longer fights a turn above 50 kt** (`pidAutoPedalAero[]` {0.3, 0.25, 0.1, 0.2} -> {0.15, 0.025, 0.015, 0.4}).
@@ -67,6 +71,7 @@ Needs BradMick's HeliSim 1.6.2.0. On an earlier one the cyclic only tilts the di
 - **Auto pedal rests at neutral on the skids and feeds in left pedal for lift-off**, 0.15 of it as the rotor takes the last quarter of
   the weight: `autoPedalLiftoff = -0.15`, which HeliSim 1.6.2 asks of every aircraft with skids. It used to wind over to full right in
   about three minutes, and the nose swung right at lift-off. Sized from flights at 1,088 kg. Flown 2026-12-16 06:24: the nose drifted 3 deg.
+  Now -0.17, the same thrust on the tail's new rows. NOT FLOWN.
 - **Known problem: past the hover a held pedal key is uneven** with auto pedal on. Of the 45 deg/s it asks it gives 16 to 42, by speed and by
   the key before it, and the nose comes back as much as 45 deg on release. Bench figures.
 - **Known problem: with the collective down, forward stick and roll are quick.** In the rig full forward gives 120 to 144 deg/s
