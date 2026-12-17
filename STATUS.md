@@ -14,9 +14,9 @@ Started 2026-10-26 on HeliSim Core 1.4.0.0. Built from the Bo 105 pack (`E:\bmkh
 
 ## HeliSim Core 1.6.2.0, Core's rigid body (2026-12-15) - FLOWN, AND GOOD
 
-**Changed since, the pack only, COMMITTED, NOT FLOWN:** the main rotor's `autoTorque` 0.0307 -> 0.0399, the user's 30% (record: `oh6a.txt`,
+**Changed since, the pack only, FLOWN, GOOD, COMMITTED:** the main rotor's `autoTorque` 0.0307 -> 0.0399, the user's 30% (record: `oh6a.txt`,
 "AFTER THE FLIGHT" 26). Core stays as flown.
-- **To fly:** collective down from height. The rotor reached 104.1% on 0.0307 and the pack's high mark is 105%, so it may pass it.
+- **The author, 2026-12-16: the autorotations are fine, checked.** No rotor speed from that flight is recorded here; it reached 104.1% on 0.0307.
 
 **Core and pack 2026-12-16 06:19: pedal taps, and the feet on the skids. FLOWN 06:24, GOOD, COMMITTED** (record: `oh6a.txt`,
 "AFTER THE FLIGHT" 25). Fly both together: the old pack on this Core logs a missing `autoPedalLiftoff` and lifts off at neutral.
