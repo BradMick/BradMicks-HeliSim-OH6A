@@ -4,6 +4,13 @@
 
 Needs BradMick's HeliSim 1.6.2.0. On an earlier one the cyclic only tilts the disc.
 
+### Editor
+- **Hot Start: a checkbox in the Eden editor.** Ticked, an aircraft placed on the ground with a player aboard starts with its engine
+  running. With nobody aboard, or only AI, it starts cold. Off by default. It is HeliSim Core's `edenAttributes.hpp`. Flown 2026-12-17.
+  ACE's "Enable IR marking lasers" checkbox no longer shows on the OH-6A, which has no turret or camera for that laser.
+- **Placed in the air with nobody aboard, it goes on the ground**, from HeliSim 1.6.2. It fell. Known bug, HeliSim's to fix: it is
+  on the ground with its engine running, not cold, seen 2026-12-17.
+
 ### Flight model
 - **Core's rigid body flies the aircraft.** `useCoreRigidBody = 1`. The inertia is NASA CR-3144's
   (Fig. II-3b) at 2,200 lb - Ix 415, Iy 1,186, Iz 934, Ixz 127 kg m2 about the fuselage reference

@@ -1,4 +1,5 @@
 #include "\bmkhs_helisim\fmOverride.hpp"
+#include "\bmkhs_helisim\edenAttributes.hpp"
 
 class CfgVehicles {
     class vn_helicopter_base;
@@ -10,6 +11,11 @@ class CfgVehicles {
     class vn_air_oh6a_base : vn_helicopter_base {
         //Core owns the force coefficients - packs cannot tune them
         BMKHS_FM_OVERRIDE
+
+        //The editor's Hot Start checkbox. Hides ACE's marking laser one, which does nothing here
+        class Attributes {
+            BMKHS_EDEN_HOT_START
+        };
 
         #include "bmkhs_oh6a_config.hpp"
     };

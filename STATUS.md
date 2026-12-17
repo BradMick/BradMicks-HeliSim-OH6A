@@ -12,6 +12,18 @@ Started 2026-10-26 on HeliSim Core 1.4.0.0. Built from the Bo 105 pack (`E:\bmkh
 | 1 | Pack scaffold from the Bo 105, renamed, Bo 105 values as `TODO(OH6A)` placeholders | **Done** - `hemtt check` clean |
 | 2 | Fuselage and wings generated from the OH-6A's `fm.p3d` | **Done** - `hemtt check` clean; not yet seen in game |
 
+## Hot Start in the editor - FLOWN, 2026-12-17
+
+A checkbox on `vn_air_oh6a_base`, from Core's `edenAttributes.hpp`. Ticked, on the ground, with a player aboard, the aircraft starts
+running; otherwise cold. Core does the starting, flown on the AH-64D the same day. Needs the Core build of 2026-12-17 11:37 or later.
+
+- **Flown** on `vn_b_air_oh6a_01` (`Arma3_x64_2026-12-17_13-24-46.rpt`): engine on, 99% rotor and 15% torque at the first row, 0.16 s.
+- **Not checked:** that the checkbox shows on the other variants.
+- **Bug to fix, in Core:** placed in the air with nobody aboard, the aircraft goes on the ground after a second, but running and not
+  cold. What is known is in Core's `docs/AIRCRAFT_GUIDE.md`, "Spawned in the air with nobody aboard".
+- It hides ACE's marking laser checkbox, which ACE puts on every aircraft. ACE's own log line says `vn_b_air_oh6a_01` has no camera or
+  turret for that laser (`Arma3_x64_2026-12-17_13-08-36.rpt`). The other variants were not in that log.
+
 ## The tail's zero on the expected pedal - FLOWN, 2026-12-17
 
 Record: `oh6a.txt`, "AFTER THE FLIGHT" 27. Three tail rows in place of five, solved by HeliSim Core's `tailfit.py`. The stops are the flown
