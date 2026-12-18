@@ -11,6 +11,17 @@ Needs HeliSim Core's branch of the same name.
   stick, torque within 0.5% of the chart, the pedal stops as flown. No side force: sidefit's rows swing sign. Gains unchanged.
   NOT FLOWN.
 
+### The AH-6J on the pack - flown in Arma 2026-12-18
+The pack flies as the AH-6J, a stand-in for RHS's MELB AH-6M until that has a pack of its own. Record: Core's `ah6j.txt`.
+- **Its fuselage and tail:** `ah6j.p3d`, through the wind tunnel; the stabilizer halves and the end plates split, each scaled
+  from its aspect ratio.
+- **Its rotor:** five blades, 8.34 m, 477 rpm (MD 530F Plus RFM). The tail rotor stays at the OH-6A's 3,120 rpm. Cone 4.88.
+- **Its mass:** empty 722 kg, 3,950 lb maximum, fitted at 3,000 lb. Inertia from the AH-6J DCS mod's `entry.lua`.
+- **Its engine, the 250-C30:** 650 shp; 80 psi on the torquemeter is 575 shp. The limits are from the TM's Fig 5-1. The
+  compressor map is built from one rating, TOP. It swings at a held collective at 15 and 20 fps.
+- **Fitted by the guide's order, steps 1 to 12:** 80 pitch and 100 roll at full stick, torque on the TM's chart within 0.3%
+  from 0 to 130 kt, a side force row, and the tail at 60 deg/s each way from 20 to 130 kt. Gains unchanged.
+
 ## 0.1.2.0
 
 Needs BradMick's HeliSim 1.6.2.0. On an earlier one the cyclic only tilts the disc.

@@ -18,7 +18,20 @@ Branch `surface-moment`, with Core's branch of the same name. A CM column on the
 the cyclic, the main rotor and the tail's zero row refitted, no side force (sidefit's rows swing sign), gains unchanged. Built
 21:53 for Arma; the DCS AH-6J carries the same tables. Saved as a commit before the flight. Detail: Core's `oh6a.txt` 43.
 
-Next: `ah6j.p3d`, the AH-6J's fuselage, into the pack and through the wind tunnel; flown in Arma before DCS.
+## The AH-6J on the pack - FLOWN, 2026-12-18
+
+The pack is the AH-6J's stand-in for RHS's MELB AH-6M, the next aircraft. `ah6j.p3d`, the 530F's rotor, the 250-C30 with the TM's
+limits, the DCS mod's inertia, and the guide's fit order steps 1 to 12 run in full. Built 2026-12-17. Record: Core's `ah6j.txt`.
+
+- **Flown** 2026-12-18 (`Arma3_x64_2026-12-18_06-12-56.rpt`), the user: "it flies really well". A little torque swing (in the run-up,
+  and below 22 fps); less stable in the autorotation: the nose went down with the stick centred, and right at 69 deg/s on the
+  power recovery.
+
+- **Misses in the rig:** aft stick with the collective down 89 / 71 / 49 deg/s at 70 / 100 / 130 kt, against step 2's 96 / 81 / 53;
+  the compressor map swings at a held collective at 15 and 20 fps; front drag 0.618, 2.6 times the OH-6A's; the hover unstable in
+  pitch with the controls held, -3.4 deg at 40 s.
+
+Next: fly it in Arma; then DCS.
 
 ## Hot Start in the editor - FLOWN, 2026-12-17
 

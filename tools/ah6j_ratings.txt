@@ -1,0 +1,5 @@
+#250-C30 rating (the AH-6J), sea level. One rating, the user 2026-12-17: 650 shp is the C30's flat rating at takeoff and
+#maximum continuous alike (Forecast International F642 p4, from FAA TCDS E4CE), so a second row at the same torque folds the map.
+#TOT: AH-6J Fig 5-1, 768 C 5 min. Torque: 650 over 718.75 shp. N1 estimated as the OH-6A's was - not in any source read.
+#name  FAT_C  N1     T45_C  torque
+TOP    15     1.000  768    0.904
