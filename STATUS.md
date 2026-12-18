@@ -12,6 +12,14 @@ Started 2026-10-26 on HeliSim Core 1.4.0.0. Built from the Bo 105 pack (`E:\bmkh
 | 1 | Pack scaffold from the Bo 105, renamed, Bo 105 values as `TODO(OH6A)` placeholders | **Done** - `hemtt check` clean |
 | 2 | Fuselage and wings generated from the OH-6A's `fm.p3d` | **Done** - `hemtt check` clean; not yet seen in game |
 
+## The fuselage's pitching moment and the refit on it - NOT FLOWN, 2026-12-17
+
+Branch `surface-moment`, with Core's branch of the same name. A CM column on the fuselage top, then the guide's fit order steps 1 to 12:
+the cyclic, the main rotor and the tail's zero row refitted, no side force (sidefit's rows swing sign), gains unchanged. Built
+21:53 for Arma; the DCS AH-6J carries the same tables. Saved as a commit before the flight. Detail: Core's `oh6a.txt` 43.
+
+Next: `ah6j.p3d`, the AH-6J's fuselage, into the pack and through the wind tunnel; flown in Arma before DCS.
+
 ## Hot Start in the editor - FLOWN, 2026-12-17
 
 A checkbox on `vn_air_oh6a_base`, from Core's `edenAttributes.hpp`. Ticked, on the ground, with a player aboard, the aircraft starts

@@ -1,5 +1,16 @@
 # Changelog
 
+## Not released: branch `surface-moment`
+
+Needs HeliSim Core's branch of the same name.
+
+### Flight model
+- **The fuselage top carries a pitching moment.** Its `coefTable[]` takes a fourth number, CM, from NASA TN D-1363 fig 15(c). The
+  pitch stiffness at speed is about half the flown build's in the rig. NOT FLOWN.
+- **The cyclic, the main rotor and the tail refitted on it**, the guide's fit order steps 1 to 12 (Core's `oh6a.txt` 43): 80 pitch and 100 roll at full
+  stick, torque within 0.5% of the chart, the pedal stops as flown. No side force: sidefit's rows swing sign. Gains unchanged.
+  NOT FLOWN.
+
 ## 0.1.2.0
 
 Needs BradMick's HeliSim 1.6.2.0. On an earlier one the cyclic only tilts the disc.
