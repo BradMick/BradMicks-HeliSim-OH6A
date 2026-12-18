@@ -12,6 +12,17 @@ Started 2026-10-26 on HeliSim Core 1.4.0.0. Built from the Bo 105 pack (`E:\bmkh
 | 1 | Pack scaffold from the Bo 105, renamed, Bo 105 values as `TODO(OH6A)` placeholders | **Done** - `hemtt check` clean |
 | 2 | Fuselage and wings generated from the OH-6A's `fm.p3d` | **Done** - `hemtt check` clean; not yet seen in game |
 
+## Flapping blades and the airfoil rotor - SET ASIDE, 2026-12-17
+
+The user went back to the released pack (`release/0.1.2`, `54e5854`) on HeliSim Core `release/1.6.2` (`c513a7a`), the last flown
+before this work. Everything below stays on branch `dynamic-flapping`, here and in Core.
+
+- **The airfoil main rotor** (Core's `oh6a.txt` 41 and 42, `DYNAMIC_FLAPPING.md`): NACA 0012 at the four 75% points, collective pitch
+  0.39 to 13.99 deg, the downwash solved, no main lift or drag table, no `autoTorque`. Flown 20:47 and 21:11. The user: more stable
+  at 21:11, but the torque still swings with cyclic, the large drops in torque have to go, forward pitch authority is short. The log:
+  torque 0 at 10 kt and 2,000 fpm down with the collective at half; Nr 120% in an autorotation; 0.9 forward stick 11 to 14 deg/s at
+  63 kt. The torque was not built as agreed (the profile drag per blade, not at the collective pitch for the whole disc).
+
 ## Flapping blades and the blade's real weight - FLOWN, 2026-12-17, not retuned
 
 Branch `dynamic-flapping`, here and in HeliSim Core. Record: `oh6a.txt`, "AFTER THE FLIGHT" 28 to 37. How it works: Core's `docs/DYNAMIC_FLAPPING.md`.

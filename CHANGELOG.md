@@ -17,6 +17,11 @@ Needs BradMick's HeliSim 1.6.2.0. On an earlier one the cyclic only tilts the di
 - **The disc's tilt and cone come from the blades**, branch `dynamic-flapping` only. `pitchLiftCoefTable[]`, `rollLiftCoefTable[]`, `pitchFlap*`,
   `rollFlap*` and `coneAngle` are out; `lonCyclic*`, `latCyclic*` and `hingeOffsetRatio` take their place. Only HeliSim Core's branch `dynamic-flapping` reads the new
   ones. The flown values are at `54e5854`. Flown 2026-12-17 with no table refitted: it flies well and is largely stable, with some instabilities.
+- **The main rotor's lift from an airfoil**, branch `dynamic-flapping` only, SET ASIDE 2026-12-17. `airfoil` "NACA 0012" (the
+  user's choice; the real blade is NACA 0015), `collectivePitchMin` 0.39 and `collectivePitchMax` 13.99 deg (CR-3144's 13.6 deg range,
+  the hover at 0.53 of the travel). The main rotor's lift and drag tables and both rotors' `autoTorque` are out. Flown 20:47 and
+  21:11: the torque swings with cyclic, drops to nothing in a steep slow descent, the rotor reaches 120% in an autorotation, and
+  forward pitch is short. The user went back to 0.1.2 on HeliSim 1.6.2. Record: Core's `oh6a.txt` 41 and 42.
 - **The fuselage has its own pitching moment**, branch `dynamic-flapping` only. The fuselage top's `coefTable[]` rows have a fourth number,
   CM, from NASA TN D-1363 fig 15(c), and a row at 6 deg: 18 rows for 17. Only HeliSim Core's branch `dynamic-flapping` reads it. In the rig the pitch stiffness
   is nearer the real aircraft's, and the forward cyclic, nose attitude and torque in cruise are further from it. Flown 2026-12-17.
