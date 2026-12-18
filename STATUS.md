@@ -12,6 +12,14 @@ Started 2026-10-26 on HeliSim Core 1.4.0.0. Built from the Bo 105 pack (`E:\bmkh
 | 1 | Pack scaffold from the Bo 105, renamed, Bo 105 values as `TODO(OH6A)` placeholders | **Done** - `hemtt check` clean |
 | 2 | Fuselage and wings generated from the OH-6A's `fm.p3d` | **Done** - `hemtt check` clean; not yet seen in game |
 
+## The tail on the hover pedal at 0.6 left - FLOWN, 2026-12-18
+
+Record: Core's `oh6a.txt`, "AFTER THE FLIGHT" 44. The 40% pedal margin read as 0.4 of the left side's travel left, so the hover
+trims at -0.6 (it was -0.2). `tailfit.py`: full left 60 deg/s hot and heavy, 60 each way from 20 to 130 kt, full right in the hover
+on the straight line through the trim, reverse thrust. Flown in Arma 15:46 (`Arma3_x64_2026-12-18_15-46-26.rpt`): "it flies just
+fine, better than fine, and it responds exactly as expected". Open: about 7 deg of sideslip in cruise, wings level, ball centered.
+Not flown in DCS yet.
+
 ## Hot Start in the editor - FLOWN, 2026-12-17
 
 A checkbox on `vn_air_oh6a_base`, from Core's `edenAttributes.hpp`. Ticked, on the ground, with a player aboard, the aircraft starts

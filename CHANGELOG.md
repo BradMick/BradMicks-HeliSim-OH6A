@@ -12,6 +12,10 @@ Needs BradMick's HeliSim 1.6.2.0. On an earlier one the cyclic only tilts the di
   on the ground with its engine running, not cold, seen 2026-12-17.
 
 ### Flight model
+- **The tail rotor refitted on the hover pedal at 0.6 left, 2026-12-18.** The 40% pedal margin is 0.4 of the left side's travel
+  left to its stop; it had been read as the whole travel's, 0.2 left. Full left gives 60 deg/s hot and heavy, full pedal 60 each
+  way from 20 to 130 kt, and full right in the hover is reverse thrust, far faster than left. Flown in Arma 15:46: "it flies
+  just fine, better than fine, and it responds exactly as expected". DCS's AH-6J has the same rows.
 - **Core's rigid body flies the aircraft.** `useCoreRigidBody = 1`. The inertia is NASA CR-3144's
   (Fig. II-3b) at 2,200 lb - Ix 415, Iy 1,186, Iz 934, Ixz 127 kg m2 about the fuselage reference
   line, which is the model's level: `inertia[]` {1186, 415, 934}, `inertiaProducts[]` {0, 0, 127}
