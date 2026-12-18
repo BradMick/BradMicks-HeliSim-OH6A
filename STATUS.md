@@ -31,7 +31,17 @@ limits, the DCS mod's inertia, and the guide's fit order steps 1 to 12 run in fu
   the compressor map swings at a held collective at 15 and 20 fps; front drag 0.618, 2.6 times the OH-6A's; the hover unstable in
   pitch with the controls held, -3.4 deg at 40 s.
 
-Next: fly it in Arma; then DCS.
+- **The tail from the NACA 0012, FLOWN 2026-12-18 09:00** (`Arma3_x64_2026-12-18_09-00-17.rpt`): five pedal rows from the
+  airfoil, hover pedal -0.6, 60 deg/s at every speed; `autoPedalLiftoff` -0.55. The user: flyable, but the pedals feel very off,
+  no right pedal comes in with forward speed. Detail: Core's `ah6j.txt`.
+
+- **The fit order again from step 2 on that tail - steps 2 to 10 run, NOT FLOWN.** Started from the 09:00 build's cyclic, main
+  rotor and side force. The cyclic unchanged; the main rotor refitted with every trim at the expected pedal; the side force taken
+  out (its rows swing sign), which puts the bank at no sideslip at -6.8 deg at 130 kt against -3.0; the tail rows refitted.
+  Step 11, the gains: skipped, the forces functionally the same. Built 2026-12-18 14:02. The DCS AH-6J carries the same config,
+  installed.
+
+Next: finish the order, build, fly it in Arma; then DCS.
 
 ## Hot Start in the editor - FLOWN, 2026-12-17
 

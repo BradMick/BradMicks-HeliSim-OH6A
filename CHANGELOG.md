@@ -21,6 +21,12 @@ The pack flies as the AH-6J, a stand-in for RHS's MELB AH-6M until that has a pa
   compressor map is built from one rating, TOP. It swings at a held collective at 15 and 20 fps.
 - **Fitted by the guide's order, steps 1 to 12:** 80 pitch and 100 roll at full stick, torque on the TM's chart within 0.3%
   from 0 to 130 kt, a side force row, and the tail at 60 deg/s each way from 20 to 130 kt. Gains unchanged.
+- **Its tail rotor from the NACA 0012:** five pedal rows from the airfoil on +23 / -13 deg of blade pitch, scaled and shifted per
+  airspeed so the trim sits on the expected pedal (-0.6 in the hover) and full left gives 60 deg/s. `autoPedalLiftoff` -0.55.
+  Flown 2026-12-18 09:00: flyable, but no right pedal comes in with forward speed.
+- **The fit order again from step 2 on that tail,** from the flown cyclic, main rotor and side force, steps 2 to 10 run. The
+  cyclic unchanged. The main rotor refitted with every trim at the expected pedal. No side force: sidefit's rows swing sign
+  (-0.0032 / +0.0202 / +0.0570). The tail rows refitted on it. Gains unchanged: the forces are functionally the same. NOT FLOWN.
 
 ## 0.1.2.0
 
