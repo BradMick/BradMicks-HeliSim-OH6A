@@ -12,6 +12,14 @@ Needs BradMick's HeliSim 1.6.2.0. On an earlier one the cyclic only tilts the di
   on the ground with its engine running, not cold, seen 2026-12-17.
 
 ### Flight model
+- **The fuselage makes its own pitching and yawing moment, and every table is refitted on it, 2026-12-18.** Needs HeliSim 1.6.2's
+  fourth `coefTable[]` number. The top's moment is NASA TN D-1363's (model B, fig 15(c)). The side's slope is set so the rig's yaw
+  stiffness at 100 kt is the OH-6A's in NASA CR-3144 (Table II-4, case 20, 276 Nm per deg of sideslip), faired to 20 deg and into
+  Padfield's Table 4B.4 past 70. The cyclic, the main rotor, the tail rotor and a new `sideForceCorrection[]` are refitted on the
+  guide's steps; the gains are unchanged. In the rig: pitch 80 and roll 100 from 20 to 130 kt, full pedal 60 each way from 20 to
+  130 kt but 43 to the right at 30 kt, 60 to the left hot and heavy, the static yaw stiffness negative (stable) at every speed
+  checked. DCS's AH-6J has the same rows. Flown in Arma 18:31 and DCS 18:26: "okay, finally, we're good to go". The sideslip in
+  cruise, the reason for it, is about what it was: 7 deg from 70 to 110 kt, wings level, ball centered.
 - **The tail rotor refitted on the hover pedal at 0.6 left, 2026-12-18.** The 40% pedal margin is 0.4 of the left side's travel
   left to its stop; it had been read as the whole travel's, 0.2 left. Full left gives 60 deg/s hot and heavy, full pedal 60 each
   way from 20 to 130 kt, and full right in the hover is reverse thrust, far faster than left. Flown in Arma 15:46: "it flies

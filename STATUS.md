@@ -12,6 +12,27 @@ Started 2026-10-26 on HeliSim Core 1.4.0.0. Built from the Bo 105 pack (`E:\bmkh
 | 1 | Pack scaffold from the Bo 105, renamed, Bo 105 values as `TODO(OH6A)` placeholders | **Done** - `hemtt check` clean |
 | 2 | Fuselage and wings generated from the OH-6A's `fm.p3d` | **Done** - `hemtt check` clean; not yet seen in game |
 
+## The fuselage moment and the retune - FLOWN, 2026-12-18
+
+Flown in Arma 18:31 (`Arma3_x64_2026-12-18_18-31-34.rpt`, 1,272 kg) and DCS 18:26: "okay, finally, we're good to go". Cruise
+sideslip, wings level, ball centered: 5.0 / 7.1 / 7.2 deg at 50-70 / 70-90 / 90-110 kt, was 7.5 / 7.4 / 7.1. Still open.
+
+Record: Core's `oh6a.txt`, "AFTER THE FLIGHT" 45. For the sideslip in cruise. The fuselage top and side carry a moment column (top
+NASA TN D-1363; side slope from NASA CR-3144 Table II-4 at 100 kt, into Padfield Table 4B.4). Then the guide's D1 to D12 in full:
+cyclic, main rotor, `sideForceCorrection[]`, tail rotor; gains left as they were (the author). Built in Arma and DCS 2026-12-18
+(DLLs 18:22). Needs the local HeliSim 1.6.2 build of the same day.
+
+| Rig, 998 kg | 100 kt | 130 kt |
+|---|---|---|
+| Bank, deg (target) | -2.08 (-2.1) | -3.12 (-3.0) |
+| Nose, deg (target) | -3.29 (-2.9) | -5.12 (-6.0) |
+| Yaw stiffness, kNm per deg (CR-3144) | -0.27 (-0.276) | -0.46 (-0.433) |
+
+- **Misses in the rig:** full forward stick in the hover 94 deg/s for 80; full pedal at 10 kt 85 left and 240 right for 60; full
+  right pedal at 30 kt 43 for 60; the rig's pitch and sideslip flown UNSTABLE at some speeds (`oh6a.txt` 45, D10).
+- **The 100 kt slope was Claude's pick**, taken when the author said to go on; CR-3144's 130 kt would be 0.001852 per deg (433 Nm
+  per deg). The author's to change.
+
 ## The tail on the hover pedal at 0.6 left - FLOWN, 2026-12-18
 
 Record: Core's `oh6a.txt`, "AFTER THE FLIGHT" 44. The 40% pedal margin read as 0.4 of the left side's travel left, so the hover
