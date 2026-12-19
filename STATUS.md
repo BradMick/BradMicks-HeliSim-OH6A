@@ -15,7 +15,7 @@ Started 2026-10-26 on HeliSim Core 1.4.0.0. Built from the Bo 105 pack (`E:\bmkh
 ## The fuselage moment and the retune - FLOWN, 2026-12-18
 
 Flown in Arma 18:31 (`Arma3_x64_2026-12-18_18-31-34.rpt`, 1,272 kg) and DCS 18:26: "okay, finally, we're good to go". Cruise
-sideslip, wings level, ball centered: 5.0 / 7.1 / 7.2 deg at 50-70 / 70-90 / 90-110 kt, was 7.5 / 7.4 / 7.1. Still open.
+sideslip, wings level, ball centered: 5.0 / 7.1 / 7.2 deg at 50-70 / 70-90 / 90-110 kt, was 7.5 / 7.4 / 7.1. The author: "the sideslip is 100% not correct, but it flies". Still open.
 
 Record: Core's `oh6a.txt`, "AFTER THE FLIGHT" 45. For the sideslip in cruise. The fuselage top and side carry a moment column (top
 NASA TN D-1363; side slope from NASA CR-3144 Table II-4 at 100 kt, into Padfield Table 4B.4). Then the guide's D1 to D12 in full:
