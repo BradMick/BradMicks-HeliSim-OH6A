@@ -12,6 +12,19 @@ Started 2026-10-26 on HeliSim Core 1.4.0.0. Built from the Bo 105 pack (`E:\bmkh
 | 1 | Pack scaffold from the Bo 105, renamed, Bo 105 values as `TODO(OH6A)` placeholders | **Done** - `hemtt check` clean |
 | 2 | Fuselage and wings generated from the OH-6A's `fm.p3d` | **Done** - `hemtt check` clean; not yet seen in game |
 
+## Auto pedal moves with the collective - FLOWN IN ARMA AND DCS, 2026-12-24
+
+The user: "i think we've got it now, i'm happy with this" (`Arma3_x64_2026-12-24_10-53-17.rpt`, to 61 kt; DCS 10:49, no flight log). Slowing from 20
+to 5 kt the nose stayed within 3.2 deg, 3.8 deg/s at the most, with the collective going 0.47 to 0.69.
+
+Both flights of 2026-12-24 (the user): auto pedal lags slowing into the hover. The user's design: the pedal is fed forward with the
+collective, fades out as the aircraft accelerates, and washes back in as it slows. `autoPedalCollective[] = {1.04, 20}`: the OGE hover at 998 kg,
+0.715 left on 0.688 of collective, gone by 20 kt (the user's go; it was built at 40 first and not flown). `autoPedalLiftoff` is removed. No other row changed. Core and pack ship together. In
+Arma's build and DCS's AH-6J. The bench's figures are at the end of Core's `oh6a.txt`.
+
+- **Not flown on it:** the pedal keys.
+- **Not applied, not needed so far:** `pidAutoPedalNtt[]` {0.02, 0.004, 0.02, 1.0}, benched.
+
 ## The retune on the user's pedal curve - FLOWN IN ARMA, 2026-12-24
 
 The user: "this is overall pretty solid....it's stable, and i'm pretty happy with it" (`Arma3_x64_2026-12-24_07-06-09.rpt`, to 114 kt). Pedal
@@ -34,8 +47,7 @@ hover stays. In Arma's build and DCS's AH-6J.
 - **Misses:** forward stick in the hover 94 for 80; full right pedal in the hover 240 for full left's 60.
 - **Open:** auto pedal's forward row is 1.2 to 1.6 times weaker on this tail, to be sized on the coming flight's log (turns, a climb, a collective
   drop); its nose-to-tail row is still the Bo 105's; the cruise sideslip.
-- **Next: auto pedal lags slowing into the hover** (the user, both sims, 2026-12-24). It is `pidAutoPedalNtt[]`, still the Bo 105's: too little
-  damping. Then turns, a climb and a collective drop for the forward row.
+- **Next:** turns, a climb and a collective drop for the forward row.
 ## The pedals neutral at 80 kt - FLOWN IN DCS, 2026-12-23
 
 The user: "quite happy, she flies nice, needs a good tune". Pedal authority "way high", about 50% off to start; settled 2026-12-24: it stays. Halving `yawRate` moves the hover pedal further left, so settle how before the run. Flight in Core's `oh6a.txt`.

@@ -12,6 +12,9 @@ Needs BradMick's HeliSim 1.6.2.0. On an earlier one the cyclic only tilts the di
   on the ground with its engine running, not cold, seen 2026-12-17.
 
 ### Flight model
+- **Auto pedal moves with the collective, 2026-12-24.** `autoPedalCollective[] = {1.04, 20}`: the foot comes in with the lever at the pickup
+  and as the aircraft slows into the hover, and has faded out by 20 kt. It replaces `autoPedalLiftoff`. Needs HeliSim 1.6.2's.
+  DCS's AH-6J has the same row. Flown in both 2026-12-24.
 - **Retuned on the new tail, 2026-12-24.** The cyclic, main rotor, side force and tail tables are fitted again on the guide's steps. In the
   rig torque is within 0.1 points of the chart from 0 to 130 kt (up to 1.2 off before), and full stick gives 77 to 81 deg/s of pitch and 99
   to 102 of roll from 20 to 130 kt. `autoPedalLiftoff` -0.17 -> -0.58, the pilot's own pedal at lift-off. DCS's AH-6J has the same rows.
