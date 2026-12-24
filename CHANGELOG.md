@@ -14,7 +14,7 @@ Needs BradMick's HeliSim 1.6.2.0. On an earlier one the cyclic only tilts the di
 ### Flight model
 - **Retuned on the new tail, 2026-12-24.** The cyclic, main rotor, side force and tail tables are fitted again on the guide's steps. In the
   rig torque is within 0.1 points of the chart from 0 to 130 kt (up to 1.2 off before), and full stick gives 77 to 81 deg/s of pitch and 99
-  to 102 of roll from 20 to 130 kt. `autoPedalLiftoff` -0.17 -> -0.69, the same thrust on the new tail. DCS's AH-6J has the same rows.
+  to 102 of roll from 20 to 130 kt. `autoPedalLiftoff` -0.17 -> -0.58, the pilot's own pedal at lift-off. DCS's AH-6J has the same rows.
   Flown in Arma 2026-12-24, but for auto pedal.
 - **The pedals stay near the middle at speed, 2026-12-24.** Level flight's pedal is one smooth curve from the hover, neutral at 80 kt and
   0.25 left at 130 kt (the user), where it was 0.95 left. In the rig a quarter of right pedal at 130 kt turns the nose at 41 deg/s, was 153.

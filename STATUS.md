@@ -30,11 +30,12 @@ hover stays. In Arma's build and DCS's AH-6J.
 | Full aft, collective down, 70 / 100 / 130 kt, deg/s | 82 / 65 / 32 | 83 / 66 / 33 |
 | UNSTABLE in pitch, kt, awareness | 20, 120, 130, of the seven run | 0, 10, 20 |
 
-- **`autoPedalLiftoff` -0.17 -> -0.69**, worked out for the thrust it was set for, NOT FLOWN: the pilot's own lift-off took 0.58. No other gain changed.
+- **`autoPedalLiftoff` -0.17 -> -0.58**, the pilot's own pedal at lift-off on that flight. Flown on auto pedal 2026-12-24 09:16. No other gain changed.
 - **Misses:** forward stick in the hover 94 for 80; full right pedal in the hover 240 for full left's 60.
 - **Open:** auto pedal's forward row is 1.2 to 1.6 times weaker on this tail, to be sized on the coming flight's log (turns, a climb, a collective
   drop); its nose-to-tail row is still the Bo 105's; the cruise sideslip.
-- **Next:** a flight on auto pedal, lift-off, turns, a climb and a collective drop, to settle its rows.
+- **Next: auto pedal lags slowing into the hover** (the user, both sims, 2026-12-24). It is `pidAutoPedalNtt[]`, still the Bo 105's: too little
+  damping. Then turns, a climb and a collective drop for the forward row.
 ## The pedals neutral at 80 kt - FLOWN IN DCS, 2026-12-23
 
 The user: "quite happy, she flies nice, needs a good tune". Pedal authority "way high", about 50% off to start; settled 2026-12-24: it stays. Halving `yawRate` moves the hover pedal further left, so settle how before the run. Flight in Core's `oh6a.txt`.
