@@ -12,10 +12,32 @@ Started 2026-10-26 on HeliSim Core 1.4.0.0. Built from the Bo 105 pack (`E:\bmkh
 | 1 | Pack scaffold from the Bo 105, renamed, Bo 105 values as `TODO(OH6A)` placeholders | **Done** - `hemtt check` clean |
 | 2 | Fuselage and wings generated from the OH-6A's `fm.p3d` | **Done** - `hemtt check` clean; not yet seen in game |
 
+## The retune on the user's pedal curve - FLOWN IN ARMA, 2026-12-24
+
+The user: "this is overall pretty solid....it's stable, and i'm pretty happy with it" (`Arma3_x64_2026-12-24_07-06-09.rpt`, to 114 kt). Pedal
+0.15 left with under 1 deg of sideslip from 90 to 110 kt.
+
+Record: the end of Core's `oh6a.txt`, the last two sections. The guide's table D, steps 1 to 12, twice in the day: first on the power curve's
+pedal, then on the user's own curve, smooth from the hover, neutral at 80 kt and 0.25 left at 130 (it was 0.95). Full left's 60 deg/s in the
+hover stays. In Arma's build and DCS's AH-6J.
+
+| Rig, 998 kg | Flown 2026-12-23 | Now |
+|---|---|---|
+| Level flight pedal, 100 / 120 / 130 kt | 0.26 / 0.67 / 0.95 left | 0.12 / 0.21 / 0.25 left |
+| A quarter of right pedal, 120 / 130 kt, deg/s | 67 / 153 | 38 / 41 |
+| Torque, 0 to 130 kt, most off the chart, points | 1.2 | 0.1 |
+| Full stick, 20 to 130 kt, pitch / roll, deg/s, for 80 / 100 | 80 to 84 / 97 to 101 | 77 to 81 / 99 to 102 |
+| Full aft, collective down, 70 / 100 / 130 kt, deg/s | 82 / 65 / 32 | 83 / 66 / 33 |
+| UNSTABLE in pitch, kt, awareness | 20, 120, 130, of the seven run | 0, 10, 20 |
+
+- **`autoPedalLiftoff` -0.17 -> -0.69**, worked out for the thrust it was set for, NOT FLOWN: the pilot's own lift-off took 0.58. No other gain changed.
+- **Misses:** forward stick in the hover 94 for 80; full right pedal in the hover 240 for full left's 60.
+- **Open:** auto pedal's forward row is 1.2 to 1.6 times weaker on this tail, to be sized on the coming flight's log (turns, a climb, a collective
+  drop); its nose-to-tail row is still the Bo 105's; the cruise sideslip.
+- **Next:** a flight on auto pedal, lift-off, turns, a climb and a collective drop, to settle its rows.
 ## The pedals neutral at 80 kt - FLOWN IN DCS, 2026-12-23
 
-The user: "quite happy, she flies nice, needs a good tune". **Next, 2026-12-24: the retune.** Pedal authority is "way high", the user's start is
-about 50% off. Halving `yawRate` moves the hover pedal further left, so settle how before the run. Flight in Core's `oh6a.txt`.
+The user: "quite happy, she flies nice, needs a good tune". Pedal authority "way high", about 50% off to start; settled 2026-12-24: it stays. Halving `yawRate` moves the hover pedal further left, so settle how before the run. Flight in Core's `oh6a.txt`.
 
 The user, after the 65 kt version below: "let's make the pedals neutral by 80 kts". The same `tailfit.py` run with that one number changed.
 
