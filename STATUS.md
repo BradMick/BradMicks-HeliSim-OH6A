@@ -22,7 +22,7 @@ collective, fades out as the aircraft accelerates, and washes back in as it slow
 0.715 left on 0.688 of collective, gone by 20 kt (the user's go; it was built at 40 first and not flown). `autoPedalLiftoff` is removed. No other row changed. Core and pack ship together. In
 Arma's build and DCS's AH-6J. The bench's figures are at the end of Core's `oh6a.txt`.
 
-- **The pedal keys and forward flight:** flown in DCS, no issues (the user, 2026-12-24), not logged. Not flown in Arma yet. The forward row stays.
+- **The pedal keys and forward flight:** flown in DCS, no issues (the user, 2026-12-24), not logged. Settled for Arma too, the same code (the user). The forward row stays.
 - **Not applied, not needed so far:** `pidAutoPedalNtt[]` {0.02, 0.004, 0.02, 1.0}, benched.
 
 ## The retune on the user's pedal curve - FLOWN IN ARMA, 2026-12-24
@@ -47,7 +47,7 @@ hover stays. In Arma's build and DCS's AH-6J.
 - **Misses:** forward stick in the hover 94 for 80; full right pedal in the hover 240 for full left's 60.
 - **Open:** auto pedal's forward row is 1.2 to 1.6 times weaker on this tail, to be sized on the coming flight's log (turns, a climb, a collective
   drop); its nose-to-tail row is still the Bo 105's; the cruise sideslip.
-- **Flown in DCS since, above; Arma to follow:** turns, a climb and a collective drop for the forward row.
+- **Settled since, above:** turns, a climb and a collective drop for the forward row.
 ## The pedals neutral at 80 kt - FLOWN IN DCS, 2026-12-23
 
 The user: "quite happy, she flies nice, needs a good tune". Pedal authority "way high", about 50% off to start; settled 2026-12-24: it stays. Halving `yawRate` moves the hover pedal further left, so settle how before the run. Flight in Core's `oh6a.txt`.
