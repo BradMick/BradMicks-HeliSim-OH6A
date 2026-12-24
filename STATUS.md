@@ -12,6 +12,23 @@ Started 2026-10-26 on HeliSim Core 1.4.0.0. Built from the Bo 105 pack (`E:\bmkh
 | 1 | Pack scaffold from the Bo 105, renamed, Bo 105 values as `TODO(OH6A)` placeholders | **Done** - `hemtt check` clean |
 | 2 | Fuselage and wings generated from the OH-6A's `fm.p3d` | **Done** - `hemtt check` clean; not yet seen in game |
 
+## The pedals from the power curve - FLOWN IN DCS, 2026-12-23
+
+The user: "flies really nice in dcs". Not flown in Arma.
+
+Record: the end of Core's `oh6a.txt`. `tailfit.py`, 60 deg/s and neutral at 65 kt, the user's. Only the tail tables changed: the cyclic,
+main rotor, side force and gains were left alone, so it is not a whole guide fit. In Arma's build and DCS's AH-6J.
+
+| Rig, 998 kg | 0 kt | 40 | 70 | 100 | 120 | 130 |
+|---|---|---|---|---|---|---|
+| Level flight pedal | 0.72 left | 0.09 left | 0 | 0.30 left | 0.67 left | 0.93 left |
+| Full pedal, left / right, deg/s | 60 / 240 | 36 / 73 | 38 / 59 | 42 / 79 | 42 / 138 | 42 / 197 |
+
+- **Little left pedal at speed**, 0.07 from the stop at 130 kt, and right pedal is quick past 110. The lift cells at 130 and 140 kt reach 14.4,
+  where the tail before had 0.54.
+- **`autoPedalLiftoff` -0.17 and the auto pedal and pedal key rows** are still sized for older tails.
+- The 1.6.1 version is on `hotfix/pedal-tables`, flown and set aside: Core 1.6.1's rotor has no pitch authority with the collective down.
+
 ## The fuselage moment and the retune - FLOWN, 2026-12-18
 
 Flown in Arma 18:31 (`Arma3_x64_2026-12-18_18-31-34.rpt`, 1,272 kg) and DCS 18:26: "okay, finally, we're good to go". Cruise

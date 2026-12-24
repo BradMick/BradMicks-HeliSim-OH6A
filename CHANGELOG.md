@@ -12,6 +12,9 @@ Needs BradMick's HeliSim 1.6.2.0. On an earlier one the cyclic only tilts the di
   on the ground with its engine running, not cold, seen 2026-12-17.
 
 ### Flight model
+- **The pedals follow the power curve, 2026-12-23.** The tail rotor is refitted with Core's new `tailfit.py`: full left turns the nose at
+  60 deg/s in the hover, zero pedal cancels the torque on the ground, and level flight is neutral at 65 kt (the user), with more left
+  pedal either side of it. In place of the tail below; nothing else changed. DCS's AH-6J has the same rows. Flown in DCS 2026-12-23: "flies really nice in dcs". Not flown in Arma.
 - **The fuselage makes its own pitching and yawing moment, and every table is refitted on it, 2026-12-18.** Needs HeliSim 1.6.2's
   fourth `coefTable[]` number. The top's moment is NASA TN D-1363's (model B, fig 15(c)). The side's slope is set so the rig's yaw
   stiffness at 100 kt is the OH-6A's in NASA CR-3144 (Table II-4, case 20, 276 Nm per deg of sideslip), faired to 20 deg and into
