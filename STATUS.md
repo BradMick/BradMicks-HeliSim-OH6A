@@ -12,7 +12,22 @@ Started 2026-10-26 on HeliSim Core 1.4.0.0. Built from the Bo 105 pack (`E:\bmkh
 | 1 | Pack scaffold from the Bo 105, renamed, Bo 105 values as `TODO(OH6A)` placeholders | **Done** - `hemtt check` clean |
 | 2 | Fuselage and wings generated from the OH-6A's `fm.p3d` | **Done** - `hemtt check` clean; not yet seen in game |
 
-## The pedals from the power curve - FLOWN IN DCS, 2026-12-23
+## The pedals neutral at 80 kt - FLOWN IN DCS, 2026-12-23
+
+The user: "quite happy, she flies nice, needs a good tune". **Next, 2026-12-24: the retune.** Pedal authority is "way high", the user's start is
+about 50% off. Halving `yawRate` moves the hover pedal further left, so settle how before the run. Flight in Core's `oh6a.txt`.
+
+The user, after the 65 kt version below: "let's make the pedals neutral by 80 kts". The same `tailfit.py` run with that one number changed.
+
+| Rig, 998 kg | 0 kt | 40 | 70 | 80 | 100 | 120 | 130 |
+|---|---|---|---|---|---|---|---|
+| Level flight pedal | 0.72 left | 0.03 left | 0.08 right | 0.03 left | 0.26 left | 0.67 left | 0.95 left |
+| Full pedal, left / right, deg/s | 60 / 240 | 36 / 67 | 38 / 54 | 40 / 60 | 42 / 75 | 42 / 144 | 42 / 172 |
+
+A quarter of right pedal gives 67 deg/s at 120 kt and 153 at 130; half gives 208 at 130. The lift cells there reach 20.7.
+`autoPedalLiftoff` and the auto pedal and pedal key rows are still sized for older tails.
+
+## The pedals neutral at 65 kt - FLOWN IN DCS, 2026-12-23
 
 The user: "flies really nice in dcs". Not flown in Arma.
 
