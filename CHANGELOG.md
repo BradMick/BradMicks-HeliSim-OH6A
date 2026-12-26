@@ -12,6 +12,12 @@ Needs BradMick's HeliSim 1.6.2.0. On an earlier one the cyclic only tilts the di
   on the ground with its engine running, not cold, seen 2026-12-17.
 
 ### Flight model
+- **A small stick move does the same at every airspeed, 2026-12-26.** 7.5 deg/s for a tenth of the stick in pitch and roll, where pitch went from 2.7 at 20 kt
+  to 10 at 130 and roll was 8 to 9.5, the user's choice. In the rig roll is softer at every speed; pitch is softer from 90 kt up, about the same at 70, and
+  stronger in the hover and to 40 kt. Full aft with the collective down is weaker from 70 kt up. The cyclic, main rotor, side force and tail are refitted on Core's guide, to 130 kt, where the
+  chart ends. Held keys ask 33 deg/s in pitch and 52 in roll, from 60 and 75. The trim is the stick's and the pedals' zero, HeliSim 1.6.2's. Flown in Arma 2026-12-26, to 123 kt, on the stick; the keys, auto pedal and the
+  collective down not flown.
+- **Ground effect by the rotor hub's height, 2026-12-26,** HeliSim 1.6.2's: `gndEffValue` 1.338, the same 22.5% on the skids as before. Flown 2026-12-26.
 - **Auto pedal moves with the collective, 2026-12-24.** `autoPedalCollective[] = {1.04, 20}`: the foot comes in with the lever at the pickup
   and as the aircraft slows into the hover, and has faded out by 20 kt. It replaces `autoPedalLiftoff`. Needs HeliSim 1.6.2's.
   DCS's AH-6J has the same row. Flown in both 2026-12-24.

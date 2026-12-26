@@ -1,0 +1,91 @@
+﻿998 kg, 0 ft. pitch: 4.5 deg/s for 0.1 of the control; roll: 4.5 deg/s for 0.1 of the control, SAS authority pitch 0.00, roll 0.00.
+
+As written:
+   kt | fwd stick (real) | left stick (real)
+    0 | -0.254    (-0.13) | +0.260     (+0.04)
+   20 | -0.143    (     ) | +0.286     (     )
+   40 | -0.112    (     ) | +0.295     (     )
+   70 | -0.067    (     ) | +0.280     (     )
+   90 | +0.037    (     ) | +0.291     (     )
+  100 | +0.114    (+0.39) | +0.309     (+0.17)
+  120 | +0.319    (     ) | +0.359     (     )
+  130 | +0.425    (+0.72) | +0.384     (+0.34)
+  140 | +0.547    (     ) | +0.414     (     )
+The control in over 0.33 s from the trim, the most rate picked up in 0.7 s, deg/s. 0.1 of it is what is fitted; full stick, 1, is read:
+   kt | 0.1: forward /  aft |  left / right | full stick:  forward /  aft |  left / right | full aft, the collective dropped, 1.5 s
+    0 |        4.5  /  4.5 |   4.5 /  4.5  |                  65  /   39 |    37 /   56  |  145
+   20 |        4.5  /  4.5 |   4.5 /  4.5  |                  64  /   43 |    37 /   55  |  103
+   40 |        4.5  /  4.5 |   4.5 /  4.5  |                  56  /   45 |    37 /   55  |   60
+   70 |        4.7  /  4.3 |   4.5 /  4.5  |                  41  /   45 |    38 /   53  |   37
+   90 |        4.8  /  4.2 |   4.5 /  4.5  |                  33  /   41 |    39 /   53  |   12
+  100 |        4.3  /  4.8 |   4.5 /  4.5  |                  28  /   38 |    38 /   53  |    5
+  120 |        4.3  /  4.8 |   4.5 /  4.6  |                  26  /   39 |    37 /   53  |    2
+  130 |        4.3  /  4.9 |   4.6 /  4.6  |                  25  /   40 |    37 /   53  |    1
+  140 |        4.2  /  4.9 |   4.6 /  4.7  |                  23  /   42 |    36 /   53  |    1
+
+The fit. Solved at 0, 20, 40, 70, 90, 100, 120, 130 kt.
+   140 kt is left out and takes the next slower column: it is past the targets' torque curve, extrapolated.
+
+Pass 1. The small move, deg/s, for 4.5 in pitch, 4.5 in roll, and the trim it starts from:
+   kt | forward / aft            | left / right             |  coll  | fwd stick | left stick | pedal  |  nose  | torque
+    0 |   4.5 /  4.5 on 0.0168     |   4.5 /  4.5 on 0.0083     |  0.689 |  -0.254   |   +0.260   | -0.715 |  +0.44 |   62.1%
+   20 |   4.5 /  4.5 on 0.0199     |   4.5 /  4.5 on 0.0086     |  0.534 |  -0.143   |   +0.286   | -0.366 |  +0.80 |   47.9%
+   40 |   4.5 /  4.5 on 0.0255     |   4.5 /  4.5 on 0.0096     |  0.381 |  -0.112   |   +0.295   | -0.026 |  +0.24 |   35.0%
+   70 |   4.7 /  4.3 on 0.0326     |   4.5 /  4.5 on 0.0145     |  0.328 |  -0.067   |   +0.280   | +0.060 |  -1.38 |   31.0%
+   90 |   4.8 /  4.2 on 0.0256     |   4.5 /  4.5 on 0.0180     |  0.417 |  +0.037   |   +0.291   | -0.067 |  -2.42 |   38.0%
+  100 |   4.3 /  4.8 on 0.0186     |   4.5 /  4.5 on 0.0179     |  0.492 |  +0.114   |   +0.309   | -0.137 |  -2.56 |   44.0%
+  120 |   4.3 /  4.8 on 0.0215     |   4.5 /  4.6 on 0.0173     |  0.683 |  +0.319   |   +0.359   | -0.257 |  -2.78 |   60.1%
+  130 |   4.3 /  4.9 on 0.0234     |   4.6 /  4.6 on 0.0178     |  0.764 |  +0.425   |   +0.384   | -0.306 |  -2.97 |   71.0%
+Pass 1: the worst miss is +0 deg/s at 130 kt, roll, 1 in all.
+
+            pitchLiftCoefTable[] =
+            {
+             {"A/S",      0,     20,     40,     70,     90,    100,    120,    130,    140}
+            ,{-1.00, 0.0168, 0.0199, 0.0255, 0.0326, 0.0256, 0.0186, 0.0215, 0.0234, 0.0234}
+            ,{ 0.00, 0.0168, 0.0199, 0.0255, 0.0326, 0.0256, 0.0186, 0.0215, 0.0234, 0.0234}
+            ,{ 1.00, 0.0168, 0.0199, 0.0255, 0.0326, 0.0256, 0.0186, 0.0215, 0.0234, 0.0234}
+            };
+
+            rollLiftCoefTable[] =
+            {
+             {"A/S",      0,     20,     40,     70,     90,    100,    120,    130,    140}
+            ,{-1.00, 0.0083, 0.0086, 0.0096, 0.0145, 0.0180, 0.0179, 0.0173, 0.0178, 0.0178}
+            ,{ 0.00, 0.0083, 0.0086, 0.0096, 0.0145, 0.0180, 0.0179, 0.0173, 0.0178, 0.0178}
+            ,{ 1.00, 0.0083, 0.0086, 0.0096, 0.0145, 0.0180, 0.0179, 0.0173, 0.0178, 0.0178}
+            };
+helisim_simpleRotor.hpp: pitchLiftCoefTable[] (type main) written, 0 cells changed, logged to D:\bmkhs_oh6a\addons\helisim\logs\oh6a_fit_2026-12-26.log
+helisim_simpleRotor.hpp: rollLiftCoefTable[] (type main) written, 0 cells changed, logged to D:\bmkhs_oh6a\addons\helisim\logs\oh6a_fit_2026-12-26.log
+
+Check, the new rows in place:
+   kt | fwd stick (real) | left stick (real)
+    0 | -0.254    (-0.13) | +0.260     (+0.04)
+   20 | -0.143    (     ) | +0.286     (     )
+   40 | -0.112    (     ) | +0.295     (     )
+   70 | -0.067    (     ) | +0.280     (     )
+   90 | +0.037    (     ) | +0.291     (     )
+  100 | +0.114    (+0.39) | +0.309     (+0.17)
+  120 | +0.319    (     ) | +0.359     (     )
+  130 | +0.425    (+0.72) | +0.384     (+0.34)
+  140 | +0.547    (     ) | +0.414     (     )
+The control in over 0.33 s from the trim, the most rate picked up in 0.7 s, deg/s. 0.1 of it is what is fitted; full stick, 1, is read:
+   kt | 0.1: forward /  aft |  left / right | full stick:  forward /  aft |  left / right | full aft, the collective dropped, 1.5 s
+    0 |        4.5  /  4.5 |   4.5 /  4.5  |                  65  /   39 |    37 /   56  |  145
+   20 |        4.5  /  4.5 |   4.5 /  4.5  |                  64  /   43 |    37 /   55  |  103
+   40 |        4.5  /  4.5 |   4.5 /  4.5  |                  56  /   45 |    37 /   55  |   60
+   70 |        4.7  /  4.3 |   4.5 /  4.5  |                  41  /   45 |    38 /   53  |   37
+   90 |        4.8  /  4.2 |   4.5 /  4.5  |                  33  /   41 |    39 /   53  |   12
+  100 |        4.3  /  4.8 |   4.5 /  4.5  |                  28  /   38 |    38 /   53  |    5
+  120 |        4.3  /  4.8 |   4.5 /  4.6  |                  26  /   39 |    37 /   53  |    2
+  130 |        4.3  /  4.9 |   4.6 /  4.6  |                  25  /   40 |    37 /   53  |    1
+  140 |        4.2  /  4.9 |   4.6 /  4.7  |                  23  /   42 |    36 /   53  |    1
+
+Full aft with the collective dropped, deg/s, as written to now:
+    0 | 145 to 145
+   20 | 103 to 103
+   40 |  60 to  60
+   70 |  37 to  37
+   90 |  12 to  12
+  100 |   5 to   5
+  120 |   2 to   2
+  130 |   1 to   1
+  140 |   1 to   1

@@ -1,0 +1,45 @@
+Cyclic tables as the pack has them.
+998 kg, 0 ft. Static: moments in kNm, negative = stable / damped. Flown: degrees off trim, controls held, SAS damping.
+    0 kt | pitch per deg  +0.00, yaw per deg  +0.00 | damping per deg/s: pitch -0.033 roll -0.033 yaw -0.009  UNSTABLE flown: pitch
+         | pitch, every 4 s: +0.0 +0.1 -0.7 +0.0 +1.2 -0.3 -1.7 +0.7 +3.2 -0.7 -4.4
+         | sideslip, every 2 s: +0.0 -0.0 -0.0 -0.0 -0.0 -0.0 -0.0 +0.0 +0.0 +0.0 +0.0
+   10 kt | pitch per deg  -0.00, yaw per deg  -0.01 | damping per deg/s: pitch -0.035 roll -0.033 yaw -0.011  UNSTABLE flown: pitch
+         | pitch, every 4 s: +0.0 +0.3 -0.4 -0.6 +0.8 +1.0 -0.6 -1.9 +0.7 +3.2 +0.3
+         | sideslip, every 2 s: +4.9 +0.5 -2.5 -1.3 -0.1 +0.1 +0.1 +0.0 +0.2 +0.5 -0.3
+   20 kt | pitch per deg  -0.01, yaw per deg  -0.02 | damping per deg/s: pitch -0.038 roll -0.034 yaw -0.012  UNSTABLE flown: pitch
+         | pitch, every 4 s: +0.0 +0.2 -0.5 -0.4 +0.6 +0.8 -0.5 -1.3 +0.4 +2.1 +0.3
+         | sideslip, every 2 s: +4.9 -1.3 -0.7 +0.5 -0.4 -0.1 -0.1 -0.1 -0.0 +0.0 +0.1
+   30 kt | pitch per deg  -0.02, yaw per deg  -0.04 | damping per deg/s: pitch -0.041 roll -0.034 yaw -0.014  UNSTABLE flown: pitch
+         | pitch, every 4 s: +0.0 +0.1 -0.4 -0.4 +0.2 +0.6 +0.2 -0.7 -0.6 +0.3 +1.1
+         | sideslip, every 2 s: +5.0 -2.0 +0.5 -0.1 -0.0 -0.0 -0.1 -0.0 -0.0 -0.0 -0.0
+   40 kt | pitch per deg  -0.03, yaw per deg  -0.05 | damping per deg/s: pitch -0.045 roll -0.035 yaw -0.016
+         | pitch, every 4 s: +0.0 +0.2 -0.1 -0.3 -0.2 +0.1 +0.4 +0.3 -0.1 -0.4 -0.4
+         | sideslip, every 2 s: +5.0 -1.8 +0.5 -0.2 -0.0 -0.1 -0.0 -0.0 -0.0 -0.0 -0.0
+   50 kt | pitch per deg  -0.04, yaw per deg  -0.08 | damping per deg/s: pitch -0.049 roll -0.037 yaw -0.018
+         | pitch, every 4 s: +0.0 +0.2 -0.1 -0.2 -0.2 -0.1 +0.2 +0.3 +0.2 -0.1 -0.2
+         | sideslip, every 2 s: +5.0 -1.2 +0.0 -0.0 -0.0 -0.0 -0.0 -0.0 -0.0 -0.0 -0.0
+   60 kt | pitch per deg  -0.06, yaw per deg  -0.10 | damping per deg/s: pitch -0.053 roll -0.040 yaw -0.021
+         | pitch, every 4 s: +0.0 +0.2 +0.0 -0.1 -0.2 -0.2 -0.0 +0.1 +0.2 +0.2 +0.0
+         | sideslip, every 2 s: +5.0 -0.4 -0.1 -0.0 -0.0 -0.0 -0.0 -0.0 -0.0 -0.0 -0.0
+   70 kt | pitch per deg  -0.07, yaw per deg  -0.13 | damping per deg/s: pitch -0.059 roll -0.043 yaw -0.024
+         | pitch, every 4 s: +0.0 +0.2 +0.1 -0.1 -0.2 -0.2 -0.1 +0.1 +0.1 +0.1 +0.1
+         | sideslip, every 2 s: +5.0 +0.1 -0.1 -0.0 -0.0 -0.0 -0.0 -0.0 -0.0 -0.0 -0.0
+   80 kt | pitch per deg  -0.08, yaw per deg  -0.17 | damping per deg/s: pitch -0.065 roll -0.047 yaw -0.027
+         | pitch, every 4 s: +0.0 +0.2 +0.1 -0.0 -0.1 -0.1 -0.1 -0.0 +0.1 +0.1 +0.1
+         | sideslip, every 2 s: +5.0 +0.3 -0.0 -0.0 -0.0 -0.0 -0.0 -0.0 -0.0 -0.0 -0.0
+   90 kt | pitch per deg  -0.09, yaw per deg  -0.22 | damping per deg/s: pitch -0.071 roll -0.050 yaw -0.030
+         | pitch, every 4 s: +0.0 +0.2 +0.1 -0.0 -0.1 -0.1 -0.1 -0.0 +0.1 +0.1 +0.1
+         | sideslip, every 2 s: +5.1 +0.2 -0.0 -0.0 -0.0 -0.0 -0.0 -0.0 -0.0 -0.0 -0.0
+  100 kt | pitch per deg  -0.10, yaw per deg  -0.27 | damping per deg/s: pitch -0.075 roll -0.053 yaw -0.033
+         | pitch, every 4 s: +0.0 +0.2 +0.1 -0.0 -0.1 -0.1 -0.1 -0.0 +0.0 +0.1 +0.1
+         | sideslip, every 2 s: +5.1 -0.1 -0.1 -0.0 -0.0 -0.0 -0.0 -0.0 -0.0 -0.0 -0.0
+  110 kt | pitch per deg  -0.11, yaw per deg  -0.32 | damping per deg/s: pitch -0.080 roll -0.055 yaw -0.036
+         | pitch, every 4 s: +0.0 +0.2 +0.1 -0.0 -0.1 -0.1 -0.1 -0.1 -0.1 -0.0 -0.0
+         | sideslip, every 2 s: +5.1 -0.2 -0.0 -0.0 -0.0 -0.0 -0.0 -0.0 -0.0 -0.0 -0.0
+  120 kt | pitch per deg  -0.12, yaw per deg  -0.39 | damping per deg/s: pitch -0.082 roll -0.056 yaw -0.040  UNSTABLE flown: pitch
+         | pitch, every 4 s: +0.0 +0.2 +0.3 +0.4 +0.6 +0.8 +1.2 +1.6 +2.1 +2.5 +2.7
+         | sideslip, every 2 s: +5.2 -0.2 -0.0 -0.0 -0.0 -0.0 -0.0 -0.1 -0.1 -0.1 -0.1
+  130 kt | pitch per deg  -0.13, yaw per deg  -0.46 | damping per deg/s: pitch -0.087 roll -0.058 yaw -0.044
+         | pitch, every 4 s: +0.0 +0.2 +0.0 -0.1 -0.2 -0.2 -0.1 -0.1 -0.1 -0.1 -0.1
+         | sideslip, every 2 s: +5.2 -0.1 -0.0 -0.0 -0.0 -0.0 -0.0 -0.0 -0.0 -0.0 -0.0
+UNSTABLE: 0 kt pitch, -4.4 deg off at the most, at 40 s, and -4.4 at the end; 10 kt pitch, +3.2 deg off at the most, at 36 s, and +0.3 at the end; 20 kt pitch, +2.1 deg off at the most, at 36 s, and +0.3 at the end; 30 kt pitch, +1.1 deg off at the most, at 40 s, and +1.1 at the end; 120 kt pitch, +2.7 deg off at the most, at 40 s, and +2.7 at the end

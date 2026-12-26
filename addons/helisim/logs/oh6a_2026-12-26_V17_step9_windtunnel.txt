@@ -1,0 +1,8 @@
+Cyclic tables as the pack has them.
+998 kg, 0 ft, front drag 0.238, fuselage turned +0.0 deg. The real sideslip, bank and torque imposed, and the pedal where the targets give it.
+   kt | pitch (real)  | cyc fwd (real)  | cyc left (real) | coll  | main lift x | side force (pack) | tail CL (pack)
+    0 |  +1.21 ( +1.8) | -0.176 (-0.13)  | +0.181 (+0.04)  | 0.688 |    1.000    | -0.0176 (-0.0176) | -0.2079 (-0.1804) 
+  100 |  -3.04 ( -2.9) | +0.086 (+0.39)  | +0.215 (+0.17)  | 0.492 |    1.009    | -0.0152 (-0.0151) | -0.1146 (+0.1107) 
+  130 |  -4.35 ( -6.0) | +0.337 (+0.72)  | +0.277 (+0.34)  | 0.762 |    1.019    | -0.0067 (-0.0057) | -0.1747 (+0.1482) 
+Hover at 1.00 stick, the most reached, SAS in the loop: pitch -115 forward / +90 aft deg/s, roll -60 left / +78 right (targets 80, 100)
+Hover, full pedal held 2.5 s, SAS in the loop: yaw -60.0 / +240.0 deg/s
