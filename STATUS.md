@@ -12,14 +12,20 @@ Started 2026-10-26 on HeliSim Core 1.4.0.0. Built from the Bo 105 pack (`E:\bmkh
 | 1 | Pack scaffold from the Bo 105, renamed, Bo 105 values as `TODO(OH6A)` placeholders | **Done** - `hemtt check` clean |
 | 2 | Fuselage and wings generated from the OH-6A's `fm.p3d` | **Done** - `hemtt check` clean; not yet seen in game |
 
-## The small move, 7.5 in pitch and roll - FLOWN IN ARMA, 2026-12-26
+## 10% of the left pedal left at 2,640 lb - NOT FLOWN, 2026-12-26
 
-The user: the OH-6A and AH-6J are too lively. The cyclic is fitted so a tenth of the stick gives the same response at every airspeed, the way the AH-64D and
-UH-60 are. At 4.5, the first number, full aft with the collective down came to 5 deg/s at 100 kt and 1 at 130, so 6.5, flown 15:39 for 20 s, to 58 kt; then 7.5, the user. All of table D each time; the record
-is at the end of Core's `oh6a.txt`. The user, on 7.5: "this feels good" (`Arma3_x64_2026-12-26_15-46-09.rpt`, 106 s in the air, to 123 kt, on the stick). Not flown: the keys, auto pedal, the collective down.
+Rates are deg/s at the fit weight, out of ground effect, no SAS: full stick, and the hover against the torque with the pedal held at its stop. Rates in the entries under this one were read by methods since dropped and do not compare.
 
-**Open:** full aft with the collective down is still under the flown build's from 70 kt up, in the rig: 80 / 61 / 47 / 23 / 19 deg/s at 70 / 90 / 100 / 120 / 130 kt,
-for 86 / 74 / 59 / 30 / 22 before 2026-12-26. Under 70 kt it is stronger.
+| | The build flown 15:46 | Now |
+|---|---|---|
+| Hover pedal, 2,200 / 2,640 lb, left | 0.72 / 0.99 | 0.65 / 0.90 |
+| Against the torque, 2,200 lb | 60 | 84 |
+| Left pedal at 60 / 100 kt, ball centered | 0.60 / 0.78 | 0.08 right / 0.12 |
+| Full stick, pitch / roll | 75 / 75 | 75 / 75 |
+| Torque off the chart at 120 kt, ball centered | 10 | 0.1 |
+
+The stick at 75 flew on the old tail: "this feels good" (`Arma3_x64_2026-12-26_15-46-09.rpt`, 106 s, to 123 kt). Not flown: the new tail, the keys, auto pedal, the collective down, a climb. In the rig it wanders in pitch with the
+controls held. Record: the end of Core's `oh6a.txt`.
 
 ## Auto pedal moves with the collective - FLOWN IN ARMA AND DCS, 2026-12-24
 

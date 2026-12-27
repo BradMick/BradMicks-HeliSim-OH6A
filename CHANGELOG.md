@@ -12,26 +12,14 @@ Needs BradMick's HeliSim 1.6.2.0. On an earlier one the cyclic only tilts the di
   on the ground with its engine running, not cold, seen 2026-12-17.
 
 ### Flight model
-- **A small stick move does the same at every airspeed, 2026-12-26.** 7.5 deg/s for a tenth of the stick in pitch and roll, where pitch went from 2.7 at 20 kt
-  to 10 at 130 and roll was 8 to 9.5, the user's choice. In the rig roll is softer at every speed; pitch is softer from 90 kt up, about the same at 70, and
-  stronger in the hover and to 40 kt. Full aft with the collective down is weaker from 70 kt up. The cyclic, main rotor, side force and tail are refitted on Core's guide, to 130 kt, where the
-  chart ends. Held keys ask 33 deg/s in pitch and 52 in roll, from 60 and 75. The trim is the stick's and the pedals' zero, HeliSim 1.6.2's. Flown in Arma 2026-12-26, to 123 kt, on the stick; the keys, auto pedal and the
-  collective down not flown.
+- **The stick, 2026-12-26.** Full stick turns it at 75 deg/s in pitch and roll, the same at every airspeed, the user's choice. Held keys ask 33 deg/s in pitch and 52 in roll, from 60 and 75. The trim is the stick's and the
+  pedals' zero, HeliSim 1.6.2's. Flown in Arma 2026-12-26, to 123 kt, on the stick; the keys, auto pedal and the collective down not flown.
+- **The pedals, 2026-12-26.** A hover out of ground effect at 2,640 lb, the most the rotor lifts there, leaves 10% of the left pedal, the user's. At 2,200 lb it takes 0.65 left, and full left turns it at 84 deg/s against the
+  torque. Level flight is on the user's curve, neutral at 80 kt and 0.25 left at 130, now with the ball centered: before, that took 0.6 to 0.9 left from 40 kt up. Every table is refitted, to 130 kt, torque within 0.1 points of the
+  chart. NOT FLOWN.
 - **Ground effect by the rotor hub's height, 2026-12-26,** HeliSim 1.6.2's: `gndEffValue` 1.338, the same 22.5% on the skids as before. Flown 2026-12-26.
-- **Auto pedal moves with the collective, 2026-12-24.** `autoPedalCollective[] = {1.04, 20}`: the foot comes in with the lever at the pickup
-  and as the aircraft slows into the hover, and has faded out by 20 kt. It replaces `autoPedalLiftoff`. Needs HeliSim 1.6.2's.
-  DCS's AH-6J has the same row. Flown in both 2026-12-24.
-- **Retuned on the new tail, 2026-12-24.** The cyclic, main rotor, side force and tail tables are fitted again on the guide's steps. In the
-  rig torque is within 0.1 points of the chart from 0 to 130 kt (up to 1.2 off before), and full stick gives 77 to 81 deg/s of pitch and 99
-  to 102 of roll from 20 to 130 kt. `autoPedalLiftoff` -0.17 -> -0.58, the pilot's own pedal at lift-off. DCS's AH-6J has the same rows.
-  Flown in Arma 2026-12-24, but for auto pedal.
-- **The pedals stay near the middle at speed, 2026-12-24.** Level flight's pedal is one smooth curve from the hover, neutral at 80 kt and
-  0.25 left at 130 kt (the user), where it was 0.95 left. In the rig a quarter of right pedal at 130 kt turns the nose at 41 deg/s, was 153.
-  The tail tables have four more columns, 10, 30, 80 and 110 kt. Flown in Arma 2026-12-24.
-- **The pedals follow the power curve, 2026-12-23.** The tail rotor is refitted with Core's new `tailfit.py`: full left turns the nose at
-  60 deg/s in the hover, zero pedal cancels the torque on the ground, and level flight is neutral at 80 kt (the user), a touch
-  right from about 43 to 77 and left either side. In place of the tail below; nothing else changed. DCS's AH-6J has the same rows. Flown in
-  DCS 2026-12-23. Pedal authority was found high, and kept (the user, 2026-12-24). Not flown in Arma.
+- **Auto pedal moves with the collective, 2026-12-24.** `autoPedalCollective[] = {0.94, 20}`: the foot comes in with the lever at the pickup
+  and as the aircraft slows into the hover, and has faded out by 20 kt. It replaces `autoPedalLiftoff`. Needs HeliSim 1.6.2's. Flown in Arma and DCS 2026-12-24.
 - **The fuselage makes its own pitching and yawing moment, and every table is refitted on it, 2026-12-18.** Needs HeliSim 1.6.2's
   fourth `coefTable[]` number. The top's moment is NASA TN D-1363's (model B, fig 15(c)). The side's slope is set so the rig's yaw
   stiffness at 100 kt is the OH-6A's in NASA CR-3144 (Table II-4, case 20, 276 Nm per deg of sideslip), faired to 20 deg and into
