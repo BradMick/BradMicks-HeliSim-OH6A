@@ -17,24 +17,20 @@
         gate[] = {};
     };
 
-    //Keyboard and mouse rates, deg/s: {tap, held}. Held is three quarters of the least full control gives, 44 / 69 from
-    //the hover to 130 kt, and 60 on the pedals in the hover. NOT FLOWN.
-    rateCommandPitch[] = {15, 33};
-    rateCommandRoll[]  = {15, 52};
-    rateCommandYaw[]   = {15, 45};    //auto pedal
+    //A held key and full mouse travel ask the rotors' pitchRate, rollRate and yawRate, a tap a quarter of it: helisim_simpleRotor.hpp
 
     //Keyboard rate command, sized to this aircraft's control authority: control per deg/s of rate error
-    //Pitch and roll sized to 75 deg/s at full stick, 2026-12-26; yaw as flown 2026-12-15 21:11. The keys NOT FLOWN.
-    pidRateCommandPitch[] = {0.03409, 0.1704, 0.0003409, 1.0};
-    pidRateCommandRoll[]  = {0.02021, 0.101, 0.0002021, 1.0};
-    pidRateCommandYaw[]   = {0.009, 0.0225, 0.00009, 1.0};
+    //NOT YET SCALED for the rates in helisim_simpleRotor.hpp: these, and the auto pedal rows below, are the build flown 2026-12-28 18:23's.
+    pidRateCommandPitch[] = {0.04489, 0.2244, 0.0004489, 1.0};
+    pidRateCommandRoll[]  = {0.01657, 0.08282, 0.0001657, 1.0};
+    pidRateCommandYaw[]   = {0.009447, 0.02362, 0.00009447, 1.0};
 
     //Auto-pedal
     //The foot moves with the collective: {pedal per unit of collective, against the main rotor's torque, kt it has faded out by}.
-    //  The OGE hover at 2,200 lb, 0.647 left on 0.688; 20 kt from loopbench.py on the 2026-12-24 09:16 approach. Flown 2026-12-24 10:53.
-    autoPedalCollective[] = {0.94, 20};
-    pidAutoPedalHdg[]   = {0.018, 0.0045, 0.018, 1.0000};
-    pidAutoPedalNtt[]   = {0.0135, 0.0036, 0.00225, 18.750};
-    //loopbench.py, 2026-12-15: damps the yaw, does not center the ball. Flown 2026-12-15 21:11.
+    //  The OGE hover's pedal over its collective at 2,200 lb. NOT YET SET for the hover's 0.67 left. 20 kt flown 2026-12-24.
+    autoPedalCollective[] = {0.978, 20};
+    pidAutoPedalHdg[]   = {0.01889, 0.004724, 0.01889, 1.0000};
+    pidAutoPedalNtt[]   = {0.01417, 0.003779, 0.002362, 18.750};
+    //loopbench.py, 2026-12-15: damps the yaw, does not center the ball. Flown 2026-12-15 21:11, before the scaling.
     //The limit covers level flight's most, 0.25 left at 130 kt.
-    pidAutoPedalAero[]  = {0.1500, 0.0250, 0.0150, 0.4000};
+    pidAutoPedalAero[]  = {0.1417, 0.02362, 0.01417, 0.4000};

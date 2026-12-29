@@ -1,0 +1,11 @@
+998 kg, 0 ft. Sideslip and bank imposed; the side force share solved.
+   kt | sideslip  bank | share    (pack now) | then trims at: pedal (real)   cyc left (real)   pitch   coll   torque
+    0 |   +0.0    -2.3 |  -0.0025  (+0.0000)  |                -0.674 (-0.600)   +0.140 (+0.04)    +0.93  0.689   62.0% 
+   40 |   +0.0    -2.0 |  -0.5854  (-0.5854)  |                -0.030 (+0.367)   +0.154 (     )    +0.69  0.380   35.0% 
+   70 |   +0.0    -2.0 |  -0.8183  (-0.8183)  |                +0.054 (+0.380)   +0.161 (     )    -1.15  0.328   31.0% 
+   90 |   +0.0    -2.0 |  -0.4391  (-0.4391)  |                -0.062 (+0.380)   +0.176 (     )    -2.35  0.416   38.0% 
+  100 |   +0.0    -2.0 |  -0.2212  (-0.2212)  |                -0.120 (+0.367)   +0.187 (+0.17)    -2.59  0.491   44.0% 
+  120 |   +0.0    -2.7 |  -0.0277  (-0.0277)  |                -0.212 (+0.273)   +0.198 (     )    -3.15  0.684   60.1% 
+  130 |   +0.0    -3.0 |  +0.0672  (+0.0672)  |                -0.250 (+0.182)   +0.210 (+0.34)    -3.52  0.764   70.9% 
+
+helisim_simpleRotor.hpp: sideForceCorrection[] (type main) written, 1 cell changed, logged to D:\bmkhs_oh6a\addons\helisim\logs\refit_2026-12-28\collective_tables\writes.log

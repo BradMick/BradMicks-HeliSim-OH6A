@@ -1,0 +1,75 @@
+﻿import sys,argparse,json,math,time,bisect
+from multiprocessing import Pool
+sys.path.insert(0,r'D:\bmkhs_helisim\python\dev')
+sys.argv=[sys.argv[0]]
+import airframe as A,trim6 as T,sixdof as S
+FO=A.FO; KN=A.MPS_TO_KNOTS
+KT=[0.,20.,40.,70.,90.,100.,120.,130.]; CO=[0.,.25,.5,.75,1.]
+D={'forward':(0,1,75.),'aft':(0,-1,75.),'left':(1,1,80.),'right':(1,-1,80.)}
+TB={d:[[.05]*8 for _ in CO] for d in D}; OV={}
+def look(d,c,k):
+    if d in OV: return OV[d]
+    g=TB[d]; k=min(max(k,0.),130.); c=min(max(c,0.),1.)
+    i=min(max(bisect.bisect_right(KT,k)-1,0),6); j=min(int(c/.25),3); u=(k-KT[i])/(KT[i+1]-KT[i]); v=(c-CO[j])/.25
+    return (g[j][i]*(1-u)+g[j][i+1]*u)*(1-v)+(g[j+1][i]*(1-u)+g[j+1][i+1]*u)*v
+def cyc(r,ctl,vel):
+    if r['type'].lower()!='main': return 0.,0.
+    k=vel*KN; p,ro,c=ctl[0],ctl[1],ctl[2]
+    return ro*look('left' if ro>0 else 'right',c,k),p*look('forward' if p>0 else 'aft',c,k)
+FO.cyclic_lift=cyc
+a=T.args(argparse.ArgumentParser()).parse_args(['--targets',r'D:\bmkhs_helisim\python\dev\fits\oh6a_targets.txt','--wings-level-from','200'])
+af,tg,gwt,pa,rho=T.setup(a)
+def fly(t,k,coll,ax,s,secs=1.):
+    h=S.held(dict(t,coll=coll),sas=False)
+    def c(sec,o,b):
+        x=list(h(sec,o,b)); x[ax]+=s; return tuple(x)
+    return [v[('pitchRate','rollRate')[ax]] for v in S.fly(af,S.from_trim(t,k),c,gwt,rho,pa,secs,every=.05)]
+def rate(t,k,coll,d):
+    ax,s,w=D[d]; y=fly(t,k,coll,ax,s); z=fly(t,k,coll,ax,0); return -s*(y[-1]-z[-1]),max(-s*(p-q) for p,q in zip(y,z))
+GR=[0.,.004,.008,.012,.017,.023,.03,.038,.047,.057,.07,.085,.105,.13,.16,.2,.25]
+def solve(job):
+    d,j,i,t,tb=job; TB.update(tb); w=D[d][2]
+    def f(C):
+        OV.clear(); OV[d]=C; r=rate(t,KT[i],CO[j],d)[0]; OV.clear(); return r
+    best=(-1e9,0); lo=None; r0=f(GR[0])
+    if r0>=w: return d,j,i,0.,'tilt alone %.0f'%r0
+    lo=GR[0]
+    for g in GR[1:]:
+        r=f(g)
+        if r>best[0]: best=(r,g)
+        if r>=w:
+            hi=g
+            for _ in range(9):
+                m=.5*(lo+hi); 
+                if f(m)>=w: hi=m
+                else: lo=m
+            return d,j,i,.5*(lo+hi),''
+        lo=g
+    return d,j,i,best[1],'most %.0f'%best[0]
+def check(job):
+    d,c,k,t,tb=job; TB.update(tb); OV.clear(); return (d,c,k)+rate(t,k,c,d)
+if __name__=='__main__':
+    t0=time.time()
+    with Pool(10) as P:
+        for n in range(4):
+            tr=T.sweep(af,KT,gwt,rho,pa,200.); assert all(t['ok'] for t in tr.values()),[(k,t['why']) for k,t in tr.items() if not t['ok']]
+            res=P.map(solve,[(d,j,i,tr[KT[i]],TB) for d in D for j in range(5) for i in range(8)],chunksize=2)
+            new={d:[r[:] for r in TB[d]] for d in D}; note={}; mv=0
+            for d,j,i,C,w in res:
+                mv=max(mv,abs(C-TB[d][j][i])); new[d][j][i]=C
+                if w: note[d,j,i]=w
+            TB.update(new); print('pass %d moved %.4f, %.0f s'%(n+1,mv,time.time()-t0),flush=True)
+            if mv<.0007: break
+        TB.update({d:[[round(v,4) for v in r] for r in TB[d]] for d in D}); OV.clear()
+        K2=[0.,20.,40.,55.,70.,90.,100.,110.,120.,130.]; C2=[0.,.125,.25,.5,.75,1.]
+        tr=T.sweep(af,K2,gwt,rho,pa,200.)
+        ck=P.map(check,[(d,c,k,tr[k],TB) for d in D for c in C2+['trim'] for k in K2] if 0 else [(d,(tr[k]['coll'] if c=='trim' else c),k,tr[k],TB) for d in D for c in C2+['trim'] for k in K2],chunksize=4)
+    print('trim coll',' '.join('%.2f'%tr[k]['coll'] for k in K2),'| stick',' '.join('%+.2f'%tr[k]['cyc'] for k in K2),'| tq',' '.join('%.0f'%(tr[k]['tq']*100) for k in K2))
+    it=iter(ck); out={}
+    for d in D:
+        print('\n== %s  coefficient          '%d+' '.join('%6.0f'%k for k in KT))
+        for j,c in enumerate(CO): print('   coll %.2f            '%c+' '.join('%6.4f'%v for v in TB[d][j])+'   '+'; '.join('%.0fkt %s'%(KT[i],w) for (dd,jj,i),w in note.items() if dd==d and jj==j))
+        print('   RATE at 1 s / most  '+' '.join('%7.0f'%k for k in K2)); out[d]={}
+        for c in C2+['trim']:
+            r=[next(it) for _ in K2]; out[d][str(c)]=[(x[3],x[4]) for x in r]; print('   coll %-5s          '%c+' '.join('%3.0f/%3.0f'%(x[3],x[4]) for x in r))
+    json.dump(dict(kt=KT,co=CO,tb=TB,k2=K2,rates=out,note={'%s %g %g'%(d,CO[j],KT[i]):w for (d,j,i),w in note.items()}),open(sys.argv[0]+'.json','w')); print('%.0f s'%(time.time()-t0))

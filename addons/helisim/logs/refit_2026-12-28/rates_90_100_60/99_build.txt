@@ -1,0 +1,18 @@
+ INFO Config loaded for OH-6A - HeliSim 0.1.2.0
+ INFO Creating `build` version
+ INFO Validated 1 files for binarization
+ INFO Running hook: pre_build/version_files.rhai
+ INFO [pre_build/version_files.rhai] Generated version.hpp for 1 addon(s) (hash: 868eef7a)
+ INFO Binarized 1 files
+ INFO Generated 0 texture headers
+ INFO Rapified 1 addon configs
+ INFO Compiled 3 sqf files
+ INFO Checked 0 stringtables
+ INFO Built 1 PBOs
+ INFO Copied 2 files
+Build Summary:
+  PBOs  : 84.27 KB
+  Files : 607.00 B
+  Total : 84.86 KB (↑227.00 B from last build)
+
+ INFO HEMTT 1.25.0 is available, please update

@@ -12,20 +12,15 @@ Started 2026-10-26 on HeliSim Core 1.4.0.0. Built from the Bo 105 pack (`E:\bmkh
 | 1 | Pack scaffold from the Bo 105, renamed, Bo 105 values as `TODO(OH6A)` placeholders | **Done** - `hemtt check` clean |
 | 2 | Fuselage and wings generated from the OH-6A's `fm.p3d` | **Done** - `hemtt check` clean; not yet seen in game |
 
-## 10% of the left pedal left at 2,640 lb - NOT FLOWN, 2026-12-26
+## Refitted to 75 / 80 / 45 - FLOWN AND ACCEPTED, 2026-12-29
 
-Rates are deg/s at the fit weight, out of ground effect, no SAS: full stick, and the hover against the torque with the pedal held at its stop. Rates in the entries under this one were read by methods since dropped and do not compare.
+The user: "very good, it's stable and even across the envelope" (`Arma3_x64_2026-12-29_10-40-31.rpt`, on the DLL, to 113 kt, 70 deg of bank, 2.8 g).
+The simple rotor of the 09:56 build. It is the baseline: a change is compared with it, one at a time.
 
-| | The build flown 15:46 | Now |
-|---|---|---|
-| Hover pedal, 2,200 / 2,640 lb, left | 0.72 / 0.99 | 0.65 / 0.90 |
-| Against the torque, 2,200 lb | 60 | 84 |
-| Left pedal at 60 / 100 kt, ball centered | 0.60 / 0.78 | 0.08 right / 0.12 |
-| Full stick, pitch / roll | 75 / 75 | 75 / 75 |
-| Torque off the chart at 120 kt, ball centered | 10 | 0.1 |
+The rates are the pack's, `helisim_simpleRotor.hpp`: pitch, roll and yaw, deg/s one second after full control at 2,200 lb. The cyclic's tables go by
+collective and airspeed. Forward flight is 2 to 3 deg of left bank at no sideslip; the hover is left to the physics.
 
-The stick at 75 flew on the old tail: "this feels good" (`Arma3_x64_2026-12-26_15-46-09.rpt`, 106 s, to 123 kt). Not flown: the new tail, the keys, auto pedal, the collective down, a climb. In the rig it wanders in pitch with the
-controls held. Record: the end of Core's `oh6a.txt`.
+Not done: the pitch and roll key gains are not scaled to these rates.
 
 ## Auto pedal moves with the collective - FLOWN IN ARMA AND DCS, 2026-12-24
 

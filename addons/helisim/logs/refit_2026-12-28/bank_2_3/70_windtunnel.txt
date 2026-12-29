@@ -1,0 +1,11 @@
+Cyclic tables as the pack has them.
+998 kg, 0 ft, front drag 0.238, fuselage turned +0.0 deg. The real sideslip, bank and torque imposed, and the pedal where the targets give it.
+   kt | pitch (real)  | cyc fwd (real)  | cyc left (real) | coll  | main lift x | side force (pack) | tail CL (pack)
+    0 |  +0.41 ( +1.8) | -0.256 (-0.13)  | +0.139 (+0.04)  | 0.688 |    1.002    | -0.0021 (+0.0000) | -0.2078 (-0.2078) 
+   40 |  +0.60 (     ) | -0.075 (     )  | +0.156 (     )  | 0.378 |    0.999    | -0.6002 (-0.6007) | -0.1118 (+0.0371) 
+   70 |  -1.26 (     ) | -0.055 (     )  | +0.178 (     )  | 0.326 |    0.999    | -0.8945 (-0.8956) | -0.0898 (+0.0358) 
+   90 |  -2.30 (     ) | +0.042 (     )  | +0.207 (     )  | 0.414 |    1.004    | -0.5516 (-0.5437) | -0.1027 (+0.1803) 
+  100 |  -2.95 ( -2.9) | +0.090 (+0.39)  | +0.232 (+0.17)  | 0.489 |    1.006    | -0.3599 (-0.3482) | -0.1128 (+0.2724) 
+  120 |  -2.50 (     ) | +0.336 (     )  | +0.248 (     )  | 0.684 |    1.013    | -0.1299 (-0.1275) | -0.1663 (+0.3698) 
+  130 |  -3.21 ( -6.0) | +0.411 (+0.72)  | +0.286 (+0.34)  | 0.767 |    1.004    | -0.0549 (-0.0500) | -0.1872 (+0.4099) 
+Hover, turn rate one second after full control, deg/s, the SAS off: pitch 90 forward / 90 aft (asked 90), roll 100 left / 100 right (100), 60 against the torque, the pedal at its stop (60)

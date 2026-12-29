@@ -12,26 +12,15 @@ Needs BradMick's HeliSim 1.6.2.0. On an earlier one the cyclic only tilts the di
   on the ground with its engine running, not cold, seen 2026-12-17.
 
 ### Flight model
-- **The stick, 2026-12-26.** Full stick turns it at 75 deg/s in pitch and roll, the same at every airspeed, the user's choice. Held keys ask 33 deg/s in pitch and 52 in roll, from 60 and 75. The trim is the stick's and the
-  pedals' zero, HeliSim 1.6.2's. Flown in Arma 2026-12-26, to 123 kt, on the stick; the keys, auto pedal and the collective down not flown.
-- **The pedals, 2026-12-26.** A hover out of ground effect at 2,640 lb, the most the rotor lifts there, leaves 10% of the left pedal, the user's. At 2,200 lb it takes 0.65 left, and full left turns it at 84 deg/s against the
-  torque. Level flight is on the user's curve, neutral at 80 kt and 0.25 left at 130, now with the ball centered: before, that took 0.6 to 0.9 left from 40 kt up. Every table is refitted, to 130 kt, torque within 0.1 points of the
-  chart. NOT FLOWN.
+- **The turn rates, 2026-12-28.** 75 deg/s in pitch, 80 in roll and 45 on the pedals against the torque, one second after full control at 2,200 lb, the user's. Held keys ask the same rates, a tap a quarter. The cyclic's coefficient goes by collective and airspeed, HeliSim 1.6.2's. Flown 2026-12-29 and accepted: stable and even across the envelope.
+- **2 to 3 deg of left bank at no sideslip in forward flight, 2026-12-28,** the user's: 2 to 100 kt, 3 at 130. The side force goes with the main rotor's torque, as HeliSim 1.6.2 takes it, and pushes right. None in the hover, which hangs 2.0 left on its own. NOT FLOWN.
 - **Ground effect by the rotor hub's height, 2026-12-26,** HeliSim 1.6.2's: `gndEffValue` 1.338, the same 22.5% on the skids as before. Flown 2026-12-26.
-- **Auto pedal moves with the collective, 2026-12-24.** `autoPedalCollective[] = {0.94, 20}`: the foot comes in with the lever at the pickup
-  and as the aircraft slows into the hover, and has faded out by 20 kt. It replaces `autoPedalLiftoff`. Needs HeliSim 1.6.2's. Flown in Arma and DCS 2026-12-24.
-- **The fuselage makes its own pitching and yawing moment, and every table is refitted on it, 2026-12-18.** Needs HeliSim 1.6.2's
+- **Auto pedal moves with the collective, 2026-12-24.** The foot comes in with the lever at the pickup and as the aircraft slows into the hover, and has faded out by 20 kt. It replaces
+  `autoPedalLiftoff`. Needs HeliSim 1.6.2's. Flown in Arma and DCS 2026-12-24. Its first number is set again with the tail.
+- **The fuselage makes its own pitching and yawing moment, 2026-12-18.** Needs HeliSim 1.6.2's
   fourth `coefTable[]` number. The top's moment is NASA TN D-1363's (model B, fig 15(c)). The side's slope is set so the rig's yaw
   stiffness at 100 kt is the OH-6A's in NASA CR-3144 (Table II-4, case 20, 276 Nm per deg of sideslip), faired to 20 deg and into
-  Padfield's Table 4B.4 past 70. The cyclic, the main rotor, the tail rotor and a new `sideForceCorrection[]` are refitted on the
-  guide's steps; the gains are unchanged. In the rig: pitch 80 and roll 100 from 20 to 130 kt, full pedal 60 each way from 20 to
-  130 kt but 43 to the right at 30 kt, 60 to the left hot and heavy, the static yaw stiffness negative (stable) at every speed
-  checked. DCS's AH-6J has the same rows. Flown in Arma 18:31 and DCS 18:26: "okay, finally, we're good to go". The sideslip in
-  cruise, the reason for it, is about what it was: 7 deg from 70 to 110 kt, wings level, ball centered.
-- **The tail rotor refitted on the hover pedal at 0.6 left, 2026-12-18.** The 40% pedal margin is 0.4 of the left side's travel
-  left to its stop; it had been read as the whole travel's, 0.2 left. Full left gives 60 deg/s hot and heavy, full pedal 60 each
-  way from 20 to 130 kt, and full right in the hover is reverse thrust, far faster than left. Flown in Arma 15:46: "it flies
-  just fine, better than fine, and it responds exactly as expected". DCS's AH-6J has the same rows.
+  Padfield's Table 4B.4 past 70. Flown in Arma and DCS 2026-12-18.
 - **Core's rigid body flies the aircraft.** `useCoreRigidBody = 1`. The inertia is NASA CR-3144's
   (Fig. II-3b) at 2,200 lb - Ix 415, Iy 1,186, Iz 934, Ixz 127 kg m2 about the fuselage reference
   line, which is the model's level: `inertia[]` {1186, 415, 934}, `inertiaProducts[]` {0, 0, 127}
@@ -45,26 +34,13 @@ Needs BradMick's HeliSim 1.6.2.0. On an earlier one the cyclic only tilts the di
 - **A decel with the collective down no longer snaps the nose up.** At 73 kt it ran to 81 deg/s (flown 2026-12-15 20:14).
   HeliSim 1.6.2 now grows the rotor's damping with the lift a descent gives it: 31 deg/s in the rig on the same stick. Flown
   2026-12-15 20:55, "flies better".
-- **Full pedal turns 60 deg/s past the hover, the same each way, 20 to 130 kt** (the user, 2026-12-15, beside the Army's flight
-  test, AD0855043). Both rotors' tables are refitted. The pedals used to run out at speed: full left at 100 kt makes 9.6 kNm,
-  was 2.7, and the ball can be centered to 110 kt, was 50. Half pedal gives 32 to 37 deg/s, but 21 to 23 to the right at 20 to
-  40 kt. Flown 2026-12-15 17:05.
-- **Right pedal in the hover answers sooner, and the pedals sit where the real ones do.** The tail rotor's table is three rows, full left,
-  0 and full right. 0 puts level flight at the pedal expected: 0.20 left in the hover, 0.37 right at 100 kt, from the Army's flight test
-  (AD0855043) but for the hover's, the author's. In the rig a quarter of right pedal from the hover gives 40 deg/s, was 29, and a quarter
-  of left at 100 kt 32, was 20. Full pedal is as it was. Flown 2026-12-17, on real pedals.
 - **The fins lift as the short wings they are.** `dynPressureRatio` 0.840 -> 0.575 upper, 0.883 -> 0.505 lower, from the aspect
   ratios in CR-3144's Table II-1. Flown 2026-12-15 17:05.
-- **Auto pedal no longer fights a turn above 50 kt** (`pidAutoPedalAero[]` {0.3, 0.25, 0.1, 0.2} -> {0.15, 0.025, 0.015, 0.4}).
-  It ran to the pedal stop against a steep turn. Picked on the bench; flown 2026-12-15 21:11. It holds the pedal and damps the yaw rather
-  than centering the ball, so after dropping the collective the pilot adds right pedal.
-- The keyboard's rate command rows are scaled for the new tables: pitch and roll x 1.15, pedals x 0.5. Flown 2026-12-15 21:11.
+- **Auto pedal no longer fights a turn above 50 kt.** It ran to the pedal stop against a steep turn. `pidAutoPedalAero[]` holds the pedal and damps the yaw rather
+  than centering the ball, so after dropping the collective the pilot adds right pedal. Flown 2026-12-15 21:11; scaled with the pedals since, NOT FLOWN.
 
 ### Flight controls
-- **The keys and the mouse ask for the OH-6A's own rates.** `rateCommandPitch[]` {15, 60}, `rateCommandRoll[]` {15, 75} and
-  `rateCommandYaw[]` {15, 45}, auto pedal's: deg/s for a tap and for a held key, three quarters of what full control gives.
-  HeliSim 1.6.2 reads them from the aircraft. A held roll key asked 120, more than the 100 full stick gives, and put the
-  stick on its stop. Flown 2026-12-16: a held roll key reached 71.5.
+- **The keys and the mouse ask for the aircraft's own rates,** the rotors' `pitchRate`, `rollRate` and `yawRate`, from HeliSim 1.6.2.
 - **Keyboard and mouse fly on HeliSim 1.6.** HeliSim 1.6 flies the cyclic and the pedals from a
   rate command and needs its gains from every aircraft: `pidRateCommandPitch[]`,
   `pidRateCommandRoll[]` and `pidRateCommandYaw[]` are declared. Without them the keyboard and
@@ -84,21 +60,12 @@ Needs BradMick's HeliSim 1.6.2.0. On an earlier one the cyclic only tilts the di
 - `autoTorque` 0.4064 -> 0.0279 per fpm (the user, 2026-12-14). Flown 2026-12-14. Then 0.0307, 10% more (the user), flown
   2026-12-16 06:24. Then 0.0399, 30% more (the user, 2026-12-16): the rotor runs faster in a descent. Flown, good.
 - **The cyclic's lift is a table by stick and airspeed.** `pitchLiftCoefTable[]` and `rollLiftCoefTable[]` take the place of
-  `pitchLiftCoef` and `rollLiftCoef`. Fitted from the user's 0.0429 pitch and 0.0420 roll: full stick gives 80 deg/s of pitch
-  and 100 of roll each way, 0 to 130 kt, in the rig, but for 94 forward in the hover. With the collective down full aft gave
-  63 deg/s at 100 kt, 20 before the fit. Flown 2026-12-15 21:11, two autorotations in it. Fitted again with the rotor and the
-  tail since: 66 at 100 kt. Flown 2026-12-16, an autorotation from 68 kt with no snap; full aft not used.
+  `pitchLiftCoef` and `rollLiftCoef`. Tables flown 2026-12-15 21:11 with two autorotations; today's NOT FLOWN.
 - **Auto pedal holds the nose in the hover.** Under 15 kt it could run the pedal stop to stop and the nose to 139 deg/s with no key
   pressed, and a held pedal key asking 45 deg/s reached 98 on the second of two turns, the nose swinging after the release.
-  `pidAutoPedalHdg[]` {0.05, 0.0025, 0.0125, 30} -> {0.02, 0.005, 0.02, 1.0}, and HeliSim 1.6.2 eases a pedal turn in and
-  holds the heading it stops on. On the bench a held key reaches 43 to 44, 47 on a quick reversal, and the nose comes back 4 to 9 deg.
-  The row flown 2026-12-16 05:50.
+  `pidAutoPedalHdg[]` is retuned, and HeliSim 1.6.2 eases a pedal turn in and holds the heading it stops on. Flown 2026-12-16 05:50; scaled with the pedals since, NOT FLOWN.
 - **A tapped pedal key moves the heading 1 degree in the hover**, three taps three, with auto pedal on. It did almost nothing. Held past a
   quarter second it is a turn, as before. HeliSim 1.6.2. Flown 2026-12-16 06:24.
-- **Auto pedal rests at neutral on the skids and feeds in left pedal for lift-off**, 0.15 of it as the rotor takes the last quarter of
-  the weight: `autoPedalLiftoff = -0.15`, which HeliSim 1.6.2 asks of every aircraft with skids. It used to wind over to full right in
-  about three minutes, and the nose swung right at lift-off. Sized from flights at 1,088 kg. Flown 2026-12-16 06:24: the nose drifted 3 deg.
-  Now -0.17, the same thrust on the tail's new rows. NOT FLOWN.
 - **Known problem: past the hover a held pedal key is uneven** with auto pedal on. Of the 45 deg/s it asks it gives 16 to 42, by speed and by
   the key before it, and the nose comes back as much as 45 deg on release. Bench figures.
 - **Known problem: with the collective down, forward stick and roll are quick.** In the rig full forward gives 120 to 144 deg/s
@@ -111,23 +78,7 @@ Needs BradMick's HeliSim 1.6.2.0. On an earlier one the cyclic only tilts the di
 - **The rotors turn the airframe with their full torque.** `reacTqScalar` 0.50 -> 1.00 on the main
   rotor and 0.25 -> 1.00 on the tail rotor, as the AH-64D and EC665 have it (the user, 2026-12-14).
   Flown 2026-12-15.
-- **Main rotor tables refitted** with `rotortables.py`. Flown 2026-12-15, then refitted three times on the new
-  airframe to the -10's 2,200 lb torque chart: within 0.3% torque from 0 to 130 kt. The refit flown 2026-12-15 15:24.
-- **Every rotor table fitted once more, in the guide's order, on the cyclic that keeps its authority.** The 21:11 build's
-  rotors were fitted on the cyclic before it, and torque ran high past 100 kt: 87% at 130 for the chart's 71. Now within 0.9%
-  from 0 to 130 kt. Full pedal 60 deg/s each way past the hover, 99 in it, as before. No gain changed. Flown 2026-12-16: 57% torque
-  at 114 kt, the rig's number at that weight. Full stick and full pedal were not tried.
-- **Full pedal turns the aircraft the same left and right.** The tail rotor is refitted with Core
-  1.6.2's `tailfit.py` from two numbers, the user's (2026-12-15): 60 deg/s 1 s after full left pedal
-  at 4,000 ft and 35 C in the heaviest hover, and 40% of the pedal travel left in the hover. In the
-  rig at sea level, 15 C and 2,200 lb, full pedal gives 99.4 deg/s each way (18 left and 102 right
-  before) and half pedal 56.3. Right is 4% weaker than left at a quarter pedal and 3% at
-  three-quarters. Flown 2026-12-15 at 95.8 each way, then refitted on the new airframe. The refit flown 2026-12-15 15:24.
-- The hover holds 0.20 left pedal (was 0.50), and the cruise pedals are the Army's flight test's
-  (AD0855043, fig. 68): 0.37 right at 40 kt, 0.38 from 70 to 90, 0.18 at 130.
-- The tail rotor's `controlMap[]` is gone: its tables have five rows and carry the shape.
-- The rows flown on 2026-12-14 came from two fits, and the tail's push reversed near 65 and 125 kt. The
-  18 left and 102 right are a later single fit's, never flown.
+- The tail rotor's `controlMap[]` is gone: its tables carry the shape.
 
 ### Engine
 - **Compressor map regenerated** with Core 1.6.1.0's `compressor_map.py --smooth`: MCP 693 C at

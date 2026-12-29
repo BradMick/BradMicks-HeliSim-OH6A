@@ -1,0 +1,5 @@
+    if damp is not None and r['type'].lower() == 'main' and FO.control_scheme() == FO.CONVENTIONAL and q > 0.0:
+        #The tilt turns the aircraft by the thrust. What the thrust now is off what holds the weight level is made up at the blades
+        level = damp[1] * E.GRAVITY / damp[2] * (xmsnRpm / damp[3]) ** 2
+        made = (level - 4.0 * liftCoef * q * bladeScalar * viScalar) * _dot(_sub(pos, com), uVec) / (2.0 * bladeRad75 * q * bladeScalar)
+        rollLift, pitchLift = rollLift + made * _sin(flapLat), pitchLift + made * _sin(flapLon)

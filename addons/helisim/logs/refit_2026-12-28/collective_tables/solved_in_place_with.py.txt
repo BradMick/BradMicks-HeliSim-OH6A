@@ -1,0 +1,104 @@
+import sys,argparse,json,math,time,bisect
+from multiprocessing import Pool
+sys.path.insert(0,r'D:\bmkhs_helisim\python\dev')
+sys.argv=[sys.argv[0]]
+import airframe as A,trim6 as T,sixdof as S
+FO=A.FO; KN=A.MPS_TO_KNOTS
+KT=[0.,20.,40.,70.,90.,100.,120.,130.]; CO=[0.,.25,.5,.75,1.]
+D={'forward':(0,1,75.),'aft':(0,-1,75.),'left':(1,1,80.),'right':(1,-1,80.)}
+TB={d:[[.05]*8 for _ in CO] for d in D}; OV={}
+def look(d,c,k):
+    if d in OV: return OV[d]
+    g=TB[d]; k=min(max(k,0.),130.); c=min(max(c,0.),1.)
+    i=min(max(bisect.bisect_right(KT,k)-1,0),6); j=min(int(c/.25),3); u=(k-KT[i])/(KT[i+1]-KT[i]); v=(c-CO[j])/.25
+    return (g[j][i]*(1-u)+g[j][i+1]*u)*(1-v)+(g[j+1][i]*(1-u)+g[j+1][i+1]*u)*v
+def cyc(r,ctl,vel):
+    if r['type'].lower()!='main': return 0.,0.
+    k=vel*KN; p,ro,c=ctl[0],ctl[1],ctl[2]
+    return ro*look('left' if ro>0 else 'right',c,k),p*look('forward' if p>0 else 'aft',c,k)
+FO.cyclic_lift=cyc
+a=T.args(argparse.ArgumentParser()).parse_args(['--targets',r'D:\bmkhs_helisim\python\dev\fits\oh6a_targets.txt','--wings-level-from','200'])
+af,tg,gwt,pa,rho=T.setup(a)
+def fly(t,k,coll,ax,s,secs=1.):
+    h=S.held(dict(t,coll=coll),sas=False)
+    def c(sec,o,b):
+        x=list(h(sec,o,b)); x[ax]+=s; return tuple(x)
+    return [v[('pitchRate','rollRate')[ax]] for v in S.fly(af,S.from_trim(t,k),c,gwt,rho,pa,secs,every=.05)]
+def rate(t,k,coll,d):
+    ax,s,w=D[d]; y=fly(t,k,coll,ax,s); z=fly(t,k,coll,ax,0); return -s*(y[-1]-z[-1]),max(-s*(p-q) for p,q in zip(y,z))
+import csv
+OUT=r'D:\bmkhs_oh6a\addons\helisim\logs\refit_2026-12-28\collective_tables'
+OFF={}
+_look=look
+def look(d,c,k): return max(_look(d,c,k)+OFF.get(d,0.),0.)
+def step(job):
+    """the shift of the whole table, this side only, that puts this cell's flight on its rate; nearest one to none"""
+    d,j,i,t,tb=job; TB.update(tb); w=D[d][2]
+    def f(x): OFF.clear(); OFF[d]=x; r=rate(t,KT[i],CO[j],d)[0]; OFF.clear(); return r-w
+    e0=f(0.)
+    if abs(e0)<.7: return d,j,i,0.,e0
+    s=-1. if e0>0 else 1.; h=.003; lo=0.
+    for _ in range(5):
+        x=s*h
+        if s<0 and x<-max(TB[d][j][i],.004): x=-max(TB[d][j][i],.004)
+        e=f(x)
+        if (e>0)!=(e0>0):
+            hi=x
+            for _ in range(5):
+                m=.5*(lo+hi)
+                if (f(m)>0)==(e0>0): lo=m
+                else: hi=m
+            return d,j,i,.5*(lo+hi),e0
+        if s<0 and x<=-max(TB[d][j][i],.004): return d,j,i,x,e0
+        lo=x; h*=2.
+    return d,j,i,s*.01,e0
+def check(job):
+    d,c,k,t,tb=job; TB.update(tb); return rate(t,k,c,d)
+def smooth(g,a):
+    n=[r[:] for r in g]
+    for j in range(5):
+        for i in range(8):
+            v=[]
+            if 0<i<7: u=(KT[i]-KT[i-1])/(KT[i+1]-KT[i-1]); v.append(g[j][i-1]*(1-u)+g[j][i+1]*u)
+            if 0<j<4: v.append(.5*(g[j-1][i]+g[j+1][i]))
+            if v: n[j][i]=g[j][i]*(1-a)+a*sum(v)/len(v)
+    return n
+if __name__=='__main__':
+    t0=time.time(); J=json.load(open(OUT+r'\tables.json')); TB.update(J['tb']); best=(1e9,None)
+    with Pool(11) as P:
+        for n in range(11):
+            tr=T.sweep(af,KT,gwt,rho,pa,200.); assert all(t['ok'] for t in tr.values())
+            res=P.map(step,[(d,j,i,tr[KT[i]],dict(TB)) for d in D for j in range(5) for i in range(8)],chunksize=2)
+            e=[abs(r[4]) for r in res if not (r[4]>0 and TB[r[0]][r[1]][r[2]]<=.0005)]; sc=sum(v*v for v in e)
+            print('pass %2d: rms miss %.1f, worst %.0f, over 5: %d of %d, %.0f s'%(n+1,(sc/len(e))**.5,max(e),sum(v>5 for v in e),len(e),time.time()-t0),flush=True)
+            if sc<best[0]: best=(sc,json.loads(json.dumps(TB)))
+            if n==10 or time.time()-t0>75: break
+            new={d:[r[:] for r in TB[d]] for d in D}
+            for d,j,i,x,_ in res: new[d][j][i]=min(max(new[d][j][i]+.7*x,0.),.2)
+            TB.update({d:smooth(new[d],.12 if n<8 else .05) for d in D})
+        TB.update({d:[[round(v,4) for v in r] for r in best[1][d]] for d in D})
+        K2=[0.,20.,40.,55.,70.,90.,100.,110.,120.,130.]; C2=[0.,.125,.25,.5,.75,1.]; tr=T.sweep(af,K2,gwt,rho,pa,200.)
+        jobs=[(d,(tr[k]['coll'] if c=='trim' else c),k,tr[k],dict(TB)) for d in D for c in C2+['trim'] for k in K2]; it=iter(P.map(check,jobs,chunksize=4))
+    out={}
+    print('trim coll',' '.join('%.2f'%tr[k]['coll'] for k in K2),'| tq',' '.join('%.0f'%(tr[k]['tq']*100) for k in K2))
+    for d in D:
+        print('\n== %-8s '%d+' '.join('%6.0f'%k for k in KT)); out[d]={}
+        for j,c in enumerate(CO): print('  %.2f      '%c+' '.join('%6.4f'%v for v in TB[d][j]))
+        print('  rates/most '+' '.join('%7.0f'%k for k in K2))
+        for c in C2+['trim']:
+            r=[next(it) for _ in K2]; out[d][str(c)]=r; print('  %-6s   '%c+' '.join('%3.0f/%3.0f'%x for x in r))
+    print('\npast one second, level flight collective: 1.0 1.25 1.5 2.0 s')
+    for d in ('forward','aft'):
+        for k in (70.,100.,130.):
+            for c in (tr[k]['coll'],0.): 
+                y=fly(tr[k],k,c,0,D[d][1],2.); print('  %s %3.0f kt coll %.2f '%(d,k,c)+' '.join('%4.0f'%(-D[d][1]*y[n]) for n in (20,25,30,40)))
+    json.dump(dict(kt=KT,co=CO,tb=TB,k2=K2,rates=out),open(OUT+r'\tables_in_place.json','w'))
+    #the dive of 20:56
+    R0=list(csv.DictReader(open(r'D:\bmkhs_oh6a\addons\helisim\logs\flight_2026-12-28\flight_2056_fuselage_fix.csv',encoding='utf-8-sig'))); f=lambda r,k:float(r[k] or 0); TT=[f(r,'t') for r in R0]; at=lambda t:R0[min(range(len(TT)),key=lambda i:abs(TT[i]-t))]
+    def body(r):
+        th,ph,bt=[math.radians(f(r,k)) for k in('pitch','bank','betaDeg')]; dv=[0,math.cos(th),math.sin(th)]; u0=S._cross([1.,0,0],dv); up=S._norm(S._add(S._mul(u0,math.cos(ph)),S._mul(S._cross(dv,u0),math.sin(ph))))
+        V=f(r,'kts')/KN; vs=f(r,'vsFpm')/196.85; hz=math.sqrt(max(V*V-vs*vs,0)); return S.Body([hz*math.sin(bt),hz*math.cos(bt),vs],dv,up,tuple(math.radians(-f(r,x)) for x in('pRateDps','rRateDps','yRateDps')))
+    q=156.3
+    def ctl(sec,o,b): r=at(q+sec); return f(r,'cyc')+f(r,'ftPitch'),f(r,'cycLR')+f(r,'ftRoll'),f(r,'pedal')+f(r,'ftYaw'),f(r,'coll'),f(r,'pedal')+f(r,'ftYaw')
+    o=S.fly(af,body(at(q)),ctl,f(at(q),'massKg'),f(at(q),'rho'),pa,4.,every=.5)
+    print('\nthe dive, your own stick: flown pitch '+' '.join('%+.0f'%f(at(q+.5*n),'pitch') for n in range(9))); print('                     these tables   '+' '.join('%+.0f'%v['pitch'] for v in o)+' | g '+' '.join('%.1f'%v['g'] for v in o)); print('%.0f s'%(time.time()-t0))

@@ -1,0 +1,3185 @@
+2026-12-28 22:56:52  helisim_simpleRotor.hpp  type=main  pitchLiftCoefTable[]  27 cells changed
+    row 0, column 0: 0.1129 -> [0.1396, 0.1129]
+    row 0, column 20: 0.1207 -> [0.1454, 0.1207]
+    row 0, column 40: 0.1373 -> [0.1373, 0.1421]
+    row 0, column 70: 0.1688 -> [0.1691, 0.1688]
+    row 0, column 90: 0.1623 -> [0.1623, 0.1729]
+    row 0, column 100: 0.1622 -> [0.1622, 0.1744]
+    row 0, column 120: 0.1447 -> [0.1447, 0.1667]
+    row 0, column 130: 0.1204 -> [0.1204, 0.1726]
+    row 0, column 140: 0.1204 -> [0.1204, 0.1726]
+    row 1, column 0: 0.1129 -> [0.1396, 0.1129]
+    row 1, column 20: 0.1207 -> [0.1454, 0.1207]
+    row 1, column 40: 0.1421 -> [0.1373, 0.1421]
+    row 1, column 70: 0.1688 -> [0.1691, 0.1688]
+    row 1, column 90: 0.1729 -> [0.1623, 0.1729]
+    row 1, column 100: 0.1744 -> [0.1622, 0.1744]
+    row 1, column 120: 0.1667 -> [0.1447, 0.1667]
+    row 1, column 130: 0.1726 -> [0.1204, 0.1726]
+    row 1, column 140: 0.1726 -> [0.1204, 0.1726]
+    row -1, column 0: 0.1396 -> none
+    row -1, column 20: 0.1454 -> none
+    row -1, column 40: 0.1373 -> none
+    row -1, column 70: 0.1691 -> none
+    row -1, column 90: 0.1623 -> none
+    row -1, column 100: 0.1622 -> none
+    row -1, column 120: 0.1447 -> none
+    row -1, column 130: 0.1204 -> none
+    row -1, column 140: 0.1204 -> none
+2026-12-28 22:56:52  helisim_simpleRotor.hpp  type=main  rollLiftCoefTable[]  27 cells changed
+    row 0, column 0: 0.104 -> [0.104, 0.1142]
+    row 0, column 20: 0.1031 -> [0.1031, 0.1116]
+    row 0, column 40: 0.1053 -> [0.1053, 0.1128]
+    row 0, column 70: 0.1008 -> [0.1008, 0.1056]
+    row 0, column 90: 0.0987 -> [0.0987, 0.1081]
+    row 0, column 100: 0.0953 -> [0.0953, 0.1085]
+    row 0, column 120: 0.0917 -> [0.0917, 0.1153]
+    row 0, column 130: 0.0885 -> [0.0885, 0.121]
+    row 0, column 140: 0.0885 -> [0.0885, 0.121]
+    row 1, column 0: 0.1142 -> [0.104, 0.1142]
+    row 1, column 20: 0.1116 -> [0.1031, 0.1116]
+    row 1, column 40: 0.1128 -> [0.1053, 0.1128]
+    row 1, column 70: 0.1056 -> [0.1008, 0.1056]
+    row 1, column 90: 0.1081 -> [0.0987, 0.1081]
+    row 1, column 100: 0.1085 -> [0.0953, 0.1085]
+    row 1, column 120: 0.1153 -> [0.0917, 0.1153]
+    row 1, column 130: 0.121 -> [0.0885, 0.121]
+    row 1, column 140: 0.121 -> [0.0885, 0.121]
+    row -1, column 0: 0.104 -> none
+    row -1, column 20: 0.1031 -> none
+    row -1, column 40: 0.1053 -> none
+    row -1, column 70: 0.1008 -> none
+    row -1, column 90: 0.0987 -> none
+    row -1, column 100: 0.0953 -> none
+    row -1, column 120: 0.0917 -> none
+    row -1, column 130: 0.0885 -> none
+    row -1, column 140: 0.0885 -> none
+2026-12-28 22:56:52  helisim_simpleRotor.hpp  type=main  pitchLiftCoefTable[]  27 cells changed
+    row 0, column 0: 0.1177 -> [0.1327, 0.1177]
+    row 0, column 20: 0.1175 -> [0.1366, 0.1175]
+    row 0, column 40: 0.1419 -> [0.1504, 0.1419]
+    row 0, column 70: 0.162 -> [0.1736, 0.162]
+    row 0, column 90: 0.1488 -> [0.1488, 0.1694]
+    row 0, column 100: 0.163 -> [0.1678, 0.163]
+    row 0, column 120: 0.1526 -> [0.1642, 0.1526]
+    row 0, column 130: 0.142 -> [0.1977, 0.142]
+    row 0, column 140: 0.1355 -> [0.329, 0.1355]
+    row 1, column 0: 0.1177 -> [0.1327, 0.1177]
+    row 1, column 20: 0.1175 -> [0.1366, 0.1175]
+    row 1, column 40: 0.1419 -> [0.1504, 0.1419]
+    row 1, column 70: 0.162 -> [0.1736, 0.162]
+    row 1, column 90: 0.1694 -> [0.1488, 0.1694]
+    row 1, column 100: 0.163 -> [0.1678, 0.163]
+    row 1, column 120: 0.1526 -> [0.1642, 0.1526]
+    row 1, column 130: 0.142 -> [0.1977, 0.142]
+    row 1, column 140: 0.1355 -> [0.329, 0.1355]
+    row -1, column 0: 0.1327 -> none
+    row -1, column 20: 0.1366 -> none
+    row -1, column 40: 0.1504 -> none
+    row -1, column 70: 0.1736 -> none
+    row -1, column 90: 0.1488 -> none
+    row -1, column 100: 0.1678 -> none
+    row -1, column 120: 0.1642 -> none
+    row -1, column 130: 0.1977 -> none
+    row -1, column 140: 0.329 -> none
+2026-12-28 22:56:52  helisim_simpleRotor.hpp  type=main  rollLiftCoefTable[]  27 cells changed
+    row 0, column 0: 0.0879 -> [0.0879, 0.0938]
+    row 0, column 20: 0.0851 -> [0.0851, 0.0889]
+    row 0, column 40: 0.0902 -> [0.0902, 0.0979]
+    row 0, column 70: 0.0851 -> [0.0851, 0.0872]
+    row 0, column 90: 0.0815 -> [0.0815, 0.0866]
+    row 0, column 100: 0.0806 -> [0.0806, 0.086]
+    row 0, column 120: 0.0792 -> [0.0792, 0.0846]
+    row 0, column 130: 0.079 -> [0.079, 0.0838]
+    row 0, column 140: 0.0798 -> [0.0798, 0.0828]
+    row 1, column 0: 0.0938 -> [0.0879, 0.0938]
+    row 1, column 20: 0.0889 -> [0.0851, 0.0889]
+    row 1, column 40: 0.0979 -> [0.0902, 0.0979]
+    row 1, column 70: 0.0872 -> [0.0851, 0.0872]
+    row 1, column 90: 0.0866 -> [0.0815, 0.0866]
+    row 1, column 100: 0.086 -> [0.0806, 0.086]
+    row 1, column 120: 0.0846 -> [0.0792, 0.0846]
+    row 1, column 130: 0.0838 -> [0.079, 0.0838]
+    row 1, column 140: 0.0828 -> [0.0798, 0.0828]
+    row -1, column 0: 0.0879 -> none
+    row -1, column 20: 0.0851 -> none
+    row -1, column 40: 0.0902 -> none
+    row -1, column 70: 0.0851 -> none
+    row -1, column 90: 0.0815 -> none
+    row -1, column 100: 0.0806 -> none
+    row -1, column 120: 0.0792 -> none
+    row -1, column 130: 0.079 -> none
+    row -1, column 140: 0.0798 -> none
+2026-12-28 22:56:52  helisim_simpleRotor.hpp  type=main  pitchLiftCoefTable[]  27 cells changed
+    row 0, column 0: 0.0614 -> [0.0864, 0.0614]
+    row 0, column 20: 0.0719 -> [0.0903, 0.0719]
+    row 0, column 40: 0.0892 -> [0.0975, 0.0892]
+    row 0, column 70: 0.1054 -> [0.1073, 0.1054]
+    row 0, column 90: 0.0982 -> [0.0982, 0.1124]
+    row 0, column 100: 0.0901 -> [0.0901, 0.1157]
+    row 0, column 120: 0.0744 -> [0.0744, 0.119]
+    row 0, column 130: 0.0627 -> [0.0627, 0.1157]
+    row 0, column 140: 0.0627 -> [0.0627, 0.1157]
+    row 1, column 0: 0.0614 -> [0.0864, 0.0614]
+    row 1, column 20: 0.0719 -> [0.0903, 0.0719]
+    row 1, column 40: 0.0892 -> [0.0975, 0.0892]
+    row 1, column 70: 0.1054 -> [0.1073, 0.1054]
+    row 1, column 90: 0.1124 -> [0.0982, 0.1124]
+    row 1, column 100: 0.1157 -> [0.0901, 0.1157]
+    row 1, column 120: 0.119 -> [0.0744, 0.119]
+    row 1, column 130: 0.1157 -> [0.0627, 0.1157]
+    row 1, column 140: 0.1157 -> [0.0627, 0.1157]
+    row -1, column 0: 0.0864 -> none
+    row -1, column 20: 0.0903 -> none
+    row -1, column 40: 0.0975 -> none
+    row -1, column 70: 0.1073 -> none
+    row -1, column 90: 0.0982 -> none
+    row -1, column 100: 0.0901 -> none
+    row -1, column 120: 0.0744 -> none
+    row -1, column 130: 0.0627 -> none
+    row -1, column 140: 0.0627 -> none
+2026-12-28 22:56:52  helisim_simpleRotor.hpp  type=main  rollLiftCoefTable[]  27 cells changed
+    row 0, column 0: 0.06 -> [0.06, 0.0667]
+    row 0, column 20: 0.0609 -> [0.0609, 0.066]
+    row 0, column 40: 0.0572 -> [0.0572, 0.0708]
+    row 0, column 70: 0.0604 -> [0.0604, 0.0723]
+    row 0, column 90: 0.0615 -> [0.0615, 0.075]
+    row 0, column 100: 0.0622 -> [0.0622, 0.0762]
+    row 0, column 120: 0.0634 -> [0.0634, 0.0781]
+    row 0, column 130: 0.0638 -> [0.0638, 0.0786]
+    row 0, column 140: 0.0638 -> [0.0638, 0.0786]
+    row 1, column 0: 0.0667 -> [0.06, 0.0667]
+    row 1, column 20: 0.066 -> [0.0609, 0.066]
+    row 1, column 40: 0.0708 -> [0.0572, 0.0708]
+    row 1, column 70: 0.0723 -> [0.0604, 0.0723]
+    row 1, column 90: 0.075 -> [0.0615, 0.075]
+    row 1, column 100: 0.0762 -> [0.0622, 0.0762]
+    row 1, column 120: 0.0781 -> [0.0634, 0.0781]
+    row 1, column 130: 0.0786 -> [0.0638, 0.0786]
+    row 1, column 140: 0.0786 -> [0.0638, 0.0786]
+    row -1, column 0: 0.06 -> none
+    row -1, column 20: 0.0609 -> none
+    row -1, column 40: 0.0572 -> none
+    row -1, column 70: 0.0604 -> none
+    row -1, column 90: 0.0615 -> none
+    row -1, column 100: 0.0622 -> none
+    row -1, column 120: 0.0634 -> none
+    row -1, column 130: 0.0638 -> none
+    row -1, column 140: 0.0638 -> none
+2026-12-28 22:56:52  helisim_simpleRotor.hpp  type=main  pitchLiftCoefTable[]  27 cells changed
+    row 0, column 0: 0.0059 -> [0.0248, 0.0059]
+    row 0, column 20: 0.0283 -> [0.0636, 0.0283]
+    row 0, column 40: 0.0279 -> [0.0279, 0.0561]
+    row 0, column 70: 0.0613 -> [0.0913, 0.0613]
+    row 0, column 90: 0.0264 -> [0.0264, 0.0631]
+    row 0, column 100: 0.0328 -> [0.0328, 0.0798]
+    row 0, column 120: 0.0207 -> [0.0207, 0.0644]
+    row 0, column 130: 0.0207 -> [0.0207, 0.0644]
+    row 0, column 140: 0.0207 -> [0.0207, 0.0644]
+    row 1, column 0: 0.0059 -> [0.0248, 0.0059]
+    row 1, column 20: 0.0283 -> [0.0636, 0.0283]
+    row 1, column 40: 0.0561 -> [0.0279, 0.0561]
+    row 1, column 70: 0.0613 -> [0.0913, 0.0613]
+    row 1, column 90: 0.0631 -> [0.0264, 0.0631]
+    row 1, column 100: 0.0798 -> [0.0328, 0.0798]
+    row 1, column 120: 0.0644 -> [0.0207, 0.0644]
+    row 1, column 130: 0.0644 -> [0.0207, 0.0644]
+    row 1, column 140: 0.0644 -> [0.0207, 0.0644]
+    row -1, column 0: 0.0248 -> none
+    row -1, column 20: 0.0636 -> none
+    row -1, column 40: 0.0279 -> none
+    row -1, column 70: 0.0913 -> none
+    row -1, column 90: 0.0264 -> none
+    row -1, column 100: 0.0328 -> none
+    row -1, column 120: 0.0207 -> none
+    row -1, column 130: 0.0207 -> none
+    row -1, column 140: 0.0207 -> none
+2026-12-28 22:56:52  helisim_simpleRotor.hpp  type=main  rollLiftCoefTable[]  27 cells changed
+    row 0, column 0: 0.038 -> [0.038, 0.0458]
+    row 0, column 20: 0.0379 -> [0.0379, 0.0458]
+    row 0, column 40: 0.0377 -> [0.0377, 0.0454]
+    row 0, column 70: 0.0356 -> [0.0356, 0.0442]
+    row 0, column 90: 0.0346 -> [0.0346, 0.0439]
+    row 0, column 100: 0.034 -> [0.034, 0.0436]
+    row 0, column 120: 0.0326 -> [0.0326, 0.0427]
+    row 0, column 130: 0.0326 -> [0.0326, 0.0427]
+    row 0, column 140: 0.0326 -> [0.0326, 0.0427]
+    row 1, column 0: 0.0458 -> [0.038, 0.0458]
+    row 1, column 20: 0.0458 -> [0.0379, 0.0458]
+    row 1, column 40: 0.0454 -> [0.0377, 0.0454]
+    row 1, column 70: 0.0442 -> [0.0356, 0.0442]
+    row 1, column 90: 0.0439 -> [0.0346, 0.0439]
+    row 1, column 100: 0.0436 -> [0.034, 0.0436]
+    row 1, column 120: 0.0427 -> [0.0326, 0.0427]
+    row 1, column 130: 0.0427 -> [0.0326, 0.0427]
+    row 1, column 140: 0.0427 -> [0.0326, 0.0427]
+    row -1, column 0: 0.038 -> none
+    row -1, column 20: 0.0379 -> none
+    row -1, column 40: 0.0377 -> none
+    row -1, column 70: 0.0356 -> none
+    row -1, column 90: 0.0346 -> none
+    row -1, column 100: 0.034 -> none
+    row -1, column 120: 0.0326 -> none
+    row -1, column 130: 0.0326 -> none
+    row -1, column 140: 0.0326 -> none
+2026-12-28 22:56:52  helisim_simpleRotor.hpp  type=main  pitchLiftCoefTable[]  27 cells changed
+    row 0, column 0: 0.0039 -> [0.0297, 0.0039]
+    row 0, column 20: 0.0242 -> [0.0532, 0.0242]
+    row 0, column 40: 0.0445 -> [0.0445, 0.0591]
+    row 0, column 70: 0.0618 -> [0.0618, 0.0618]
+    row 0, column 90: 0.0357 -> [0.0357, 0.066]
+    row 0, column 100: 0.0334 -> [0.0334, 0.0687]
+    row 0, column 120: 0.0038 -> [0.0038, 0.0732]
+    row 0, column 130: 0.0038 -> [0.0038, 0.0732]
+    row 0, column 140: 0.0038 -> [0.0038, 0.0732]
+    row 1, column 0: 0.0039 -> [0.0297, 0.0039]
+    row 1, column 20: 0.0242 -> [0.0532, 0.0242]
+    row 1, column 40: 0.0591 -> [0.0445, 0.0591]
+    row 1, column 70: 0.0618 -> [0.0618, 0.0618]
+    row 1, column 90: 0.066 -> [0.0357, 0.066]
+    row 1, column 100: 0.0687 -> [0.0334, 0.0687]
+    row 1, column 120: 0.0732 -> [0.0038, 0.0732]
+    row 1, column 130: 0.0732 -> [0.0038, 0.0732]
+    row 1, column 140: 0.0732 -> [0.0038, 0.0732]
+    row -1, column 0: 0.0297 -> none
+    row -1, column 20: 0.0532 -> none
+    row -1, column 40: 0.0445 -> none
+    row -1, column 70: 0.0618 -> none
+    row -1, column 90: 0.0357 -> none
+    row -1, column 100: 0.0334 -> none
+    row -1, column 120: 0.0038 -> none
+    row -1, column 130: 0.0038 -> none
+    row -1, column 140: 0.0038 -> none
+2026-12-28 22:56:52  helisim_simpleRotor.hpp  type=main  rollLiftCoefTable[]  27 cells changed
+    row 0, column 0: 0.038 -> [0.038, 0.0458]
+    row 0, column 20: 0.0379 -> [0.0379, 0.0459]
+    row 0, column 40: 0.0376 -> [0.0376, 0.0454]
+    row 0, column 70: 0.0356 -> [0.0356, 0.0442]
+    row 0, column 90: 0.0345 -> [0.0345, 0.0439]
+    row 0, column 100: 0.034 -> [0.034, 0.0436]
+    row 0, column 120: 0.0325 -> [0.0325, 0.0427]
+    row 0, column 130: 0.0325 -> [0.0325, 0.0427]
+    row 0, column 140: 0.0325 -> [0.0325, 0.0427]
+    row 1, column 0: 0.0458 -> [0.038, 0.0458]
+    row 1, column 20: 0.0459 -> [0.0379, 0.0459]
+    row 1, column 40: 0.0454 -> [0.0376, 0.0454]
+    row 1, column 70: 0.0442 -> [0.0356, 0.0442]
+    row 1, column 90: 0.0439 -> [0.0345, 0.0439]
+    row 1, column 100: 0.0436 -> [0.034, 0.0436]
+    row 1, column 120: 0.0427 -> [0.0325, 0.0427]
+    row 1, column 130: 0.0427 -> [0.0325, 0.0427]
+    row 1, column 140: 0.0427 -> [0.0325, 0.0427]
+    row -1, column 0: 0.038 -> none
+    row -1, column 20: 0.0379 -> none
+    row -1, column 40: 0.0376 -> none
+    row -1, column 70: 0.0356 -> none
+    row -1, column 90: 0.0345 -> none
+    row -1, column 100: 0.034 -> none
+    row -1, column 120: 0.0325 -> none
+    row -1, column 130: 0.0325 -> none
+    row -1, column 140: 0.0325 -> none
+2026-12-28 22:56:52  helisim_simpleRotor.hpp  type=main  pitchLiftCoefTable[]  151 cells changed
+    row A/S, column 2: 20 -> 10
+    row A/S, column 3: 40 -> 20
+    row A/S, column 4: 70 -> 40
+    row A/S, column 5: 90 -> 55
+    row A/S, column 6: 100 -> 70
+    row A/S, column 7: 120 -> 80
+    row A/S, column 8: 130 -> 90
+    row A/S, column 9: 140 -> 100
+    row A/S, column 10: none -> 110
+    row A/S, column 11: none -> 120
+    row A/S, column 12: none -> 125
+    row 0, column 0: 0.0025 -> [0.0465, 0.036]
+    row 0, column 10: none -> [0.0441, 0.0353]
+    row 0, column 20: 0.0119 -> [0.0417, 0.0345]
+    row 0, column 40: 0.0371 -> [0.0378, 0.0512]
+    row 0, column 55: none -> [0.0416, 0.0536]
+    row 0, column 70: 0.0369 -> [0.0455, 0.056]
+    row 0, column 80: none -> [0.0537, 0.054]
+    row 0, column 90: 0.0259 -> [0.0619, 0.052]
+    row 0, column 100: 0.023 -> [0.0777, 0.0526]
+    row 0, column 110: none -> [0.1031, 0.0479]
+    row 0, column 120: 0.0085 -> [0.1517, 0.0424]
+    row 0, column 125: none -> [0.1957, 0.0401]
+    row 0.1, column 0: none -> [0.0464, 0.026]
+    row 0.1, column 10: none -> [0.0412, 0.0304]
+    row 0.1, column 20: none -> [0.036, 0.0347]
+    row 0.1, column 40: none -> [0.0353, 0.05]
+    row 0.1, column 55: none -> [0.0394, 0.0514]
+    row 0.1, column 70: none -> [0.0435, 0.0528]
+    row 0.1, column 80: none -> [0.0495, 0.0525]
+    row 0.1, column 90: none -> [0.0556, 0.0522]
+    row 0.1, column 100: none -> [0.0713, 0.0538]
+    row 0.1, column 110: none -> [0.0923, 0.0503]
+    row 0.1, column 120: none -> [0.1353, 0.0443]
+    row 0.1, column 125: none -> [0.1698, 0.0417]
+    row 0.2, column 0: none -> [0.0462, 0.016]
+    row 0.2, column 10: none -> [0.0383, 0.0255]
+    row 0.2, column 20: none -> [0.0304, 0.0349]
+    row 0.2, column 40: none -> [0.0329, 0.0487]
+    row 0.2, column 55: none -> [0.0372, 0.0491]
+    row 0.2, column 70: none -> [0.0416, 0.0496]
+    row 0.2, column 80: none -> [0.0454, 0.0509]
+    row 0.2, column 90: none -> [0.0492, 0.0523]
+    row 0.2, column 100: none -> [0.065, 0.055]
+    row 0.2, column 110: none -> [0.0815, 0.0526]
+    row 0.2, column 120: none -> [0.1189, 0.0462]
+    row 0.2, column 125: none -> [0.1438, 0.0433]
+    row 0.3, column 0: none -> [0.0442, 0.0085]
+    row 0.3, column 10: none -> [0.0357, 0.0198]
+    row 0.3, column 20: none -> [0.0271, 0.0312]
+    row 0.3, column 40: none -> [0.0352, 0.0427]
+    row 0.3, column 55: none -> [0.0369, 0.0435]
+    row 0.3, column 70: none -> [0.0385, 0.0442]
+    row 0.3, column 80: none -> [0.0396, 0.0474]
+    row 0.3, column 90: none -> [0.0406, 0.0506]
+    row 0.3, column 100: none -> [0.0556, 0.0553]
+    row 0.3, column 110: none -> [0.0701, 0.0539]
+    row 0.3, column 120: none -> [0.1059, 0.0493]
+    row 0.3, column 125: none -> [0.1281, 0.0458]
+    row 0.4, column 0: none -> [0.0417, 0.0036]
+    row 0.4, column 10: none -> [0.0333, 0.0143]
+    row 0.4, column 20: none -> [0.0249, 0.025]
+    row 0.4, column 40: none -> [0.0457, 0.0351]
+    row 0.4, column 55: none -> [0.0374, 0.0364]
+    row 0.4, column 70: none -> [0.0292, 0.0378]
+    row 0.4, column 80: none -> [0.0307, 0.0426]
+    row 0.4, column 90: none -> [0.0322, 0.0473]
+    row 0.4, column 100: none -> [0.0422, 0.0549]
+    row 0.4, column 110: none -> [0.0561, 0.0546]
+    row 0.4, column 120: none -> [0.0892, 0.0521]
+    row 0.4, column 125: none -> [0.1095, 0.0472]
+    row 0.5, column 0: none -> [0.0387, -0.0003]
+    row 0.5, column 10: none -> [0.0313, 0.0081]
+    row 0.5, column 20: none -> [0.0239, 0.0166]
+    row 0.5, column 40: none -> [0.0607, 0.0265]
+    row 0.5, column 55: none -> [0.0374, 0.0288]
+    row 0.5, column 70: none -> [0.0141, 0.0311]
+    row 0.5, column 80: none -> [0.0193, 0.0367]
+    row 0.5, column 90: none -> [0.0246, 0.0422]
+    row 0.5, column 100: none -> [0.0248, 0.0531]
+    row 0.5, column 110: none -> [0.0387, 0.0558]
+    row 0.5, column 120: none -> [0.0687, 0.0558]
+    row 0.5, column 125: none -> [0.0867, 0.0488]
+    row 0.6, column 0: none -> [0.0322, -0.0014]
+    row 0.6, column 10: none -> [0.0312, 0.0027]
+    row 0.6, column 20: none -> [0.0303, 0.0069]
+    row 0.6, column 40: none -> [0.056, 0.0187]
+    row 0.6, column 55: none -> [0.0311, 0.0209]
+    row 0.6, column 70: none -> [0.0062, 0.0232]
+    row 0.6, column 80: none -> [0.0073, 0.0296]
+    row 0.6, column 90: none -> [0.0084, 0.0361]
+    row 0.6, column 100: none -> [0.0093, 0.0488]
+    row 0.6, column 110: none -> [0.0185, 0.055]
+    row 0.6, column 120: none -> [0.043, 0.0639]
+    row 0.6, column 125: none -> [0.0597, 0.053]
+    row 0.7, column 0: none -> [0.0286, -0.0024]
+    row 0.7, column 10: none -> [0.0321, -0.002]
+    row 0.7, column 20: none -> [0.0357, -0.0017]
+    row 0.7, column 40: none -> [0.0534, 0.0077]
+    row 0.7, column 55: none -> [0.0243, 0.0112]
+    row 0.7, column 70: none -> [-0.0049, 0.0147]
+    row 0.7, column 80: none -> [-0.0076, 0.0224]
+    row 0.7, column 90: none -> [-0.0103, 0.0301]
+    row 0.7, column 100: none -> [-0.0093, 0.0431]
+    row 0.7, column 110: none -> [-0.0039, 0.0505]
+    row 0.7, column 120: none -> [0.0159, 0.0709]
+    row 0.7, column 125: none -> [0.0295, 0.0616]
+    row 0.8, column 0: none -> [0.0293, -0.0044]
+    row 0.8, column 10: none -> [0.0322, -0.0057]
+    row 0.8, column 20: none -> [0.0351, -0.007]
+    row 0.8, column 40: none -> [0.0602, -0.0067]
+    row 0.8, column 55: none -> [0.0176, -0.0008]
+    row 0.8, column 70: none -> [-0.025, 0.0051]
+    row 0.8, column 80: none -> [-0.0284, 0.0151]
+    row 0.8, column 90: none -> [-0.0317, 0.025]
+    row 0.8, column 100: none -> [-0.0336, 0.0394]
+    row 0.8, column 110: none -> [-0.0296, 0.0445]
+    row 0.8, column 120: none -> [-0.0094, 0.0564]
+    row 0.8, column 125: none -> [-0.0038, 0.0577]
+    row 0.85, column 0: none -> [0.0293, -0.0044]
+    row 0.85, column 10: none -> [0.0322, -0.0057]
+    row 0.85, column 20: none -> [0.0351, -0.007]
+    row 0.85, column 40: none -> [0.0602, -0.0067]
+    row 0.85, column 55: none -> [0.0176, -0.0008]
+    row 0.85, column 70: none -> [-0.025, 0.0051]
+    row 0.85, column 80: none -> [-0.0284, 0.0151]
+    row 0.85, column 90: none -> [-0.0317, 0.025]
+    row 0.85, column 100: none -> [-0.0336, 0.0394]
+    row 0.85, column 110: none -> [-0.0296, 0.0445]
+    row 0.85, column 120: none -> [-0.0094, 0.0564]
+    row 0.85, column 125: none -> [-0.0038, 0.0577]
+    row -1, column 0: 0.0274 -> none
+    row -1, column 20: 0.0296 -> none
+    row -1, column 40: 0.0371 -> none
+    row -1, column 70: 0.0369 -> none
+    row -1, column 90: 0.0259 -> none
+    row -1, column 100: 0.023 -> none
+    row -1, column 120: 0.0085 -> none
+    row -1, column 130: 0.0063 -> none
+    row -1, column 140: 0.0063 -> none
+    row 0, column 130: 0.0063 -> none
+    row 0, column 140: 0.0063 -> none
+    row 1, column 0: 0.0025 -> none
+    row 1, column 20: 0.0119 -> none
+    row 1, column 40: 0.0384 -> none
+    row 1, column 70: 0.0434 -> none
+    row 1, column 90: 0.0427 -> none
+    row 1, column 100: 0.046 -> none
+    row 1, column 120: 0.0465 -> none
+    row 1, column 130: 0.0486 -> none
+    row 1, column 140: 0.0486 -> none
+2026-12-28 22:56:52  helisim_simpleRotor.hpp  type=main  rollLiftCoefTable[]  151 cells changed
+    row A/S, column 2: 20 -> 10
+    row A/S, column 3: 40 -> 20
+    row A/S, column 4: 70 -> 40
+    row A/S, column 5: 90 -> 55
+    row A/S, column 6: 100 -> 70
+    row A/S, column 7: 120 -> 80
+    row A/S, column 8: 130 -> 90
+    row A/S, column 9: 140 -> 100
+    row A/S, column 10: none -> 110
+    row A/S, column 11: none -> 120
+    row A/S, column 12: none -> 125
+    row 0, column 0: 0.0191 -> [0.0369, 0.0372]
+    row 0, column 10: none -> [0.0358, 0.0377]
+    row 0, column 20: 0.0207 -> [0.0346, 0.0382]
+    row 0, column 40: 0.0213 -> [0.0364, 0.0384]
+    row 0, column 55: none -> [0.0347, 0.0382]
+    row 0, column 70: 0.0204 -> [0.0329, 0.038]
+    row 0, column 80: none -> [0.0329, 0.0379]
+    row 0, column 90: 0.0192 -> [0.0329, 0.0378]
+    row 0, column 100: 0.0187 -> [0.0339, 0.0378]
+    row 0, column 110: none -> [0.0351, 0.0376]
+    row 0, column 120: 0.0178 -> [0.0362, 0.039]
+    row 0, column 125: none -> [0.0355, 0.0412]
+    row 0.1, column 0: none -> [0.0328, 0.0359]
+    row 0.1, column 10: none -> [0.0318, 0.0362]
+    row 0.1, column 20: none -> [0.0308, 0.0364]
+    row 0.1, column 40: none -> [0.0332, 0.0359]
+    row 0.1, column 55: none -> [0.0328, 0.0357]
+    row 0.1, column 70: none -> [0.0323, 0.0355]
+    row 0.1, column 80: none -> [0.033, 0.0365]
+    row 0.1, column 90: none -> [0.0336, 0.0376]
+    row 0.1, column 100: none -> [0.0341, 0.0383]
+    row 0.1, column 110: none -> [0.0348, 0.0382]
+    row 0.1, column 120: none -> [0.0352, 0.0391]
+    row 0.1, column 125: none -> [0.0349, 0.0402]
+    row 0.2, column 0: none -> [0.0287, 0.0347]
+    row 0.2, column 10: none -> [0.0279, 0.0346]
+    row 0.2, column 20: none -> [0.0271, 0.0345]
+    row 0.2, column 40: none -> [0.03, 0.0334]
+    row 0.2, column 55: none -> [0.0308, 0.0333]
+    row 0.2, column 70: none -> [0.0317, 0.0331]
+    row 0.2, column 80: none -> [0.033, 0.0352]
+    row 0.2, column 90: none -> [0.0343, 0.0373]
+    row 0.2, column 100: none -> [0.0344, 0.0389]
+    row 0.2, column 110: none -> [0.0345, 0.0387]
+    row 0.2, column 120: none -> [0.0342, 0.0392]
+    row 0.2, column 125: none -> [0.0343, 0.0392]
+    row 0.3, column 0: none -> [0.0247, 0.0338]
+    row 0.3, column 10: none -> [0.0251, 0.0334]
+    row 0.3, column 20: none -> [0.0255, 0.0331]
+    row 0.3, column 40: none -> [0.0248, 0.0313]
+    row 0.3, column 55: none -> [0.0232, 0.0307]
+    row 0.3, column 70: none -> [0.0217, 0.0302]
+    row 0.3, column 80: none -> [0.0269, 0.0322]
+    row 0.3, column 90: none -> [0.0321, 0.0342]
+    row 0.3, column 100: none -> [0.035, 0.0375]
+    row 0.3, column 110: none -> [0.0347, 0.0392]
+    row 0.3, column 120: none -> [0.0345, 0.0393]
+    row 0.3, column 125: none -> [0.0341, 0.0394]
+    row 0.4, column 0: none -> [0.0216, 0.0327]
+    row 0.4, column 10: none -> [0.0227, 0.0323]
+    row 0.4, column 20: none -> [0.0238, 0.0318]
+    row 0.4, column 40: none -> [0.0185, 0.0296]
+    row 0.4, column 55: none -> [0.0169, 0.0305]
+    row 0.4, column 70: none -> [0.0154, 0.0313]
+    row 0.4, column 80: none -> [0.0175, 0.0308]
+    row 0.4, column 90: none -> [0.0195, 0.0303]
+    row 0.4, column 100: none -> [0.0303, 0.0341]
+    row 0.4, column 110: none -> [0.0355, 0.0375]
+    row 0.4, column 120: none -> [0.0349, 0.0394]
+    row 0.4, column 125: none -> [0.034, 0.0394]
+    row 0.5, column 0: none -> [0.0221, 0.0317]
+    row 0.5, column 10: none -> [0.0213, 0.0311]
+    row 0.5, column 20: none -> [0.0204, 0.0305]
+    row 0.5, column 40: none -> [0.0169, 0.0301]
+    row 0.5, column 55: none -> [0.0167, 0.0323]
+    row 0.5, column 70: none -> [0.0165, 0.0345]
+    row 0.5, column 80: none -> [0.0162, 0.0345]
+    row 0.5, column 90: none -> [0.0158, 0.0345]
+    row 0.5, column 100: none -> [0.0158, 0.0304]
+    row 0.5, column 110: none -> [0.0291, 0.0341]
+    row 0.5, column 120: none -> [0.0377, 0.0385]
+    row 0.5, column 125: none -> [0.0291, 0.0389]
+    row 0.6, column 0: none -> [0.0218, 0.0309]
+    row 0.6, column 10: none -> [0.0195, 0.03]
+    row 0.6, column 20: none -> [0.0173, 0.0291]
+    row 0.6, column 40: none -> [0.0181, 0.0314]
+    row 0.6, column 55: none -> [0.0158, 0.034]
+    row 0.6, column 70: none -> [0.0134, 0.0367]
+    row 0.6, column 80: none -> [0.0136, 0.0378]
+    row 0.6, column 90: none -> [0.0139, 0.0388]
+    row 0.6, column 100: none -> [0.0158, 0.0368]
+    row 0.6, column 110: none -> [0.0133, 0.0315]
+    row 0.6, column 120: none -> [0.037, 0.0356]
+    row 0.6, column 125: none -> [0.0314, 0.037]
+    row 0.7, column 0: none -> [0.0187, 0.0294]
+    row 0.7, column 10: none -> [0.0183, 0.0294]
+    row 0.7, column 20: none -> [0.0178, 0.0295]
+    row 0.7, column 40: none -> [0.0185, 0.0319]
+    row 0.7, column 55: none -> [0.0132, 0.0347]
+    row 0.7, column 70: none -> [0.008, 0.0374]
+    row 0.7, column 80: none -> [0.0076, 0.0393]
+    row 0.7, column 90: none -> [0.0072, 0.0412]
+    row 0.7, column 100: none -> [0.0143, 0.0417]
+    row 0.7, column 110: none -> [0.0154, 0.0392]
+    row 0.7, column 120: none -> [0.0199, 0.0311]
+    row 0.7, column 125: none -> [0.0307, 0.0345]
+    row 0.8, column 0: none -> [0.0158, 0.0377]
+    row 0.8, column 10: none -> [0.0171, 0.034]
+    row 0.8, column 20: none -> [0.0185, 0.0303]
+    row 0.8, column 40: none -> [0.0163, 0.0317]
+    row 0.8, column 55: none -> [0.0075, 0.0333]
+    row 0.8, column 70: none -> [-0.0013, 0.0348]
+    row 0.8, column 80: none -> [-0.0057, 0.0394]
+    row 0.8, column 90: none -> [-0.0101, 0.0441]
+    row 0.8, column 100: none -> [0.0202, 0.0518]
+    row 0.8, column 110: none -> [-0.0028, 0.0464]
+    row 0.8, column 120: none -> [0.0177, 0.038]
+    row 0.8, column 125: none -> [0.0109, 0.0341]
+    row 0.85, column 0: none -> [0.0158, 0.0377]
+    row 0.85, column 10: none -> [0.0171, 0.034]
+    row 0.85, column 20: none -> [0.0185, 0.0303]
+    row 0.85, column 40: none -> [0.0163, 0.0317]
+    row 0.85, column 55: none -> [0.0075, 0.0333]
+    row 0.85, column 70: none -> [-0.0013, 0.0348]
+    row 0.85, column 80: none -> [-0.0057, 0.0394]
+    row 0.85, column 90: none -> [-0.0101, 0.0441]
+    row 0.85, column 100: none -> [0.0202, 0.0518]
+    row 0.85, column 110: none -> [-0.0028, 0.0464]
+    row 0.85, column 120: none -> [0.0177, 0.038]
+    row 0.85, column 125: none -> [0.0109, 0.0341]
+    row -1, column 0: 0.0191 -> none
+    row -1, column 20: 0.0207 -> none
+    row -1, column 40: 0.0213 -> none
+    row -1, column 70: 0.0204 -> none
+    row -1, column 90: 0.0192 -> none
+    row -1, column 100: 0.0187 -> none
+    row -1, column 120: 0.0178 -> none
+    row -1, column 130: 0.0175 -> none
+    row -1, column 140: 0.0175 -> none
+    row 0, column 130: 0.0175 -> none
+    row 0, column 140: 0.0175 -> none
+    row 1, column 0: 0.028 -> none
+    row 1, column 20: 0.029 -> none
+    row 1, column 40: 0.0291 -> none
+    row 1, column 70: 0.0287 -> none
+    row 1, column 90: 0.0291 -> none
+    row 1, column 100: 0.0293 -> none
+    row 1, column 120: 0.0298 -> none
+    row 1, column 130: 0.0303 -> none
+    row 1, column 140: 0.0303 -> none
+2026-12-28 23:07:18  helisim_simpleRotor.hpp  type=main  pitchLiftCoefTable[]  108 cells changed
+    row 0, column 0: [0.0465, 0.036] -> [0.0465, 0.0356]
+    row 0, column 10: [0.0441, 0.0353] -> [0.0441, 0.037]
+    row 0, column 40: [0.0378, 0.0512] -> [0.0378, 0.051]
+    row 0, column 55: [0.0416, 0.0536] -> [0.04, 0.0565]
+    row 0, column 70: [0.0455, 0.056] -> [0.0457, 0.0556]
+    row 0, column 80: [0.0537, 0.054] -> [0.0535, 0.0528]
+    row 0, column 100: [0.0777, 0.0526] -> [0.0777, 0.0527]
+    row 0, column 110: [0.1031, 0.0479] -> [0.1031, 0.0481]
+    row 0, column 125: [0.1957, 0.0401] -> [0.196, 0.0401]
+    row 0.1, column 0: [0.0464, 0.026] -> [0.0472, 0.0267]
+    row 0.1, column 10: [0.0412, 0.0304] -> [0.0388, 0.0263]
+    row 0.1, column 20: [0.036, 0.0347] -> [0.0358, 0.0353]
+    row 0.1, column 40: [0.0353, 0.05] -> [0.0341, 0.0526]
+    row 0.1, column 55: [0.0394, 0.0514] -> [0.0379, 0.0541]
+    row 0.1, column 70: [0.0435, 0.0528] -> [0.0434, 0.0536]
+    row 0.1, column 80: [0.0495, 0.0525] -> [0.0492, 0.0521]
+    row 0.1, column 90: [0.0556, 0.0522] -> [0.0563, 0.0524]
+    row 0.1, column 100: [0.0713, 0.0538] -> [0.0716, 0.0538]
+    row 0.1, column 110: [0.0923, 0.0503] -> [0.0912, 0.0503]
+    row 0.1, column 120: [0.1353, 0.0443] -> [0.131, 0.0443]
+    row 0.1, column 125: [0.1698, 0.0417] -> [0.1651, 0.0417]
+    row 0.2, column 0: [0.0462, 0.016] -> [0.0477, 0.0174]
+    row 0.2, column 10: [0.0383, 0.0255] -> [0.0335, 0.0182]
+    row 0.2, column 20: [0.0304, 0.0349] -> [0.0313, 0.0349]
+    row 0.2, column 55: [0.0372, 0.0491] -> [0.0374, 0.0493]
+    row 0.2, column 80: [0.0454, 0.0509] -> [0.044, 0.0505]
+    row 0.2, column 90: [0.0492, 0.0523] -> [0.0495, 0.0523]
+    row 0.2, column 120: [0.1189, 0.0462] -> [0.1186, 0.0462]
+    row 0.2, column 125: [0.1438, 0.0433] -> [0.1434, 0.0433]
+    row 0.3, column 0: [0.0442, 0.0085] -> [0.046, 0.01]
+    row 0.3, column 10: [0.0357, 0.0198] -> [0.03, 0.0134]
+    row 0.3, column 20: [0.0271, 0.0312] -> [0.0282, 0.0312]
+    row 0.3, column 55: [0.0369, 0.0435] -> [0.0381, 0.043]
+    row 0.3, column 70: [0.0385, 0.0442] -> [0.0383, 0.0442]
+    row 0.3, column 80: [0.0396, 0.0474] -> [0.0377, 0.0472]
+    row 0.3, column 90: [0.0406, 0.0506] -> [0.0408, 0.0508]
+    row 0.3, column 100: [0.0556, 0.0553] -> [0.0558, 0.0553]
+    row 0.3, column 120: [0.1059, 0.0493] -> [0.1057, 0.0493]
+    row 0.3, column 125: [0.1281, 0.0458] -> [0.1278, 0.0458]
+    row 0.4, column 0: [0.0417, 0.0036] -> [0.0436, 0.0047]
+    row 0.4, column 10: [0.0333, 0.0143] -> [0.0273, 0.0094]
+    row 0.4, column 20: [0.0249, 0.025] -> [0.0261, 0.025]
+    row 0.4, column 40: [0.0457, 0.0351] -> [0.0461, 0.0351]
+    row 0.4, column 55: [0.0374, 0.0364] -> [0.0329, 0.036]
+    row 0.4, column 70: [0.0292, 0.0378] -> [0.0299, 0.038]
+    row 0.4, column 80: [0.0307, 0.0426] -> [0.0315, 0.0421]
+    row 0.4, column 90: [0.0322, 0.0473] -> [0.0322, 0.0475]
+    row 0.4, column 100: [0.0422, 0.0549] -> [0.042, 0.0551]
+    row 0.4, column 110: [0.0561, 0.0546] -> [0.0563, 0.0547]
+    row 0.4, column 120: [0.0892, 0.0521] -> [0.089, 0.0521]
+    row 0.4, column 125: [0.1095, 0.0472] -> [0.1092, 0.0472]
+    row 0.5, column 0: [0.0387, -0.0003] -> [0.0406, 0.0002]
+    row 0.5, column 10: [0.0313, 0.0081] -> [0.0256, 0.0063]
+    row 0.5, column 20: [0.0239, 0.0166] -> [0.0252, 0.0166]
+    row 0.5, column 40: [0.0607, 0.0265] -> [0.0618, 0.0265]
+    row 0.5, column 55: [0.0374, 0.0288] -> [0.0219, 0.0284]
+    row 0.5, column 70: [0.0141, 0.0311] -> [0.0161, 0.0313]
+    row 0.5, column 80: [0.0193, 0.0367] -> [0.0244, 0.0359]
+    row 0.5, column 90: [0.0246, 0.0422] -> [0.0248, 0.0422]
+    row 0.5, column 100: [0.0248, 0.0531] -> [0.0239, 0.0532]
+    row 0.5, column 110: [0.0387, 0.0558] -> [0.0392, 0.0559]
+    row 0.5, column 120: [0.0687, 0.0558] -> [0.0684, 0.0558]
+    row 0.5, column 125: [0.0867, 0.0488] -> [0.0863, 0.0487]
+    row 0.6, column 0: [0.0322, -0.0014] -> [0.033, -0.0014]
+    row 0.6, column 10: [0.0312, 0.0027] -> [0.0285, 0.003]
+    row 0.6, column 20: [0.0303, 0.0069] -> [0.031, 0.0067]
+    row 0.6, column 40: [0.056, 0.0187] -> [0.0569, 0.0187]
+    row 0.6, column 55: [0.0311, 0.0209] -> [0.0213, 0.0205]
+    row 0.6, column 70: [0.0062, 0.0232] -> [0.0072, 0.0235]
+    row 0.6, column 80: [0.0073, 0.0296] -> [0.0111, 0.0289]
+    row 0.6, column 90: [0.0084, 0.0361] -> [0.0086, 0.0363]
+    row 0.6, column 100: [0.0093, 0.0488] -> [0.0086, 0.049]
+    row 0.6, column 110: [0.0185, 0.055] -> [0.0188, 0.0551]
+    row 0.6, column 125: [0.0597, 0.053] -> [0.0597, 0.0525]
+    row 0.7, column 0: [0.0286, -0.0024] -> [0.0283, -0.0026]
+    row 0.7, column 10: [0.0321, -0.002] -> [0.0329, -0.001]
+    row 0.7, column 55: [0.0243, 0.0112] -> [0.0181, 0.0116]
+    row 0.7, column 70: [-0.0049, 0.0147] -> [-0.0041, 0.0147]
+    row 0.7, column 80: [-0.0076, 0.0224] -> [-0.0047, 0.0215]
+    row 0.7, column 90: [-0.0103, 0.0301] -> [-0.0102, 0.0301]
+    row 0.7, column 100: [-0.0093, 0.0431] -> [-0.01, 0.0431]
+    row 0.7, column 110: [-0.0039, 0.0505] -> [-0.0036, 0.0505]
+    row 0.7, column 120: [0.0159, 0.0709] -> [0.0158, 0.0726]
+    row 0.7, column 125: [0.0295, 0.0616] -> [0.0295, 0.0621]
+    row 0.8, column 0: [0.0293, -0.0044] -> [0.0283, -0.0042]
+    row 0.8, column 10: [0.0322, -0.0057] -> [0.0329, -0.0054]
+    row 0.8, column 20: [0.0351, -0.007] -> [0.0357, -0.007]
+    row 0.8, column 40: [0.0602, -0.0067] -> [0.0534, -0.0064]
+    row 0.8, column 55: [0.0176, -0.0008] -> [0.0181, -0.0002]
+    row 0.8, column 70: [-0.025, 0.0051] -> [-0.0041, 0.0048]
+    row 0.8, column 80: [-0.0284, 0.0151] -> [-0.0294, 0.0142]
+    row 0.8, column 90: [-0.0317, 0.025] -> [-0.0352, 0.0252]
+    row 0.8, column 100: [-0.0336, 0.0394] -> [-0.0358, 0.0394]
+    row 0.8, column 110: [-0.0296, 0.0445] -> [-0.0292, 0.0445]
+    row 0.8, column 120: [-0.0094, 0.0564] -> [-0.0095, 0.0564]
+    row 0.8, column 125: [-0.0038, 0.0577] -> [-0.0043, 0.0582]
+    row 0.85, column 0: [0.0293, -0.0044] -> [0.0283, -0.0054]
+    row 0.85, column 10: [0.0322, -0.0057] -> [0.0329, -0.0072]
+    row 0.85, column 20: [0.0351, -0.007] -> [0.0357, -0.0097]
+    row 0.85, column 40: [0.0602, -0.0067] -> [0.0534, -0.0116]
+    row 0.85, column 55: [0.0176, -0.0008] -> [0.0181, -0.0071]
+    row 0.85, column 70: [-0.025, 0.0051] -> [-0.0041, 0.0011]
+    row 0.85, column 80: [-0.0284, 0.0151] -> [-0.0372, 0.0108]
+    row 0.85, column 90: [-0.0317, 0.025] -> [-0.0757, 0.0229]
+    row 0.85, column 100: [-0.0336, 0.0394] -> [-0.0757, 0.0379]
+    row 0.85, column 110: [-0.0296, 0.0445] -> [-0.0603, 0.043]
+    row 0.85, column 120: [-0.0094, 0.0564] -> [-0.0094, 0.0513]
+    row 0.85, column 125: [-0.0038, 0.0577] -> [-0.0038, 0.0553]
+2026-12-28 23:07:19  helisim_simpleRotor.hpp  type=main  rollLiftCoefTable[]  69 cells changed
+    row 0, column 0: [0.0369, 0.0372] -> [0.0369, 0.037]
+    row 0, column 10: [0.0358, 0.0377] -> [0.0364, 0.0383]
+    row 0, column 55: [0.0347, 0.0382] -> [0.0347, 0.0387]
+    row 0, column 80: [0.0329, 0.0379] -> [0.0327, 0.0379]
+    row 0.1, column 0: [0.0328, 0.0359] -> [0.0328, 0.0355]
+    row 0.1, column 10: [0.0318, 0.0362] -> [0.0323, 0.0364]
+    row 0.1, column 20: [0.0308, 0.0364] -> [0.0301, 0.0362]
+    row 0.1, column 40: [0.0332, 0.0359] -> [0.0343, 0.0359]
+    row 0.1, column 55: [0.0328, 0.0357] -> [0.0352, 0.0352]
+    row 0.1, column 70: [0.0323, 0.0355] -> [0.0345, 0.0357]
+    row 0.1, column 80: [0.033, 0.0365] -> [0.0337, 0.0375]
+    row 0.1, column 90: [0.0336, 0.0376] -> [0.0334, 0.0383]
+    row 0.1, column 100: [0.0341, 0.0383] -> [0.0338, 0.0385]
+    row 0.1, column 110: [0.0348, 0.0382] -> [0.0343, 0.0384]
+    row 0.1, column 120: [0.0352, 0.0391] -> [0.035, 0.0386]
+    row 0.1, column 125: [0.0349, 0.0402] -> [0.0351, 0.0388]
+    row 0.2, column 0: [0.0287, 0.0347] -> [0.0289, 0.0347]
+    row 0.2, column 10: [0.0279, 0.0346] -> [0.0284, 0.0347]
+    row 0.2, column 55: [0.0308, 0.0333] -> [0.0304, 0.0326]
+    row 0.2, column 80: [0.033, 0.0352] -> [0.0341, 0.035]
+    row 0.2, column 110: [0.0345, 0.0387] -> [0.0345, 0.0388]
+    row 0.2, column 125: [0.0343, 0.0392] -> [0.0345, 0.0392]
+    row 0.3, column 10: [0.0251, 0.0334] -> [0.0249, 0.0334]
+    row 0.3, column 55: [0.0232, 0.0307] -> [0.0223, 0.0304]
+    row 0.3, column 80: [0.0269, 0.0322] -> [0.0258, 0.0319]
+    row 0.4, column 20: [0.0238, 0.0318] -> [0.0238, 0.0319]
+    row 0.4, column 55: [0.0169, 0.0305] -> [0.0157, 0.0298]
+    row 0.4, column 70: [0.0154, 0.0313] -> [0.0156, 0.0313]
+    row 0.4, column 80: [0.0175, 0.0308] -> [0.0149, 0.0308]
+    row 0.4, column 100: [0.0303, 0.0341] -> [0.0303, 0.0343]
+    row 0.4, column 110: [0.0355, 0.0375] -> [0.0355, 0.0376]
+    row 0.5, column 0: [0.0221, 0.0317] -> [0.0218, 0.0317]
+    row 0.5, column 10: [0.0213, 0.0311] -> [0.0219, 0.0314]
+    row 0.5, column 55: [0.0167, 0.0323] -> [0.0171, 0.0323]
+    row 0.5, column 80: [0.0162, 0.0345] -> [0.0162, 0.0352]
+    row 0.5, column 125: [0.0291, 0.0389] -> [0.0284, 0.0389]
+    row 0.6, column 10: [0.0195, 0.03] -> [0.0202, 0.03]
+    row 0.6, column 40: [0.0181, 0.0314] -> [0.0181, 0.0315]
+    row 0.6, column 55: [0.0158, 0.034] -> [0.0167, 0.0342]
+    row 0.6, column 80: [0.0136, 0.0378] -> [0.0134, 0.0381]
+    row 0.6, column 125: [0.0314, 0.037] -> [0.0304, 0.037]
+    row 0.7, column 0: [0.0187, 0.0294] -> [0.0189, 0.0294]
+    row 0.7, column 10: [0.0183, 0.0294] -> [0.0176, 0.0292]
+    row 0.7, column 55: [0.0132, 0.0347] -> [0.0143, 0.0347]
+    row 0.7, column 80: [0.0076, 0.0393] -> [0.0062, 0.0393]
+    row 0.7, column 90: [0.0072, 0.0412] -> [0.0075, 0.0412]
+    row 0.7, column 120: [0.0199, 0.0311] -> [0.0202, 0.0311]
+    row 0.7, column 125: [0.0307, 0.0345] -> [0.031, 0.0345]
+    row 0.8, column 0: [0.0158, 0.0377] -> [0.0155, 0.0394]
+    row 0.8, column 10: [0.0171, 0.034] -> [0.0173, 0.0317]
+    row 0.8, column 55: [0.0075, 0.0333] -> [0.0075, 0.0331]
+    row 0.8, column 80: [-0.0057, 0.0394] -> [-0.0077, 0.0368]
+    row 0.8, column 90: [-0.0101, 0.0441] -> [-0.0093, 0.0443]
+    row 0.8, column 100: [0.0202, 0.0518] -> [0.0192, 0.0519]
+    row 0.8, column 110: [-0.0028, 0.0464] -> [-0.0008, 0.0465]
+    row 0.8, column 120: [0.0177, 0.038] -> [0.0175, 0.038]
+    row 0.8, column 125: [0.0109, 0.0341] -> [0.0109, 0.034]
+    row 0.85, column 0: [0.0158, 0.0377] -> [0.0162, 0.0394]
+    row 0.85, column 10: [0.0171, 0.034] -> [0.0179, 0.0317]
+    row 0.85, column 20: [0.0185, 0.0303] -> [0.0185, 0.0319]
+    row 0.85, column 40: [0.0163, 0.0317] -> [0.0151, 0.0314]
+    row 0.85, column 55: [0.0075, 0.0333] -> [0.0075, 0.0301]
+    row 0.85, column 70: [-0.0013, 0.0348] -> [-0.0013, 0.0295]
+    row 0.85, column 80: [-0.0057, 0.0394] -> [-0.0057, 0.0411]
+    row 0.85, column 90: [-0.0101, 0.0441] -> [-0.0101, 0.0757]
+    row 0.85, column 100: [0.0202, 0.0518] -> [0.0192, 0.0519]
+    row 0.85, column 110: [-0.0028, 0.0464] -> [-0.0008, 0.0465]
+    row 0.85, column 120: [0.0177, 0.038] -> [0.0175, 0.0399]
+    row 0.85, column 125: [0.0109, 0.0341] -> [0.0111, 0.0387]
+2026-12-28 23:08:06  helisim_simpleRotor.hpp  type=main  liftCoefTable[]  80 cells changed
+    row 0, column 10: 0.0352 -> 0.0351
+    row 0, column 20: 0.0406 -> 0.0404
+    row 0, column 30: 0.0485 -> 0.0483
+    row 0, column 40: 0.0562 -> 0.056
+    row 0, column 90: 0.0717 -> 0.0723
+    row 0, column 100: 0.063 -> 0.065
+    row 0, column 110: 0.0562 -> 0.0598
+    row 0, column 120: 0.0459 -> 0.0515
+    row 0, column 130: 0.0429 -> 0.0477
+    row 0, column 140: 0.0398 -> 0.0438
+    row 0, column 150: 0.0367 -> 0.0399
+    row 0, column 160: 0.0336 -> 0.0361
+    row 0, column 180: 0.0274 -> 0.0283
+    row 0.85, column 10: 0.332 -> 0.3309
+    row 0.85, column 20: 0.3827 -> 0.3812
+    row 0.85, column 30: 0.4576 -> 0.4555
+    row 0.85, column 40: 0.53 -> 0.5286
+    row 0.85, column 50: 0.6072 -> 0.6071
+    row 0.85, column 60: 0.6677 -> 0.6679
+    row 0.85, column 70: 0.7282 -> 0.7286
+    row 0.85, column 80: 0.7171 -> 0.7168
+    row 0.85, column 90: 0.6766 -> 0.6825
+    row 0.85, column 100: 0.594 -> 0.6128
+    row 0.85, column 110: 0.53 -> 0.564
+    row 0.85, column 120: 0.4335 -> 0.4861
+    row 0.85, column 130: 0.4043 -> 0.4496
+    row 0.85, column 140: 0.3752 -> 0.4132
+    row 0.85, column 150: 0.3461 -> 0.3767
+    row 0.85, column 160: 0.317 -> 0.3403
+    row 0.85, column 180: 0.2587 -> 0.2673
+    row 0.9, column 10: 0.3177 -> 0.3167
+    row 0.9, column 20: 0.3663 -> 0.3648
+    row 0.9, column 30: 0.4379 -> 0.4359
+    row 0.9, column 40: 0.5072 -> 0.5059
+    row 0.9, column 50: 0.5811 -> 0.581
+    row 0.9, column 60: 0.6389 -> 0.6392
+    row 0.9, column 70: 0.6969 -> 0.6972
+    row 0.9, column 80: 0.6862 -> 0.6859
+    row 0.9, column 90: 0.6475 -> 0.6532
+    row 0.9, column 100: 0.5684 -> 0.5864
+    row 0.9, column 110: 0.5073 -> 0.5397
+    row 0.9, column 120: 0.4148 -> 0.4652
+    row 0.9, column 130: 0.3869 -> 0.4303
+    row 0.9, column 140: 0.3591 -> 0.3954
+    row 0.9, column 150: 0.3312 -> 0.3605
+    row 0.9, column 160: 0.3033 -> 0.3256
+    row 0.9, column 180: 0.2476 -> 0.2558
+    row 0.95, column 10: 0.2931 -> 0.2922
+    row 0.95, column 20: 0.338 -> 0.3366
+    row 0.95, column 30: 0.404 -> 0.4022
+    row 0.95, column 40: 0.468 -> 0.4668
+    row 0.95, column 50: 0.5362 -> 0.5361
+    row 0.95, column 60: 0.5895 -> 0.5898
+    row 0.95, column 70: 0.643 -> 0.6433
+    row 0.95, column 80: 0.6332 -> 0.6329
+    row 0.95, column 90: 0.5974 -> 0.6027
+    row 0.95, column 100: 0.5245 -> 0.5411
+    row 0.95, column 110: 0.468 -> 0.498
+    row 0.95, column 120: 0.3827 -> 0.4292
+    row 0.95, column 130: 0.357 -> 0.397
+    row 0.95, column 140: 0.3313 -> 0.3648
+    row 0.95, column 150: 0.3056 -> 0.3326
+    row 0.95, column 160: 0.2799 -> 0.3004
+    row 0.95, column 180: 0.2284 -> 0.236
+    row 1, column 10: 0.2543 -> 0.2535
+    row 1, column 20: 0.2932 -> 0.292
+    row 1, column 30: 0.3505 -> 0.3489
+    row 1, column 40: 0.406 -> 0.4049
+    row 1, column 60: 0.5114 -> 0.5116
+    row 1, column 70: 0.5578 -> 0.5581
+    row 1, column 80: 0.5493 -> 0.549
+    row 1, column 90: 0.5182 -> 0.5228
+    row 1, column 100: 0.455 -> 0.4694
+    row 1, column 110: 0.406 -> 0.432
+    row 1, column 120: 0.332 -> 0.3724
+    row 1, column 130: 0.3097 -> 0.3444
+    row 1, column 140: 0.2874 -> 0.3165
+    row 1, column 150: 0.2651 -> 0.2886
+    row 1, column 160: 0.2428 -> 0.2606
+    row 1, column 180: 0.1982 -> 0.2048
+2026-12-28 23:08:06  helisim_simpleRotor.hpp  type=main  dragCoefTable[]  108 cells changed
+    row 0.814, column 0: none -> 0.0273
+    row 0.814, column 10: none -> 0.027
+    row 0.814, column 20: none -> 0.0265
+    row 0.814, column 30: none -> 0.026
+    row 0.814, column 40: none -> 0.0259
+    row 0.814, column 50: none -> 0.0259
+    row 0.814, column 60: none -> 0.0259
+    row 0.814, column 70: none -> 0.0259
+    row 0.814, column 80: none -> 0.0259
+    row 0.814, column 90: none -> 0.0259
+    row 0.814, column 100: none -> 0.0259
+    row 0.814, column 110: none -> 0.0259
+    row 0.814, column 120: none -> 0.0264
+    row 0.814, column 130: none -> 0.0273
+    row 0.814, column 140: none -> 0.0273
+    row 0.814, column 150: none -> 0.0273
+    row 0.814, column 160: none -> 0.0273
+    row 0.814, column 180: none -> 0.0273
+    row 0.85, column 0: 0.029 -> 0.0292
+    row 0.85, column 10: 0.0286 -> 0.0288
+    row 0.85, column 20: 0.0281 -> 0.0283
+    row 0.85, column 30: 0.0277 -> 0.0278
+    row 0.85, column 40: 0.0276 -> 0.0278
+    row 0.85, column 50: 0.0276 -> 0.0278
+    row 0.85, column 60: 0.0276 -> 0.0278
+    row 0.85, column 70: 0.0276 -> 0.0278
+    row 0.85, column 80: 0.0276 -> 0.0278
+    row 0.85, column 90: 0.0276 -> 0.0278
+    row 0.85, column 100: 0.0276 -> 0.0278
+    row 0.85, column 110: 0.0276 -> 0.0278
+    row 0.85, column 120: 0.028 -> 0.0282
+    row 0.85, column 130: 0.029 -> 0.0292
+    row 0.85, column 140: 0.029 -> 0.0292
+    row 0.85, column 150: 0.029 -> 0.0292
+    row 0.85, column 160: 0.029 -> 0.0292
+    row 0.85, column 180: 0.029 -> 0.0292
+    row 0.9, column 0: 0.0377 -> 0.038
+    row 0.9, column 10: 0.0372 -> 0.0375
+    row 0.9, column 20: 0.0366 -> 0.0368
+    row 0.9, column 30: 0.0359 -> 0.0362
+    row 0.9, column 40: 0.0358 -> 0.0361
+    row 0.9, column 50: 0.0358 -> 0.0361
+    row 0.9, column 60: 0.0358 -> 0.0361
+    row 0.9, column 70: 0.0358 -> 0.0361
+    row 0.9, column 80: 0.0358 -> 0.0361
+    row 0.9, column 90: 0.0358 -> 0.0361
+    row 0.9, column 100: 0.0358 -> 0.0361
+    row 0.9, column 110: 0.0358 -> 0.0361
+    row 0.9, column 120: 0.0365 -> 0.0367
+    row 0.9, column 130: 0.0377 -> 0.038
+    row 0.9, column 140: 0.0377 -> 0.038
+    row 0.9, column 150: 0.0377 -> 0.038
+    row 0.9, column 160: 0.0377 -> 0.038
+    row 0.9, column 180: 0.0377 -> 0.038
+    row 0.95, column 0: 0.0522 -> 0.0526
+    row 0.95, column 10: 0.0516 -> 0.0519
+    row 0.95, column 20: 0.0507 -> 0.051
+    row 0.95, column 30: 0.0498 -> 0.0501
+    row 0.95, column 40: 0.0496 -> 0.05
+    row 0.95, column 50: 0.0496 -> 0.05
+    row 0.95, column 60: 0.0496 -> 0.05
+    row 0.95, column 70: 0.0496 -> 0.05
+    row 0.95, column 80: 0.0496 -> 0.05
+    row 0.95, column 90: 0.0496 -> 0.05
+    row 0.95, column 100: 0.0496 -> 0.05
+    row 0.95, column 110: 0.0496 -> 0.05
+    row 0.95, column 120: 0.0505 -> 0.0508
+    row 0.95, column 130: 0.0522 -> 0.0526
+    row 0.95, column 140: 0.0522 -> 0.0526
+    row 0.95, column 150: 0.0522 -> 0.0526
+    row 0.95, column 160: 0.0522 -> 0.0526
+    row 0.95, column 180: 0.0522 -> 0.0526
+    row 1, column 0: 0.0754 -> 0.076
+    row 1, column 10: 0.0745 -> 0.075
+    row 1, column 20: 0.0732 -> 0.0737
+    row 1, column 30: 0.0719 -> 0.0724
+    row 1, column 40: 0.0717 -> 0.0722
+    row 1, column 50: 0.0717 -> 0.0722
+    row 1, column 60: 0.0717 -> 0.0722
+    row 1, column 70: 0.0717 -> 0.0722
+    row 1, column 80: 0.0717 -> 0.0722
+    row 1, column 90: 0.0717 -> 0.0722
+    row 1, column 100: 0.0717 -> 0.0722
+    row 1, column 110: 0.0717 -> 0.0722
+    row 1, column 120: 0.0729 -> 0.0734
+    row 1, column 130: 0.0754 -> 0.076
+    row 1, column 140: 0.0754 -> 0.076
+    row 1, column 150: 0.0754 -> 0.076
+    row 1, column 160: 0.0754 -> 0.076
+    row 1, column 180: 0.0754 -> 0.076
+    row 0.815, column 0: 0.0273 -> none
+    row 0.815, column 10: 0.027 -> none
+    row 0.815, column 20: 0.0265 -> none
+    row 0.815, column 30: 0.0261 -> none
+    row 0.815, column 40: 0.026 -> none
+    row 0.815, column 50: 0.026 -> none
+    row 0.815, column 60: 0.026 -> none
+    row 0.815, column 70: 0.026 -> none
+    row 0.815, column 80: 0.026 -> none
+    row 0.815, column 90: 0.026 -> none
+    row 0.815, column 100: 0.026 -> none
+    row 0.815, column 110: 0.026 -> none
+    row 0.815, column 120: 0.0264 -> none
+    row 0.815, column 130: 0.0273 -> none
+    row 0.815, column 140: 0.0273 -> none
+    row 0.815, column 150: 0.0273 -> none
+    row 0.815, column 160: 0.0273 -> none
+    row 0.815, column 180: 0.0273 -> none
+2026-12-28 23:08:53  helisim_simpleRotor.hpp  type=main  liftCoefTable[]  0 cells changed
+2026-12-28 23:08:53  helisim_simpleRotor.hpp  type=main  dragCoefTable[]  2 cells changed
+    row 0.85, column 30: 0.0278 -> 0.0279
+    row 0.9, column 20: 0.0368 -> 0.0369
+2026-12-28 23:08:53  helisim_simpleRotor.hpp  type=main  sideForceCorrection[]  7 cells changed
+    row 0, column 1: 0 -> -0.01422
+    row 40, column 1: -0.74953 -> -0.64776
+    row 70, column 1: -1.08675 -> -0.93441
+    row 90, column 1: -0.72373 -> -0.57447
+    row 100, column 1: -0.48501 -> -0.36633
+    row 120, column 1: -0.26573 -> -0.23216
+    row 130, column 1: -0.15755 -> -0.10851
+
+2026-12-28 23:08:53  helisim_simpleRotor.hpp sideForceCorrection 0 kt: -0.01422 -> 0.00000, by hand, the author's
+2026-12-28 23:08:55  helisim_simpleRotor.hpp  type=tail  liftCoefTable[]  42 cells changed
+    row -1, column 0: -0.2911 -> -0.2915
+    row -1, column 10: -0.281 -> -0.2814
+    row -1, column 20: -0.2629 -> -0.2632
+    row -1, column 30: -0.2425 -> -0.2428
+    row -1, column 40: -0.246 -> -0.2463
+    row -1, column 50: -0.2825 -> -0.2829
+    row -1, column 60: -0.3191 -> -0.3195
+    row -1, column 70: -0.3556 -> -0.356
+    row -1, column 80: -0.4177 -> -0.4182
+    row -1, column 90: -0.4796 -> -0.4802
+    row -1, column 100: -0.5443 -> -0.545
+    row -1, column 110: -0.6108 -> -0.6116
+    row -1, column 120: -0.6751 -> -0.6759
+    row -1, column 130: -0.7459 -> -0.7468
+    row -1, column 140: -0.7656 -> -0.7666
+    row 0, column 20: -0.0996 -> -0.0997
+    row 0, column 30: -0.1049 -> -0.1051
+    row 0, column 40: -0.1078 -> -0.1079
+    row 0, column 50: -0.1096 -> -0.1097
+    row 0, column 60: -0.1105 -> -0.1106
+    row 0, column 80: -0.0943 -> -0.0944
+    row 0, column 90: -0.0771 -> -0.0762
+    row 0, column 100: -0.058 -> -0.0536
+    row 0, column 110: -0.0326 -> -0.0212
+    row 0, column 120: -0.0244 -> 0.0047
+    row 0, column 130: -0.0029 -> 0.031
+    row 0, column 140: -0.0298 -> 0.0063
+    row 1, column 0: 0.2204 -> 0.2207
+    row 1, column 10: 0.1144 -> 0.1148
+    row 1, column 20: 0.0637 -> 0.0638
+    row 1, column 30: 0.0327 -> 0.0326
+    row 1, column 40: 0.0305 -> 0.0304
+    row 1, column 50: 0.0633 -> 0.0635
+    row 1, column 60: 0.0981 -> 0.0983
+    row 1, column 70: 0.149 -> 0.1494
+    row 1, column 80: 0.2291 -> 0.2295
+    row 1, column 90: 0.3254 -> 0.3278
+    row 1, column 100: 0.4282 -> 0.4377
+    row 1, column 110: 0.5456 -> 0.5692
+    row 1, column 120: 0.6262 -> 0.6853
+    row 1, column 130: 0.74 -> 0.8088
+    row 1, column 140: 0.706 -> 0.7791
+2026-12-28 23:08:55  helisim_simpleRotor.hpp  type=tail  dragCoefTable[]  2 cells changed
+    row 0, column 110: 0.0358 -> 0.0357
+    row 0, column 120: 0.0367 -> 0.0365
+2026-12-28 23:08:57  helisim_simpleRotor.hpp  type=main  sideForceCorrection[]  2 cells changed
+    row 0, column 1: 0 -> -0.01422
+    row 100, column 1: -0.36633 -> -0.36634
+
+2026-12-28 23:08:57  helisim_simpleRotor.hpp sideForceCorrection 0 kt: -0.01422 -> 0.00000, by hand, the author's
+2026-12-28 23:08:58  helisim_simpleRotor.hpp  type=tail  liftCoefTable[]  4 cells changed
+    row 1, column 10: 0.1148 -> 0.1149
+    row 1, column 70: 0.1494 -> 0.1493
+    row 1, column 130: 0.8088 -> 0.8087
+    row 1, column 140: 0.7791 -> 0.7792
+2026-12-28 23:08:58  helisim_simpleRotor.hpp  type=tail  dragCoefTable[]  0 cells changed
+2026-12-28 23:12:38  helisim_simpleRotor.hpp  type=main  pitchLiftCoefTable[]  118 cells changed
+    row 0, column 0: [0.0465, 0.0356] -> [0.0468, 0.0339]
+    row 0, column 10: [0.0441, 0.037] -> [0.0441, 0.0379]
+    row 0, column 20: [0.0417, 0.0345] -> [0.0412, 0.0345]
+    row 0, column 40: [0.0378, 0.051] -> [0.0378, 0.0508]
+    row 0, column 55: [0.04, 0.0565] -> [0.0392, 0.0574]
+    row 0, column 70: [0.0457, 0.0556] -> [0.0467, 0.0544]
+    row 0, column 80: [0.0535, 0.0528] -> [0.053, 0.0521]
+    row 0, column 90: [0.0619, 0.052] -> [0.0618, 0.0525]
+    row 0, column 100: [0.0777, 0.0527] -> [0.077, 0.053]
+    row 0, column 110: [0.1031, 0.0481] -> [0.1006, 0.0484]
+    row 0, column 120: [0.1517, 0.0424] -> [0.1418, 0.0437]
+    row 0, column 125: [0.196, 0.0401] -> [0.1845, 0.0409]
+    row 0.1, column 0: [0.0472, 0.0267] -> [0.0534, 0.0302]
+    row 0.1, column 10: [0.0388, 0.0263] -> [0.034, 0.0245]
+    row 0.1, column 20: [0.0358, 0.0353] -> [0.0378, 0.0348]
+    row 0.1, column 40: [0.0341, 0.0526] -> [0.0332, 0.0531]
+    row 0.1, column 55: [0.0379, 0.0541] -> [0.0377, 0.0544]
+    row 0.1, column 70: [0.0434, 0.0536] -> [0.044, 0.0533]
+    row 0.1, column 80: [0.0492, 0.0521] -> [0.0487, 0.0517]
+    row 0.1, column 90: [0.0563, 0.0524] -> [0.0567, 0.0524]
+    row 0.1, column 100: [0.0716, 0.0538] -> [0.0706, 0.0537]
+    row 0.1, column 110: [0.0912, 0.0503] -> [0.088, 0.0504]
+    row 0.1, column 120: [0.131, 0.0443] -> [0.1203, 0.0457]
+    row 0.1, column 125: [0.1651, 0.0417] -> [0.1514, 0.0428]
+    row 0.2, column 0: [0.0477, 0.0174] -> [0.0612, 0.0235]
+    row 0.2, column 10: [0.0335, 0.0182] -> [0.0228, 0.0153]
+    row 0.2, column 20: [0.0313, 0.0349] -> [0.0376, 0.0343]
+    row 0.2, column 40: [0.0329, 0.0487] -> [0.0309, 0.049]
+    row 0.2, column 55: [0.0374, 0.0493] -> [0.038, 0.0493]
+    row 0.2, column 80: [0.044, 0.0505] -> [0.0429, 0.0505]
+    row 0.2, column 90: [0.0495, 0.0523] -> [0.0506, 0.0523]
+    row 0.2, column 100: [0.065, 0.055] -> [0.0638, 0.055]
+    row 0.2, column 110: [0.0815, 0.0526] -> [0.0787, 0.0526]
+    row 0.2, column 120: [0.1186, 0.0462] -> [0.1098, 0.0478]
+    row 0.2, column 125: [0.1434, 0.0433] -> [0.1329, 0.0448]
+    row 0.3, column 0: [0.046, 0.01] -> [0.0635, 0.0144]
+    row 0.3, column 10: [0.03, 0.0134] -> [0.0171, 0.0118]
+    row 0.3, column 20: [0.0282, 0.0312] -> [0.0367, 0.0303]
+    row 0.3, column 40: [0.0352, 0.0427] -> [0.0309, 0.043]
+    row 0.3, column 55: [0.0381, 0.043] -> [0.0403, 0.043]
+    row 0.3, column 70: [0.0383, 0.0442] -> [0.0371, 0.0442]
+    row 0.3, column 80: [0.0377, 0.0472] -> [0.0363, 0.0472]
+    row 0.3, column 90: [0.0408, 0.0508] -> [0.0424, 0.0508]
+    row 0.3, column 100: [0.0558, 0.0553] -> [0.0548, 0.0551]
+    row 0.3, column 110: [0.0701, 0.0539] -> [0.0669, 0.0539]
+    row 0.3, column 120: [0.1057, 0.0493] -> [0.0962, 0.0511]
+    row 0.3, column 125: [0.1278, 0.0458] -> [0.1163, 0.0474]
+    row 0.4, column 0: [0.0436, 0.0047] -> [0.063, 0.0071]
+    row 0.4, column 10: [0.0273, 0.0094] -> [0.014, 0.0088]
+    row 0.4, column 20: [0.0261, 0.025] -> [0.0354, 0.0242]
+    row 0.4, column 40: [0.0461, 0.0351] -> [0.041, 0.0351]
+    row 0.4, column 55: [0.0329, 0.036] -> [0.0276, 0.0362]
+    row 0.4, column 70: [0.0299, 0.038] -> [0.0359, 0.038]
+    row 0.4, column 80: [0.0315, 0.0421] -> [0.0323, 0.0418]
+    row 0.4, column 90: [0.0322, 0.0475] -> [0.0304, 0.0475]
+    row 0.4, column 100: [0.042, 0.0551] -> [0.0407, 0.0549]
+    row 0.4, column 110: [0.0563, 0.0547] -> [0.0535, 0.0544]
+    row 0.4, column 120: [0.089, 0.0521] -> [0.0785, 0.0531]
+    row 0.4, column 125: [0.1092, 0.0472] -> [0.0963, 0.0488]
+    row 0.5, column 0: [0.0406, 0.0002] -> [0.0593, -0.0021]
+    row 0.5, column 10: [0.0256, 0.0063] -> [0.0127, 0.0085]
+    row 0.5, column 20: [0.0252, 0.0166] -> [0.0347, 0.0159]
+    row 0.5, column 40: [0.0618, 0.0265] -> [0.0631, 0.0263]
+    row 0.5, column 55: [0.0219, 0.0284] -> [0.0033, 0.0303]
+    row 0.5, column 70: [0.0161, 0.0313] -> [0.0333, 0.0306]
+    row 0.5, column 80: [0.0244, 0.0359] -> [0.031, 0.0352]
+    row 0.5, column 90: [0.0248, 0.0422] -> [0.0171, 0.0425]
+    row 0.5, column 100: [0.0239, 0.0532] -> [0.0212, 0.0527]
+    row 0.5, column 110: [0.0392, 0.0559] -> [0.0375, 0.0551]
+    row 0.5, column 120: [0.0684, 0.0558] -> [0.0573, 0.0555]
+    row 0.5, column 125: [0.0863, 0.0487] -> [0.0719, 0.0497]
+    row 0.6, column 0: [0.033, -0.0014] -> [0.0405, -0.0044]
+    row 0.6, column 10: [0.0285, 0.003] -> [0.0219, 0.0051]
+    row 0.6, column 20: [0.031, 0.0067] -> [0.0361, 0.0064]
+    row 0.6, column 40: [0.0569, 0.0187] -> [0.0576, 0.0187]
+    row 0.6, column 55: [0.0213, 0.0205] -> [0.0046, 0.0216]
+    row 0.6, column 70: [0.0072, 0.0235] -> [0.0196, 0.0233]
+    row 0.6, column 80: [0.0111, 0.0289] -> [0.0171, 0.0283]
+    row 0.6, column 90: [0.0086, 0.0363] -> [0.0041, 0.0365]
+    row 0.6, column 100: [0.0086, 0.049] -> [0.0051, 0.0482]
+    row 0.6, column 110: [0.0188, 0.0551] -> [0.0162, 0.0531]
+    row 0.6, column 120: [0.043, 0.0639] -> [0.032, 0.061]
+    row 0.6, column 125: [0.0597, 0.0525] -> [0.0454, 0.05]
+    row 0.7, column 0: [0.0283, -0.0026] -> [0.0261, -0.0031]
+    row 0.7, column 10: [0.0329, -0.001] -> [0.0359, -0.0007]
+    row 0.7, column 20: [0.0357, -0.0017] -> [0.0329, -0.0013]
+    row 0.7, column 40: [0.0534, 0.0077] -> [0.0534, 0.0079]
+    row 0.7, column 55: [0.0181, 0.0116] -> [0.0076, 0.0125]
+    row 0.7, column 70: [-0.0041, 0.0147] -> [0.0042, 0.0147]
+    row 0.7, column 80: [-0.0047, 0.0215] -> [-0.0006, 0.0211]
+    row 0.7, column 90: [-0.0102, 0.0301] -> [-0.0133, 0.0303]
+    row 0.7, column 100: [-0.01, 0.0431] -> [-0.0135, 0.0422]
+    row 0.7, column 110: [-0.0036, 0.0505] -> [-0.007, 0.0478]
+    row 0.7, column 120: [0.0158, 0.0726] -> [0.0049, 0.0666]
+    row 0.7, column 125: [0.0295, 0.0621] -> [0.015, 0.0544]
+    row 0.8, column 0: [0.0283, -0.0042] -> [0.0261, -0.0034]
+    row 0.8, column 10: [0.0329, -0.0054] -> [0.0359, -0.0058]
+    row 0.8, column 20: [0.0357, -0.007] -> [0.0329, -0.0062]
+    row 0.8, column 55: [0.0181, -0.0002] -> [0.0076, 0.0007]
+    row 0.8, column 70: [-0.0041, 0.0048] -> [0.0042, 0.0046]
+    row 0.8, column 80: [-0.0294, 0.0142] -> [-0.0384, 0.014]
+    row 0.8, column 90: [-0.0352, 0.0252] -> [-0.0367, 0.0254]
+    row 0.8, column 100: [-0.0358, 0.0394] -> [-0.0362, 0.0381]
+    row 0.8, column 110: [-0.0292, 0.0445] -> [-0.0319, 0.0429]
+    row 0.8, column 120: [-0.0095, 0.0564] -> [-0.0217, 0.0515]
+    row 0.8, column 125: [-0.0043, 0.0582] -> [-0.021, 0.0534]
+    row 0.85, column 0: [0.0283, -0.0054] -> [0.0261, -0.0045]
+    row 0.85, column 10: [0.0329, -0.0072] -> [0.0359, -0.0079]
+    row 0.85, column 20: [0.0357, -0.0097] -> [0.0329, -0.0092]
+    row 0.85, column 40: [0.0534, -0.0116] -> [0.0534, -0.012]
+    row 0.85, column 55: [0.0181, -0.0071] -> [0.0076, -0.0077]
+    row 0.85, column 70: [-0.0041, 0.0011] -> [0.0042, 0.0011]
+    row 0.85, column 80: [-0.0372, 0.0108] -> [-0.0481, 0.01]
+    row 0.85, column 90: [-0.0757, 0.0229] -> [-0.0831, 0.0235]
+    row 0.85, column 100: [-0.0757, 0.0379] -> [-0.081, 0.0368]
+    row 0.85, column 110: [-0.0603, 0.043] -> [-0.0841, 0.0419]
+    row 0.85, column 120: [-0.0094, 0.0513] -> [-0.0094, 0.0474]
+    row 0.85, column 125: [-0.0038, 0.0553] -> [-0.0038, 0.0487]
+2026-12-28 23:12:38  helisim_simpleRotor.hpp  type=main  rollLiftCoefTable[]  85 cells changed
+    row 0, column 0: [0.0369, 0.037] -> [0.0363, 0.0356]
+    row 0, column 10: [0.0364, 0.0383] -> [0.0364, 0.0384]
+    row 0, column 100: [0.0339, 0.0378] -> [0.0339, 0.0377]
+    row 0, column 110: [0.0351, 0.0376] -> [0.0346, 0.0376]
+    row 0, column 120: [0.0362, 0.039] -> [0.0353, 0.0379]
+    row 0, column 125: [0.0355, 0.0412] -> [0.0347, 0.0394]
+    row 0.1, column 0: [0.0328, 0.0355] -> [0.0314, 0.0348]
+    row 0.1, column 10: [0.0323, 0.0364] -> [0.033, 0.0364]
+    row 0.1, column 55: [0.0352, 0.0352] -> [0.0354, 0.0352]
+    row 0.1, column 70: [0.0345, 0.0357] -> [0.0347, 0.0357]
+    row 0.1, column 90: [0.0334, 0.0383] -> [0.0332, 0.0383]
+    row 0.1, column 100: [0.0338, 0.0385] -> [0.0335, 0.0385]
+    row 0.1, column 110: [0.0343, 0.0384] -> [0.0339, 0.0384]
+    row 0.1, column 120: [0.035, 0.0386] -> [0.0343, 0.0386]
+    row 0.1, column 125: [0.0351, 0.0388] -> [0.0345, 0.0385]
+    row 0.2, column 0: [0.0289, 0.0347] -> [0.0277, 0.0347]
+    row 0.2, column 10: [0.0284, 0.0347] -> [0.029, 0.0347]
+    row 0.2, column 40: [0.03, 0.0334] -> [0.0302, 0.0334]
+    row 0.2, column 100: [0.0344, 0.0389] -> [0.0342, 0.0389]
+    row 0.2, column 110: [0.0345, 0.0388] -> [0.0342, 0.0388]
+    row 0.2, column 120: [0.0342, 0.0392] -> [0.0337, 0.039]
+    row 0.2, column 125: [0.0345, 0.0392] -> [0.034, 0.039]
+    row 0.3, column 0: [0.0247, 0.0338] -> [0.0247, 0.0341]
+    row 0.3, column 20: [0.0255, 0.0331] -> [0.0257, 0.0331]
+    row 0.3, column 40: [0.0248, 0.0313] -> [0.025, 0.0313]
+    row 0.3, column 55: [0.0223, 0.0304] -> [0.0223, 0.0303]
+    row 0.3, column 100: [0.035, 0.0375] -> [0.0348, 0.0375]
+    row 0.3, column 110: [0.0347, 0.0392] -> [0.0344, 0.0392]
+    row 0.3, column 120: [0.0345, 0.0393] -> [0.0343, 0.0393]
+    row 0.3, column 125: [0.0341, 0.0394] -> [0.0339, 0.0391]
+    row 0.4, column 0: [0.0216, 0.0327] -> [0.0213, 0.0329]
+    row 0.4, column 55: [0.0157, 0.0298] -> [0.0155, 0.0298]
+    row 0.4, column 70: [0.0156, 0.0313] -> [0.0156, 0.0315]
+    row 0.4, column 80: [0.0149, 0.0308] -> [0.0147, 0.0308]
+    row 0.4, column 90: [0.0195, 0.0303] -> [0.0193, 0.0303]
+    row 0.4, column 100: [0.0303, 0.0343] -> [0.0293, 0.0341]
+    row 0.4, column 110: [0.0355, 0.0376] -> [0.0351, 0.0371]
+    row 0.4, column 120: [0.0349, 0.0394] -> [0.0345, 0.0394]
+    row 0.4, column 125: [0.034, 0.0394] -> [0.0338, 0.0394]
+    row 0.5, column 0: [0.0218, 0.0317] -> [0.0196, 0.0317]
+    row 0.5, column 10: [0.0219, 0.0314] -> [0.0221, 0.0314]
+    row 0.5, column 20: [0.0204, 0.0305] -> [0.0206, 0.0305]
+    row 0.5, column 40: [0.0169, 0.0301] -> [0.0169, 0.0303]
+    row 0.5, column 55: [0.0171, 0.0323] -> [0.0171, 0.032]
+    row 0.5, column 70: [0.0165, 0.0345] -> [0.0165, 0.0347]
+    row 0.5, column 100: [0.0158, 0.0304] -> [0.0146, 0.0307]
+    row 0.5, column 110: [0.0291, 0.0341] -> [0.026, 0.0333]
+    row 0.5, column 120: [0.0377, 0.0385] -> [0.0363, 0.0376]
+    row 0.5, column 125: [0.0284, 0.0389] -> [0.0301, 0.0385]
+    row 0.6, column 0: [0.0218, 0.0309] -> [0.0204, 0.0316]
+    row 0.6, column 10: [0.0202, 0.03] -> [0.0204, 0.03]
+    row 0.6, column 55: [0.0167, 0.0342] -> [0.0167, 0.0339]
+    row 0.6, column 70: [0.0134, 0.0367] -> [0.0134, 0.0369]
+    row 0.6, column 90: [0.0139, 0.0388] -> [0.0139, 0.039]
+    row 0.6, column 100: [0.0158, 0.0368] -> [0.0158, 0.0375]
+    row 0.6, column 110: [0.0133, 0.0315] -> [0.0139, 0.0334]
+    row 0.6, column 120: [0.037, 0.0356] -> [0.0269, 0.0338]
+    row 0.6, column 125: [0.0304, 0.037] -> [0.0301, 0.0356]
+    row 0.7, column 0: [0.0189, 0.0294] -> [0.0203, 0.0294]
+    row 0.7, column 40: [0.0185, 0.0319] -> [0.0185, 0.032]
+    row 0.7, column 70: [0.008, 0.0374] -> [0.0078, 0.0376]
+    row 0.7, column 80: [0.0062, 0.0393] -> [0.0058, 0.0393]
+    row 0.7, column 100: [0.0143, 0.0417] -> [0.0131, 0.042]
+    row 0.7, column 110: [0.0154, 0.0392] -> [0.0152, 0.0406]
+    row 0.7, column 120: [0.0202, 0.0311] -> [0.012, 0.0329]
+    row 0.7, column 125: [0.031, 0.0345] -> [0.018, 0.0315]
+    row 0.8, column 0: [0.0155, 0.0394] -> [0.0163, 0.0294]
+    row 0.8, column 10: [0.0173, 0.0317] -> [0.0177, 0.0312]
+    row 0.8, column 80: [-0.0077, 0.0368] -> [-0.0107, 0.0365]
+    row 0.8, column 90: [-0.0093, 0.0443] -> [-0.0008, 0.0449]
+    row 0.8, column 100: [0.0192, 0.0519] -> [0.0113, 0.0537]
+    row 0.8, column 110: [-0.0008, 0.0465] -> [-0.0074, 0.052]
+    row 0.8, column 120: [0.0175, 0.038] -> [0.0189, 0.0421]
+    row 0.8, column 125: [0.0109, 0.034] -> [0.0136, 0.04]
+    row 0.85, column 0: [0.0162, 0.0394] -> [0.0176, 0.0294]
+    row 0.85, column 10: [0.0179, 0.0317] -> [0.0183, 0.0312]
+    row 0.85, column 40: [0.0151, 0.0314] -> [0.016, 0.0312]
+    row 0.85, column 55: [0.0075, 0.0301] -> [0.0075, 0.0297]
+    row 0.85, column 70: [-0.0013, 0.0295] -> [-0.0013, 0.0288]
+    row 0.85, column 80: [-0.0057, 0.0411] -> [-0.0057, 0.0415]
+    row 0.85, column 90: [-0.0101, 0.0757] -> [-0.0101, 0.0789]
+    row 0.85, column 100: [0.0192, 0.0519] -> [0.0113, 0.0537]
+    row 0.85, column 110: [-0.0008, 0.0465] -> [-0.0074, 0.052]
+    row 0.85, column 120: [0.0175, 0.0399] -> [0.0189, 0.0421]
+    row 0.85, column 125: [0.0111, 0.0387] -> [0.0136, 0.0457]
+2026-12-28 23:20:10  helisim_simpleRotor.hpp  type=main  pitchLiftCoefTable[]  120 cells changed
+    row 0, column 0: [0.0468, 0.0339] -> [0.0471, 0.0329]
+    row 0, column 10: [0.0441, 0.0379] -> [0.0436, 0.0383]
+    row 0, column 20: [0.0412, 0.0345] -> [0.0414, 0.0348]
+    row 0, column 40: [0.0378, 0.0508] -> [0.038, 0.0504]
+    row 0, column 55: [0.0392, 0.0574] -> [0.0387, 0.058]
+    row 0, column 70: [0.0467, 0.0544] -> [0.0474, 0.0536]
+    row 0, column 80: [0.053, 0.0521] -> [0.0519, 0.0526]
+    row 0, column 90: [0.0618, 0.0525] -> [0.0625, 0.0529]
+    row 0, column 100: [0.077, 0.053] -> [0.0766, 0.0531]
+    row 0, column 110: [0.1006, 0.0484] -> [0.1003, 0.0482]
+    row 0, column 120: [0.1418, 0.0437] -> [0.1421, 0.0431]
+    row 0, column 125: [0.1845, 0.0409] -> [0.1761, 0.041]
+    row 0.1, column 0: [0.0534, 0.0302] -> [0.0373, 0.0432]
+    row 0.1, column 10: [0.034, 0.0245] -> [0.0463, 0.0199]
+    row 0.1, column 20: [0.0378, 0.0348] -> [0.031, 0.036]
+    row 0.1, column 40: [0.0332, 0.0531] -> [0.0366, 0.0527]
+    row 0.1, column 55: [0.0377, 0.0544] -> [0.0352, 0.0552]
+    row 0.1, column 70: [0.044, 0.0533] -> [0.0463, 0.0525]
+    row 0.1, column 80: [0.0487, 0.0517] -> [0.0469, 0.0521]
+    row 0.1, column 90: [0.0567, 0.0524] -> [0.0579, 0.0528]
+    row 0.1, column 100: [0.0706, 0.0537] -> [0.0698, 0.0534]
+    row 0.1, column 110: [0.088, 0.0504] -> [0.0881, 0.0506]
+    row 0.1, column 120: [0.1203, 0.0457] -> [0.121, 0.0453]
+    row 0.1, column 125: [0.1514, 0.0428] -> [0.1478, 0.0432]
+    row 0.2, column 0: [0.0612, 0.0235] -> [0.0365, 0.0475]
+    row 0.2, column 10: [0.0228, 0.0153] -> [0.0421, 0.008]
+    row 0.2, column 20: [0.0376, 0.0343] -> [0.0274, 0.0359]
+    row 0.2, column 40: [0.0309, 0.049] -> [0.0354, 0.0487]
+    row 0.2, column 55: [0.038, 0.0493] -> [0.0349, 0.05]
+    row 0.2, column 70: [0.0416, 0.0496] -> [0.0436, 0.049]
+    row 0.2, column 80: [0.0429, 0.0505] -> [0.0413, 0.0507]
+    row 0.2, column 90: [0.0506, 0.0523] -> [0.0519, 0.0527]
+    row 0.2, column 100: [0.0638, 0.055] -> [0.0626, 0.0547]
+    row 0.2, column 110: [0.0787, 0.0526] -> [0.0792, 0.0525]
+    row 0.2, column 120: [0.1098, 0.0478] -> [0.1106, 0.0476]
+    row 0.2, column 125: [0.1329, 0.0448] -> [0.1314, 0.0452]
+    row 0.3, column 0: [0.0635, 0.0144] -> [0.0346, 0.0462]
+    row 0.3, column 10: [0.0171, 0.0118] -> [0.0389, 0.0024]
+    row 0.3, column 20: [0.0367, 0.0303] -> [0.0241, 0.032]
+    row 0.3, column 40: [0.0309, 0.043] -> [0.0381, 0.0426]
+    row 0.3, column 55: [0.0403, 0.043] -> [0.0355, 0.0434]
+    row 0.3, column 70: [0.0371, 0.0442] -> [0.0394, 0.044]
+    row 0.3, column 80: [0.0363, 0.0472] -> [0.0353, 0.0472]
+    row 0.3, column 90: [0.0424, 0.0508] -> [0.0437, 0.051]
+    row 0.3, column 100: [0.0548, 0.0551] -> [0.0531, 0.0547]
+    row 0.3, column 110: [0.0669, 0.0539] -> [0.0676, 0.0539]
+    row 0.3, column 120: [0.0962, 0.0511] -> [0.0965, 0.051]
+    row 0.3, column 125: [0.1163, 0.0474] -> [0.1156, 0.0478]
+    row 0.4, column 0: [0.063, 0.0071] -> [0.0329, 0.0368]
+    row 0.4, column 10: [0.014, 0.0088] -> [0.0358, 0.0002]
+    row 0.4, column 20: [0.0354, 0.0242] -> [0.0232, 0.0256]
+    row 0.4, column 40: [0.041, 0.0351] -> [0.0474, 0.0348]
+    row 0.4, column 55: [0.0276, 0.0362] -> [0.0219, 0.0373]
+    row 0.4, column 70: [0.0359, 0.038] -> [0.0454, 0.0366]
+    row 0.4, column 80: [0.0323, 0.0418] -> [0.0217, 0.0427]
+    row 0.4, column 90: [0.0304, 0.0475] -> [0.0343, 0.0478]
+    row 0.4, column 100: [0.0407, 0.0549] -> [0.0409, 0.0543]
+    row 0.4, column 110: [0.0535, 0.0544] -> [0.0523, 0.054]
+    row 0.4, column 120: [0.0785, 0.0531] -> [0.0789, 0.0532]
+    row 0.4, column 125: [0.0963, 0.0488] -> [0.0953, 0.0498]
+    row 0.5, column 0: [0.0593, -0.0021] -> [0.0314, 0.0156]
+    row 0.5, column 10: [0.0127, 0.0085] -> [0.0328, 0.0027]
+    row 0.5, column 20: [0.0347, 0.0159] -> [0.0254, 0.0164]
+    row 0.5, column 40: [0.0631, 0.0263] -> [0.0527, 0.0271]
+    row 0.5, column 55: [0.0033, 0.0303] -> [0.011, 0.0304]
+    row 0.5, column 70: [0.0333, 0.0306] -> [0.0449, 0.0291]
+    row 0.5, column 80: [0.031, 0.0352] -> [0.0098, 0.0369]
+    row 0.5, column 90: [0.0171, 0.0425] -> [0.0212, 0.0425]
+    row 0.5, column 100: [0.0212, 0.0527] -> [0.0264, 0.0519]
+    row 0.5, column 110: [0.0375, 0.0551] -> [0.034, 0.0546]
+    row 0.5, column 120: [0.0573, 0.0555] -> [0.0571, 0.0551]
+    row 0.5, column 125: [0.0719, 0.0497] -> [0.0704, 0.0526]
+    row 0.6, column 0: [0.0405, -0.0044] -> [0.029, -0.0027]
+    row 0.6, column 10: [0.0219, 0.0051] -> [0.0318, 0.0048]
+    row 0.6, column 20: [0.0361, 0.0064] -> [0.0332, 0.0058]
+    row 0.6, column 40: [0.0576, 0.0187] -> [0.0447, 0.02]
+    row 0.6, column 55: [0.0046, 0.0216] -> [0.028, 0.0201]
+    row 0.6, column 70: [0.0196, 0.0233] -> [0.0149, 0.0234]
+    row 0.6, column 80: [0.0171, 0.0283] -> [0.0072, 0.0284]
+    row 0.6, column 90: [0.0041, 0.0365] -> [0.0049, 0.0368]
+    row 0.6, column 100: [0.0051, 0.0482] -> [0.0086, 0.0475]
+    row 0.6, column 110: [0.0162, 0.0531] -> [0.0149, 0.0526]
+    row 0.6, column 120: [0.032, 0.061] -> [0.0306, 0.0596]
+    row 0.6, column 125: [0.0454, 0.05] -> [0.0447, 0.0533]
+    row 0.7, column 0: [0.0261, -0.0031] -> [0.0297, -0.0114]
+    row 0.7, column 10: [0.0359, -0.0007] -> [0.0313, 0.002]
+    row 0.7, column 20: [0.0329, -0.0013] -> [0.0374, -0.0023]
+    row 0.7, column 40: [0.0534, 0.0079] -> [0.0449, 0.0093]
+    row 0.7, column 55: [0.0076, 0.0125] -> [0.0242, 0.0111]
+    row 0.7, column 70: [0.0042, 0.0147] -> [0.0016, 0.0147]
+    row 0.7, column 80: [-0.0006, 0.0211] -> [-0.008, 0.0209]
+    row 0.7, column 90: [-0.0133, 0.0303] -> [-0.0135, 0.0308]
+    row 0.7, column 100: [-0.0135, 0.0422] -> [-0.0111, 0.0415]
+    row 0.7, column 110: [-0.007, 0.0478] -> [-0.0075, 0.0473]
+    row 0.7, column 120: [0.0049, 0.0666] -> [0.0039, 0.0595]
+    row 0.7, column 125: [0.015, 0.0544] -> [0.0138, 0.0575]
+    row 0.8, column 0: [0.0261, -0.0034] -> [0.0297, -0.0091]
+    row 0.8, column 10: [0.0359, -0.0058] -> [0.0313, -0.0035]
+    row 0.8, column 20: [0.0329, -0.0062] -> [0.0374, -0.0074]
+    row 0.8, column 40: [0.0534, -0.0064] -> [0.0449, -0.0048]
+    row 0.8, column 55: [0.0076, 0.0007] -> [0.0242, -0.0008]
+    row 0.8, column 70: [0.0042, 0.0046] -> [0.0023, 0.0046]
+    row 0.8, column 80: [-0.0384, 0.014] -> [-0.0541, 0.0139]
+    row 0.8, column 90: [-0.0367, 0.0254] -> [-0.027, 0.0259]
+    row 0.8, column 100: [-0.0362, 0.0381] -> [-0.0409, 0.0371]
+    row 0.8, column 110: [-0.0319, 0.0429] -> [-0.0295, 0.0436]
+    row 0.8, column 120: [-0.0217, 0.0515] -> [-0.0272, 0.0502]
+    row 0.8, column 125: [-0.021, 0.0534] -> [-0.0155, 0.054]
+    row 0.85, column 0: [0.0261, -0.0045] -> [0.0297, -0.0108]
+    row 0.85, column 10: [0.0359, -0.0079] -> [0.0313, -0.0058]
+    row 0.85, column 20: [0.0329, -0.0092] -> [0.0374, -0.0101]
+    row 0.85, column 40: [0.0534, -0.012] -> [0.0449, -0.0105]
+    row 0.85, column 55: [0.0076, -0.0077] -> [0.0242, -0.009]
+    row 0.85, column 70: [0.0042, 0.0011] -> [0.0023, 0.0015]
+    row 0.85, column 80: [-0.0481, 0.01] -> [-0.0531, 0.0093]
+    row 0.85, column 90: [-0.0831, 0.0235] -> [-0.0809, 0.0248]
+    row 0.85, column 100: [-0.081, 0.0368] -> [-0.0817, 0.0345]
+    row 0.85, column 110: [-0.0841, 0.0419] -> [-0.0846, 0.0435]
+    row 0.85, column 120: [-0.0094, 0.0474] -> [-0.0762, 0.0457]
+    row 0.85, column 125: [-0.0038, 0.0487] -> [-0.0726, 0.047]
+2026-12-28 23:20:10  helisim_simpleRotor.hpp  type=main  rollLiftCoefTable[]  116 cells changed
+    row 0, column 0: [0.0363, 0.0356] -> [0.0361, 0.0259]
+    row 0, column 10: [0.0364, 0.0384] -> [0.0381, 0.038]
+    row 0, column 20: [0.0346, 0.0382] -> [0.0345, 0.0383]
+    row 0, column 40: [0.0364, 0.0384] -> [0.0366, 0.0385]
+    row 0, column 55: [0.0347, 0.0387] -> [0.0345, 0.0387]
+    row 0, column 70: [0.0329, 0.038] -> [0.0328, 0.0381]
+    row 0, column 80: [0.0327, 0.0379] -> [0.0325, 0.038]
+    row 0, column 90: [0.0329, 0.0378] -> [0.0328, 0.0378]
+    row 0, column 100: [0.0339, 0.0377] -> [0.0338, 0.0376]
+    row 0, column 110: [0.0346, 0.0376] -> [0.0346, 0.0375]
+    row 0, column 120: [0.0353, 0.0379] -> [0.0356, 0.0378]
+    row 0, column 125: [0.0347, 0.0394] -> [0.0353, 0.0393]
+    row 0.1, column 0: [0.0314, 0.0348] -> [0.0211, 0.0563]
+    row 0.1, column 10: [0.033, 0.0364] -> [0.0318, 0.0372]
+    row 0.1, column 40: [0.0343, 0.0359] -> [0.0342, 0.036]
+    row 0.1, column 55: [0.0354, 0.0352] -> [0.0355, 0.0351]
+    row 0.1, column 70: [0.0347, 0.0357] -> [0.0348, 0.0357]
+    row 0.1, column 80: [0.0337, 0.0375] -> [0.0337, 0.0376]
+    row 0.1, column 90: [0.0332, 0.0383] -> [0.0331, 0.0384]
+    row 0.1, column 100: [0.0335, 0.0385] -> [0.0335, 0.0384]
+    row 0.1, column 110: [0.0339, 0.0384] -> [0.0337, 0.0383]
+    row 0.1, column 120: [0.0343, 0.0386] -> [0.0344, 0.0385]
+    row 0.1, column 125: [0.0345, 0.0385] -> [0.0346, 0.0384]
+    row 0.2, column 0: [0.0277, 0.0347] -> [0.0197, 0.0454]
+    row 0.2, column 10: [0.029, 0.0347] -> [0.0284, 0.0351]
+    row 0.2, column 40: [0.0302, 0.0334] -> [0.0303, 0.0335]
+    row 0.2, column 55: [0.0304, 0.0326] -> [0.0303, 0.0325]
+    row 0.2, column 70: [0.0317, 0.0331] -> [0.0319, 0.0332]
+    row 0.2, column 80: [0.0341, 0.035] -> [0.0342, 0.035]
+    row 0.2, column 90: [0.0343, 0.0373] -> [0.0341, 0.0374]
+    row 0.2, column 100: [0.0342, 0.0389] -> [0.034, 0.039]
+    row 0.2, column 110: [0.0342, 0.0388] -> [0.0341, 0.0387]
+    row 0.2, column 120: [0.0337, 0.039] -> [0.0337, 0.0388]
+    row 0.2, column 125: [0.034, 0.039] -> [0.0339, 0.039]
+    row 0.3, column 0: [0.0247, 0.0341] -> [0.0269, 0.0386]
+    row 0.3, column 10: [0.0249, 0.0334] -> [0.0239, 0.0334]
+    row 0.3, column 20: [0.0257, 0.0331] -> [0.0259, 0.0332]
+    row 0.3, column 40: [0.025, 0.0313] -> [0.0251, 0.0314]
+    row 0.3, column 55: [0.0223, 0.0303] -> [0.0222, 0.0302]
+    row 0.3, column 70: [0.0217, 0.0302] -> [0.0218, 0.0301]
+    row 0.3, column 80: [0.0258, 0.0319] -> [0.0258, 0.0317]
+    row 0.3, column 90: [0.0321, 0.0342] -> [0.032, 0.0342]
+    row 0.3, column 100: [0.0348, 0.0375] -> [0.0348, 0.0374]
+    row 0.3, column 110: [0.0344, 0.0392] -> [0.0343, 0.0392]
+    row 0.3, column 120: [0.0343, 0.0393] -> [0.0345, 0.0391]
+    row 0.3, column 125: [0.0339, 0.0391] -> [0.0334, 0.0391]
+    row 0.4, column 0: [0.0213, 0.0329] -> [0.0194, 0.0368]
+    row 0.4, column 10: [0.0227, 0.0323] -> [0.0222, 0.0323]
+    row 0.4, column 20: [0.0238, 0.0319] -> [0.0241, 0.0321]
+    row 0.4, column 40: [0.0185, 0.0296] -> [0.0186, 0.0295]
+    row 0.4, column 55: [0.0155, 0.0298] -> [0.0154, 0.0296]
+    row 0.4, column 70: [0.0156, 0.0315] -> [0.0158, 0.0317]
+    row 0.4, column 80: [0.0147, 0.0308] -> [0.0145, 0.0308]
+    row 0.4, column 90: [0.0193, 0.0303] -> [0.0193, 0.0302]
+    row 0.4, column 100: [0.0293, 0.0341] -> [0.0292, 0.0339]
+    row 0.4, column 110: [0.0351, 0.0371] -> [0.0352, 0.0371]
+    row 0.4, column 120: [0.0345, 0.0394] -> [0.0343, 0.0395]
+    row 0.4, column 125: [0.0338, 0.0394] -> [0.0346, 0.0391]
+    row 0.5, column 0: [0.0196, 0.0317] -> [0.0041, 0.0402]
+    row 0.5, column 10: [0.0221, 0.0314] -> [0.0219, 0.0316]
+    row 0.5, column 20: [0.0206, 0.0305] -> [0.0208, 0.0304]
+    row 0.5, column 40: [0.0169, 0.0303] -> [0.0168, 0.03]
+    row 0.5, column 70: [0.0165, 0.0347] -> [0.0162, 0.035]
+    row 0.5, column 80: [0.0162, 0.0352] -> [0.016, 0.0353]
+    row 0.5, column 90: [0.0158, 0.0345] -> [0.0156, 0.0347]
+    row 0.5, column 100: [0.0146, 0.0307] -> [0.0144, 0.0308]
+    row 0.5, column 110: [0.026, 0.0333] -> [0.026, 0.0332]
+    row 0.5, column 120: [0.0363, 0.0376] -> [0.0367, 0.0376]
+    row 0.5, column 125: [0.0301, 0.0385] -> [0.0302, 0.0388]
+    row 0.6, column 0: [0.0204, 0.0316] -> [0.0112, 0.0295]
+    row 0.6, column 10: [0.0204, 0.03] -> [0.0206, 0.0301]
+    row 0.6, column 40: [0.0181, 0.0315] -> [0.0181, 0.0313]
+    row 0.6, column 55: [0.0167, 0.0339] -> [0.0168, 0.0343]
+    row 0.6, column 70: [0.0134, 0.0369] -> [0.0133, 0.0369]
+    row 0.6, column 80: [0.0134, 0.0381] -> [0.013, 0.0383]
+    row 0.6, column 90: [0.0139, 0.039] -> [0.0141, 0.039]
+    row 0.6, column 100: [0.0158, 0.0375] -> [0.0155, 0.0376]
+    row 0.6, column 110: [0.0139, 0.0334] -> [0.0137, 0.0336]
+    row 0.6, column 120: [0.0269, 0.0338] -> [0.0269, 0.0336]
+    row 0.6, column 125: [0.0301, 0.0356] -> [0.0332, 0.0359]
+    row 0.7, column 0: [0.0203, 0.0294] -> [0.025, 0.0314]
+    row 0.7, column 10: [0.0176, 0.0292] -> [0.0176, 0.0291]
+    row 0.7, column 20: [0.0178, 0.0295] -> [0.0179, 0.0296]
+    row 0.7, column 40: [0.0185, 0.032] -> [0.0186, 0.0318]
+    row 0.7, column 55: [0.0143, 0.0347] -> [0.0144, 0.035]
+    row 0.7, column 70: [0.0078, 0.0376] -> [0.0074, 0.0376]
+    row 0.7, column 80: [0.0058, 0.0393] -> [0.0058, 0.0394]
+    row 0.7, column 90: [0.0075, 0.0412] -> [0.0081, 0.0414]
+    row 0.7, column 100: [0.0131, 0.042] -> [0.0123, 0.0421]
+    row 0.7, column 110: [0.0152, 0.0406] -> [0.0149, 0.0408]
+    row 0.7, column 120: [0.012, 0.0329] -> [0.0124, 0.0335]
+    row 0.7, column 125: [0.018, 0.0315] -> [0.0175, 0.0312]
+    row 0.8, column 0: [0.0163, 0.0294] -> [0.0165, 0.0314]
+    row 0.8, column 10: [0.0177, 0.0312] -> [0.0178, 0.031]
+    row 0.8, column 20: [0.0185, 0.0303] -> [0.0186, 0.0304]
+    row 0.8, column 40: [0.0163, 0.0317] -> [0.0163, 0.0315]
+    row 0.8, column 55: [0.0075, 0.0331] -> [0.008, 0.0333]
+    row 0.8, column 70: [-0.0013, 0.0348] -> [-0.0025, 0.035]
+    row 0.8, column 80: [-0.0107, 0.0365] -> [-0.0058, 0.0363]
+    row 0.8, column 90: [-0.0008, 0.0449] -> [-0.0043, 0.045]
+    row 0.8, column 100: [0.0113, 0.0537] -> [-0.0002, 0.0539]
+    row 0.8, column 110: [-0.0074, 0.052] -> [0.0077, 0.0518]
+    row 0.8, column 120: [0.0189, 0.0421] -> [0.0154, 0.0419]
+    row 0.8, column 125: [0.0136, 0.04] -> [0.0142, 0.0403]
+    row 0.85, column 0: [0.0176, 0.0294] -> [0.0186, 0.0314]
+    row 0.85, column 10: [0.0183, 0.0312] -> [0.0185, 0.031]
+    row 0.85, column 20: [0.0185, 0.0319] -> [0.0183, 0.032]
+    row 0.85, column 40: [0.016, 0.0312] -> [0.0146, 0.031]
+    row 0.85, column 55: [0.0075, 0.0297] -> [0.008, 0.0293]
+    row 0.85, column 70: [-0.0013, 0.0288] -> [-0.0025, 0.0288]
+    row 0.85, column 80: [-0.0057, 0.0415] -> [0.0061, 0.0414]
+    row 0.85, column 90: [-0.0101, 0.0789] -> [0.0106, 0.0787]
+    row 0.85, column 100: [0.0113, 0.0537] -> [-0.0002, 0.0539]
+    row 0.85, column 110: [-0.0074, 0.052] -> [0.0077, 0.0518]
+    row 0.85, column 120: [0.0189, 0.0421] -> [0.0154, 0.0419]
+    row 0.85, column 125: [0.0136, 0.0457] -> [0.0142, 0.0492]
+2026-12-28 23:20:37  helisim_simpleRotor.hpp  type=main  liftCoefTable[]  77 cells changed
+    row 0, column 50: 0.0644 -> 0.0645
+    row 0, column 60: 0.0708 -> 0.0709
+    row 0, column 70: 0.0772 -> 0.077
+    row 0, column 80: 0.076 -> 0.0761
+    row 0, column 90: 0.0723 -> 0.0724
+    row 0, column 100: 0.065 -> 0.0649
+    row 0, column 110: 0.0598 -> 0.0596
+    row 0, column 120: 0.0515 -> 0.0504
+    row 0, column 130: 0.0477 -> 0.0472
+    row 0, column 140: 0.0438 -> 0.044
+    row 0, column 150: 0.0399 -> 0.0408
+    row 0, column 160: 0.0361 -> 0.0375
+    row 0, column 180: 0.0283 -> 0.0311
+    row 0.85, column 10: 0.3309 -> 0.3308
+    row 0.85, column 30: 0.4555 -> 0.4558
+    row 0.85, column 40: 0.5286 -> 0.5284
+    row 0.85, column 50: 0.6071 -> 0.6084
+    row 0.85, column 60: 0.6679 -> 0.6688
+    row 0.85, column 70: 0.7286 -> 0.7266
+    row 0.85, column 80: 0.7168 -> 0.7179
+    row 0.85, column 90: 0.6825 -> 0.6828
+    row 0.85, column 100: 0.6128 -> 0.6123
+    row 0.85, column 110: 0.564 -> 0.5622
+    row 0.85, column 120: 0.4861 -> 0.4757
+    row 0.85, column 130: 0.4496 -> 0.4453
+    row 0.85, column 140: 0.4132 -> 0.4149
+    row 0.85, column 150: 0.3767 -> 0.3845
+    row 0.85, column 160: 0.3403 -> 0.3541
+    row 0.85, column 180: 0.2673 -> 0.2933
+    row 0.9, column 10: 0.3167 -> 0.3166
+    row 0.9, column 30: 0.4359 -> 0.4362
+    row 0.9, column 40: 0.5059 -> 0.5057
+    row 0.9, column 50: 0.581 -> 0.5823
+    row 0.9, column 60: 0.6392 -> 0.64
+    row 0.9, column 70: 0.6972 -> 0.6953
+    row 0.9, column 80: 0.6859 -> 0.6871
+    row 0.9, column 90: 0.6532 -> 0.6534
+    row 0.9, column 100: 0.5864 -> 0.586
+    row 0.9, column 110: 0.5397 -> 0.538
+    row 0.9, column 120: 0.4652 -> 0.4553
+    row 0.9, column 130: 0.4303 -> 0.4262
+    row 0.9, column 140: 0.3954 -> 0.3971
+    row 0.9, column 150: 0.3605 -> 0.368
+    row 0.9, column 160: 0.3256 -> 0.3389
+    row 0.9, column 180: 0.2558 -> 0.2807
+    row 0.95, column 10: 0.2922 -> 0.2921
+    row 0.95, column 30: 0.4022 -> 0.4025
+    row 0.95, column 40: 0.4668 -> 0.4666
+    row 0.95, column 50: 0.5361 -> 0.5372
+    row 0.95, column 60: 0.5898 -> 0.5905
+    row 0.95, column 70: 0.6433 -> 0.6416
+    row 0.95, column 80: 0.6329 -> 0.6339
+    row 0.95, column 90: 0.6027 -> 0.6029
+    row 0.95, column 100: 0.5411 -> 0.5407
+    row 0.95, column 110: 0.498 -> 0.4964
+    row 0.95, column 120: 0.4292 -> 0.4201
+    row 0.95, column 130: 0.397 -> 0.3932
+    row 0.95, column 140: 0.3648 -> 0.3664
+    row 0.95, column 150: 0.3326 -> 0.3395
+    row 0.95, column 160: 0.3004 -> 0.3127
+    row 0.95, column 180: 0.236 -> 0.259
+    row 1, column 10: 0.2535 -> 0.2534
+    row 1, column 30: 0.3489 -> 0.3492
+    row 1, column 40: 0.4049 -> 0.4048
+    row 1, column 50: 0.4651 -> 0.466
+    row 1, column 60: 0.5116 -> 0.5123
+    row 1, column 70: 0.5581 -> 0.5566
+    row 1, column 80: 0.549 -> 0.5499
+    row 1, column 90: 0.5228 -> 0.523
+    row 1, column 100: 0.4694 -> 0.4691
+    row 1, column 110: 0.432 -> 0.4307
+    row 1, column 120: 0.3724 -> 0.3644
+    row 1, column 130: 0.3444 -> 0.3411
+    row 1, column 140: 0.3165 -> 0.3178
+    row 1, column 150: 0.2886 -> 0.2945
+    row 1, column 160: 0.2606 -> 0.2713
+    row 1, column 180: 0.2048 -> 0.2247
+2026-12-28 23:20:37  helisim_simpleRotor.hpp  type=main  dragCoefTable[]  41 cells changed
+    row 0.815, column 0: none -> 0.0273
+    row 0.815, column 10: none -> 0.027
+    row 0.815, column 20: none -> 0.0265
+    row 0.815, column 30: none -> 0.0261
+    row 0.815, column 40: none -> 0.026
+    row 0.815, column 50: none -> 0.026
+    row 0.815, column 60: none -> 0.026
+    row 0.815, column 70: none -> 0.026
+    row 0.815, column 80: none -> 0.026
+    row 0.815, column 90: none -> 0.026
+    row 0.815, column 100: none -> 0.026
+    row 0.815, column 110: none -> 0.026
+    row 0.815, column 120: none -> 0.0264
+    row 0.815, column 130: none -> 0.0273
+    row 0.815, column 140: none -> 0.0273
+    row 0.815, column 150: none -> 0.0273
+    row 0.815, column 160: none -> 0.0273
+    row 0.815, column 180: none -> 0.0273
+    row 0.85, column 10: 0.0288 -> 0.0289
+    row 0.85, column 20: 0.0283 -> 0.0284
+    row 0.85, column 120: 0.0282 -> 0.0283
+    row 0.95, column 120: 0.0508 -> 0.0509
+    row 1, column 120: 0.0734 -> 0.0735
+    row 0.814, column 0: 0.0273 -> none
+    row 0.814, column 10: 0.027 -> none
+    row 0.814, column 20: 0.0265 -> none
+    row 0.814, column 30: 0.026 -> none
+    row 0.814, column 40: 0.0259 -> none
+    row 0.814, column 50: 0.0259 -> none
+    row 0.814, column 60: 0.0259 -> none
+    row 0.814, column 70: 0.0259 -> none
+    row 0.814, column 80: 0.0259 -> none
+    row 0.814, column 90: 0.0259 -> none
+    row 0.814, column 100: 0.0259 -> none
+    row 0.814, column 110: 0.0259 -> none
+    row 0.814, column 120: 0.0264 -> none
+    row 0.814, column 130: 0.0273 -> none
+    row 0.814, column 140: 0.0273 -> none
+    row 0.814, column 150: 0.0273 -> none
+    row 0.814, column 160: 0.0273 -> none
+    row 0.814, column 180: 0.0273 -> none
+2026-12-28 23:20:38  helisim_simpleRotor.hpp  type=main  sideForceCorrection[]  7 cells changed
+    row 0, column 1: 0 -> -0.00561
+    row 40, column 1: -0.64776 -> -0.64862
+    row 70, column 1: -0.93441 -> -0.93239
+    row 90, column 1: -0.57447 -> -0.57616
+    row 100, column 1: -0.36634 -> -0.36125
+    row 120, column 1: -0.23216 -> -0.19749
+    row 130, column 1: -0.10851 -> -0.07616
+
+2026-12-28 23:20:38  helisim_simpleRotor.hpp sideForceCorrection 0 kt: -0.00561 -> 0.00000, by hand, the author's
+2026-12-28 23:20:39  helisim_simpleRotor.hpp  type=tail  liftCoefTable[]  22 cells changed
+    row 0, column 50: -0.1097 -> -0.1096
+    row 0, column 60: -0.1106 -> -0.1105
+    row 0, column 70: -0.1033 -> -0.1035
+    row 0, column 80: -0.0944 -> -0.0943
+    row 0, column 90: -0.0762 -> -0.0761
+    row 0, column 100: -0.0536 -> -0.0538
+    row 0, column 110: -0.0212 -> -0.0218
+    row 0, column 120: 0.0047 -> -0.0003
+    row 0, column 130: 0.031 -> 0.028
+    row 0, column 140: 0.0063 -> 0.0095
+    row 1, column 10: 0.1149 -> 0.1148
+    row 1, column 30: 0.0326 -> 0.0327
+    row 1, column 50: 0.0635 -> 0.0638
+    row 1, column 60: 0.0983 -> 0.0985
+    row 1, column 70: 0.1493 -> 0.149
+    row 1, column 80: 0.2295 -> 0.2297
+    row 1, column 90: 0.3278 -> 0.3279
+    row 1, column 100: 0.4377 -> 0.4375
+    row 1, column 110: 0.5692 -> 0.5681
+    row 1, column 120: 0.6853 -> 0.6753
+    row 1, column 130: 0.8087 -> 0.8027
+    row 1, column 140: 0.7792 -> 0.7855
+2026-12-28 23:20:39  helisim_simpleRotor.hpp  type=tail  dragCoefTable[]  1 cell changed
+    row 1, column 120: 0.0325 -> 0.0326
+2026-12-28 23:20:41  helisim_simpleRotor.hpp  type=main  sideForceCorrection[]  1 cell changed
+    row 0, column 1: 0 -> -0.00561
+
+2026-12-28 23:20:41  helisim_simpleRotor.hpp sideForceCorrection 0 kt: -0.00561 -> 0.00000, by hand, the author's
+2026-12-28 23:20:42  helisim_simpleRotor.hpp  type=tail  liftCoefTable[]  0 cells changed
+2026-12-28 23:20:42  helisim_simpleRotor.hpp  type=tail  dragCoefTable[]  0 cells changed
+2026-12-28 23:25:03  helisim_simpleRotor.hpp  type=main  pitchLiftCoefTable[]  80 cells changed
+    row 0, column 55: [0.0387, 0.058] -> [0.0388, 0.058]
+    row 0, column 70: [0.0474, 0.0536] -> [0.0474, 0.0537]
+    row 0, column 80: [0.0519, 0.0526] -> [0.052, 0.0526]
+    row 0, column 100: [0.0766, 0.0531] -> [0.0766, 0.0532]
+    row 0, column 110: [0.1003, 0.0482] -> [0.1004, 0.0482]
+    row 0, column 120: [0.1421, 0.0431] -> [0.1435, 0.0431]
+    row 0, column 125: [0.1761, 0.041] -> [0.1798, 0.0405]
+    row 0.1, column 55: [0.0352, 0.0552] -> [0.0352, 0.0551]
+    row 0.1, column 70: [0.0463, 0.0525] -> [0.0462, 0.0526]
+    row 0.1, column 80: [0.0469, 0.0521] -> [0.0469, 0.052]
+    row 0.1, column 110: [0.0881, 0.0506] -> [0.0882, 0.0506]
+    row 0.1, column 120: [0.121, 0.0453] -> [0.1223, 0.0452]
+    row 0.1, column 125: [0.1478, 0.0432] -> [0.1498, 0.0427]
+    row 0.2, column 55: [0.0349, 0.05] -> [0.035, 0.0499]
+    row 0.2, column 70: [0.0436, 0.049] -> [0.0435, 0.0491]
+    row 0.2, column 110: [0.0792, 0.0525] -> [0.0794, 0.0525]
+    row 0.2, column 120: [0.1106, 0.0476] -> [0.112, 0.0475]
+    row 0.2, column 125: [0.1314, 0.0452] -> [0.1326, 0.0447]
+    row 0.3, column 55: [0.0355, 0.0434] -> [0.0355, 0.0433]
+    row 0.3, column 70: [0.0394, 0.044] -> [0.0392, 0.0441]
+    row 0.3, column 80: [0.0353, 0.0472] -> [0.0354, 0.0471]
+    row 0.3, column 90: [0.0437, 0.051] -> [0.0436, 0.0509]
+    row 0.3, column 110: [0.0676, 0.0539] -> [0.0678, 0.0539]
+    row 0.3, column 120: [0.0965, 0.051] -> [0.0981, 0.0509]
+    row 0.3, column 125: [0.1156, 0.0478] -> [0.1167, 0.0473]
+    row 0.4, column 55: [0.0219, 0.0373] -> [0.022, 0.0372]
+    row 0.4, column 70: [0.0454, 0.0366] -> [0.0453, 0.0367]
+    row 0.4, column 80: [0.0217, 0.0427] -> [0.0217, 0.0426]
+    row 0.4, column 90: [0.0343, 0.0478] -> [0.0342, 0.0477]
+    row 0.4, column 100: [0.0409, 0.0543] -> [0.0409, 0.0544]
+    row 0.4, column 110: [0.0523, 0.054] -> [0.0525, 0.054]
+    row 0.4, column 120: [0.0789, 0.0532] -> [0.0807, 0.0533]
+    row 0.4, column 125: [0.0953, 0.0498] -> [0.0969, 0.0491]
+    row 0.5, column 0: [0.0314, 0.0156] -> [0.0312, 0.0166]
+    row 0.5, column 10: [0.0328, 0.0027] -> [0.0329, 0.0024]
+    row 0.5, column 20: [0.0254, 0.0164] -> [0.0249, 0.0165]
+    row 0.5, column 40: [0.0527, 0.0271] -> [0.054, 0.027]
+    row 0.5, column 55: [0.011, 0.0304] -> [0.0091, 0.0305]
+    row 0.5, column 70: [0.0449, 0.0291] -> [0.0462, 0.029]
+    row 0.5, column 80: [0.0098, 0.0369] -> [0.0096, 0.037]
+    row 0.5, column 90: [0.0212, 0.0425] -> [0.0209, 0.0424]
+    row 0.5, column 100: [0.0264, 0.0519] -> [0.0267, 0.0519]
+    row 0.5, column 110: [0.034, 0.0546] -> [0.0341, 0.0547]
+    row 0.5, column 120: [0.0571, 0.0551] -> [0.059, 0.0554]
+    row 0.5, column 125: [0.0704, 0.0526] -> [0.0723, 0.0519]
+    row 0.6, column 55: [0.028, 0.0201] -> [0.0279, 0.02]
+    row 0.6, column 70: [0.0149, 0.0234] -> [0.0149, 0.0235]
+    row 0.6, column 80: [0.0072, 0.0284] -> [0.0072, 0.0283]
+    row 0.6, column 90: [0.0049, 0.0368] -> [0.0048, 0.0368]
+    row 0.6, column 100: [0.0086, 0.0475] -> [0.0086, 0.0476]
+    row 0.6, column 110: [0.0149, 0.0526] -> [0.015, 0.0527]
+    row 0.6, column 120: [0.0306, 0.0596] -> [0.0325, 0.0607]
+    row 0.6, column 125: [0.0447, 0.0533] -> [0.047, 0.0525]
+    row 0.7, column 0: [0.0297, -0.0114] -> [0.0297, -0.0115]
+    row 0.7, column 55: [0.0242, 0.0111] -> [0.024, 0.011]
+    row 0.7, column 70: [0.0016, 0.0147] -> [0.0017, 0.0148]
+    row 0.7, column 90: [-0.0135, 0.0308] -> [-0.0136, 0.0307]
+    row 0.7, column 100: [-0.0111, 0.0415] -> [-0.011, 0.0415]
+    row 0.7, column 110: [-0.0075, 0.0473] -> [-0.0074, 0.0475]
+    row 0.7, column 120: [0.0039, 0.0595] -> [0.0057, 0.0617]
+    row 0.7, column 125: [0.0138, 0.0575] -> [0.0165, 0.0573]
+    row 0.8, column 40: [0.0449, -0.0048] -> [0.0449, -0.0049]
+    row 0.8, column 55: [0.0242, -0.0008] -> [0.024, -0.0009]
+    row 0.8, column 70: [0.0023, 0.0046] -> [-0.0054, 0.0046]
+    row 0.8, column 80: [-0.0541, 0.0139] -> [-0.0453, 0.0139]
+    row 0.8, column 90: [-0.027, 0.0259] -> [-0.0278, 0.0258]
+    row 0.8, column 100: [-0.0409, 0.0371] -> [-0.0401, 0.0372]
+    row 0.8, column 110: [-0.0295, 0.0436] -> [-0.0301, 0.0436]
+    row 0.8, column 120: [-0.0272, 0.0502] -> [-0.0243, 0.051]
+    row 0.8, column 125: [-0.0155, 0.054] -> [-0.0141, 0.0547]
+    row 0.85, column 0: [0.0297, -0.0108] -> [0.0297, -0.0109]
+    row 0.85, column 20: [0.0374, -0.0101] -> [0.0374, -0.0102]
+    row 0.85, column 55: [0.0242, -0.009] -> [0.024, -0.0091]
+    row 0.85, column 70: [0.0023, 0.0015] -> [-0.0054, 0.0016]
+    row 0.85, column 80: [-0.0531, 0.0093] -> [-0.049, 0.0093]
+    row 0.85, column 90: [-0.0809, 0.0248] -> [-0.0822, 0.0248]
+    row 0.85, column 100: [-0.0817, 0.0345] -> [-0.0813, 0.0345]
+    row 0.85, column 110: [-0.0846, 0.0435] -> [-0.0844, 0.0435]
+    row 0.85, column 120: [-0.0762, 0.0457] -> [-0.0738, 0.0458]
+    row 0.85, column 125: [-0.0726, 0.047] -> [-0.0702, 0.0478]
+2026-12-28 23:25:03  helisim_simpleRotor.hpp  type=main  rollLiftCoefTable[]  67 cells changed
+    row 0, column 70: [0.0328, 0.0381] -> [0.0328, 0.0382]
+    row 0, column 110: [0.0346, 0.0375] -> [0.0347, 0.0375]
+    row 0, column 120: [0.0356, 0.0378] -> [0.0357, 0.0379]
+    row 0, column 125: [0.0353, 0.0393] -> [0.0354, 0.0395]
+    row 0.1, column 0: [0.0211, 0.0563] -> [0.0211, 0.0562]
+    row 0.1, column 70: [0.0348, 0.0357] -> [0.0348, 0.0358]
+    row 0.1, column 120: [0.0344, 0.0385] -> [0.0345, 0.0385]
+    row 0.1, column 125: [0.0346, 0.0384] -> [0.0351, 0.0383]
+    row 0.2, column 0: [0.0197, 0.0454] -> [0.0197, 0.0453]
+    row 0.2, column 70: [0.0319, 0.0332] -> [0.032, 0.0332]
+    row 0.2, column 120: [0.0337, 0.0388] -> [0.0337, 0.0389]
+    row 0.2, column 125: [0.0339, 0.039] -> [0.0346, 0.039]
+    row 0.3, column 0: [0.0269, 0.0386] -> [0.027, 0.0384]
+    row 0.3, column 70: [0.0218, 0.0301] -> [0.0218, 0.0302]
+    row 0.3, column 80: [0.0258, 0.0317] -> [0.0257, 0.0317]
+    row 0.3, column 120: [0.0345, 0.0391] -> [0.0345, 0.0392]
+    row 0.3, column 125: [0.0334, 0.0391] -> [0.0337, 0.0391]
+    row 0.4, column 0: [0.0194, 0.0368] -> [0.0195, 0.0366]
+    row 0.4, column 70: [0.0158, 0.0317] -> [0.0158, 0.0316]
+    row 0.4, column 80: [0.0145, 0.0308] -> [0.0145, 0.0309]
+    row 0.4, column 100: [0.0292, 0.0339] -> [0.0293, 0.0339]
+    row 0.4, column 110: [0.0352, 0.0371] -> [0.0353, 0.0371]
+    row 0.4, column 120: [0.0343, 0.0395] -> [0.0343, 0.0396]
+    row 0.4, column 125: [0.0346, 0.0391] -> [0.0349, 0.039]
+    row 0.5, column 0: [0.0041, 0.0402] -> [0.0042, 0.0401]
+    row 0.5, column 40: [0.0168, 0.03] -> [0.0169, 0.03]
+    row 0.5, column 70: [0.0162, 0.035] -> [0.0163, 0.035]
+    row 0.5, column 100: [0.0144, 0.0308] -> [0.0145, 0.0308]
+    row 0.5, column 110: [0.026, 0.0332] -> [0.0261, 0.0332]
+    row 0.5, column 120: [0.0367, 0.0376] -> [0.037, 0.0378]
+    row 0.5, column 125: [0.0302, 0.0388] -> [0.0296, 0.0387]
+    row 0.6, column 0: [0.0112, 0.0295] -> [0.0206, 0.0277]
+    row 0.6, column 10: [0.0206, 0.0301] -> [0.0206, 0.0302]
+    row 0.6, column 20: [0.0173, 0.0291] -> [0.0172, 0.0291]
+    row 0.6, column 55: [0.0168, 0.0343] -> [0.0167, 0.0343]
+    row 0.6, column 70: [0.0133, 0.0369] -> [0.0134, 0.0369]
+    row 0.6, column 80: [0.013, 0.0383] -> [0.0129, 0.0383]
+    row 0.6, column 90: [0.0141, 0.039] -> [0.0141, 0.0391]
+    row 0.6, column 110: [0.0137, 0.0336] -> [0.0136, 0.0335]
+    row 0.6, column 120: [0.0269, 0.0336] -> [0.0284, 0.0341]
+    row 0.6, column 125: [0.0332, 0.0359] -> [0.0337, 0.036]
+    row 0.7, column 0: [0.025, 0.0314] -> [0.0243, 0.0316]
+    row 0.7, column 55: [0.0144, 0.035] -> [0.0143, 0.035]
+    row 0.7, column 70: [0.0074, 0.0376] -> [0.0075, 0.0376]
+    row 0.7, column 80: [0.0058, 0.0394] -> [0.0057, 0.0394]
+    row 0.7, column 110: [0.0149, 0.0408] -> [0.0149, 0.0407]
+    row 0.7, column 120: [0.0124, 0.0335] -> [0.0118, 0.0325]
+    row 0.7, column 125: [0.0175, 0.0312] -> [0.02, 0.0317]
+    row 0.8, column 0: [0.0165, 0.0314] -> [0.0163, 0.0316]
+    row 0.8, column 20: [0.0186, 0.0304] -> [0.0186, 0.0305]
+    row 0.8, column 55: [0.008, 0.0333] -> [0.0077, 0.0332]
+    row 0.8, column 70: [-0.0025, 0.035] -> [-0.0023, 0.035]
+    row 0.8, column 80: [-0.0058, 0.0363] -> [-0.006, 0.0363]
+    row 0.8, column 90: [-0.0043, 0.045] -> [-0.0044, 0.0449]
+    row 0.8, column 100: [-0.0002, 0.0539] -> [-0.0001, 0.0538]
+    row 0.8, column 110: [0.0077, 0.0518] -> [0.0079, 0.0515]
+    row 0.8, column 120: [0.0154, 0.0419] -> [0.0158, 0.0414]
+    row 0.8, column 125: [0.0142, 0.0403] -> [0.0141, 0.0394]
+    row 0.85, column 0: [0.0186, 0.0314] -> [0.0184, 0.0316]
+    row 0.85, column 55: [0.008, 0.0293] -> [0.0077, 0.0293]
+    row 0.85, column 70: [-0.0025, 0.0288] -> [-0.0023, 0.0287]
+    row 0.85, column 80: [0.0061, 0.0414] -> [0.0049, 0.0413]
+    row 0.85, column 90: [0.0106, 0.0787] -> [0.0113, 0.0787]
+    row 0.85, column 100: [-0.0002, 0.0539] -> [0.0025, 0.0538]
+    row 0.85, column 110: [0.0077, 0.0518] -> [0.0079, 0.0515]
+    row 0.85, column 120: [0.0154, 0.0419] -> [0.0158, 0.0414]
+    row 0.85, column 125: [0.0142, 0.0492] -> [0.0141, 0.0451]
+2026-12-28 23:25:49  helisim_simpleRotor.hpp  type=main  liftCoefTable[]  36 cells changed
+    row 0, column 120: 0.0504 -> 0.0506
+    row 0, column 140: 0.044 -> 0.0439
+    row 0, column 150: 0.0408 -> 0.0405
+    row 0, column 160: 0.0375 -> 0.0371
+    row 0, column 180: 0.0311 -> 0.0303
+    row 0.85, column 90: 0.6828 -> 0.6827
+    row 0.85, column 110: 0.5622 -> 0.5623
+    row 0.85, column 120: 0.4757 -> 0.4775
+    row 0.85, column 130: 0.4453 -> 0.4456
+    row 0.85, column 140: 0.4149 -> 0.4137
+    row 0.85, column 150: 0.3845 -> 0.3818
+    row 0.85, column 160: 0.3541 -> 0.3499
+    row 0.85, column 180: 0.2933 -> 0.286
+    row 0.9, column 50: 0.5823 -> 0.5822
+    row 0.9, column 70: 0.6953 -> 0.6954
+    row 0.9, column 110: 0.538 -> 0.5381
+    row 0.9, column 120: 0.4553 -> 0.457
+    row 0.9, column 130: 0.4262 -> 0.4265
+    row 0.9, column 140: 0.3971 -> 0.3959
+    row 0.9, column 150: 0.368 -> 0.3654
+    row 0.9, column 160: 0.3389 -> 0.3348
+    row 0.9, column 180: 0.2807 -> 0.2737
+    row 0.95, column 110: 0.4964 -> 0.4965
+    row 0.95, column 120: 0.4201 -> 0.4217
+    row 0.95, column 130: 0.3932 -> 0.3935
+    row 0.95, column 140: 0.3664 -> 0.3653
+    row 0.95, column 150: 0.3395 -> 0.3371
+    row 0.95, column 160: 0.3127 -> 0.3089
+    row 0.95, column 180: 0.259 -> 0.2526
+    row 1, column 30: 0.3492 -> 0.3491
+    row 1, column 120: 0.3644 -> 0.3658
+    row 1, column 130: 0.3411 -> 0.3414
+    row 1, column 140: 0.3178 -> 0.3169
+    row 1, column 150: 0.2945 -> 0.2925
+    row 1, column 160: 0.2713 -> 0.268
+    row 1, column 180: 0.2247 -> 0.2191
+2026-12-28 23:25:49  helisim_simpleRotor.hpp  type=main  dragCoefTable[]  6 cells changed
+    row 0.95, column 10: 0.0519 -> 0.052
+    row 0.95, column 20: 0.051 -> 0.0511
+    row 0.95, column 30: 0.0501 -> 0.0502
+    row 1, column 10: 0.075 -> 0.0751
+    row 1, column 20: 0.0737 -> 0.0738
+    row 1, column 30: 0.0724 -> 0.0725
+2026-12-28 23:25:49  helisim_simpleRotor.hpp  type=main  sideForceCorrection[]  5 cells changed
+    row 0, column 1: 0 -> -0.00573
+    row 70, column 1: -0.93239 -> -0.93159
+    row 90, column 1: -0.57616 -> -0.57599
+    row 120, column 1: -0.19749 -> -0.20787
+    row 130, column 1: -0.07616 -> -0.07951
+
+2026-12-28 23:25:49  helisim_simpleRotor.hpp sideForceCorrection 0 kt: -0.00573 -> 0.00000, by hand, the author's
+2026-12-28 23:25:51  helisim_simpleRotor.hpp  type=tail  liftCoefTable[]  9 cells changed
+    row 0, column 90: -0.0761 -> -0.0762
+    row 0, column 110: -0.0218 -> -0.0217
+    row 0, column 120: -0.0003 -> 0.0006
+    row 0, column 130: 0.028 -> 0.0283
+    row 0, column 140: 0.0095 -> 0.0083
+    row 1, column 70: 0.149 -> 0.1489
+    row 1, column 120: 0.6753 -> 0.6771
+    row 1, column 130: 0.8027 -> 0.8033
+    row 1, column 140: 0.7855 -> 0.7833
+2026-12-28 23:25:51  helisim_simpleRotor.hpp  type=tail  dragCoefTable[]  0 cells changed
+2026-12-28 23:25:52  helisim_simpleRotor.hpp  type=main  sideForceCorrection[]  1 cell changed
+    row 0, column 1: 0 -> -0.00573
+
+2026-12-28 23:25:52  helisim_simpleRotor.hpp sideForceCorrection 0 kt: -0.00573 -> 0.00000, by hand, the author's
+2026-12-28 23:25:53  helisim_simpleRotor.hpp  type=tail  liftCoefTable[]  0 cells changed
+2026-12-28 23:25:54  helisim_simpleRotor.hpp  type=tail  dragCoefTable[]  0 cells changed
+2026-12-28 23:29:14  helisim_simpleRotor.hpp  type=main  pitchLiftCoefTable[]  62 cells changed
+    row 0, column 20: [0.0414, 0.0348] -> [0.0414, 0.0347]
+    row 0, column 40: [0.038, 0.0504] -> [0.0379, 0.0504]
+    row 0, column 120: [0.1435, 0.0431] -> [0.1432, 0.0431]
+    row 0, column 125: [0.1798, 0.0405] -> [0.1793, 0.0406]
+    row 0.1, column 55: [0.0352, 0.0551] -> [0.0353, 0.0551]
+    row 0.1, column 100: [0.0698, 0.0534] -> [0.0699, 0.0534]
+    row 0.1, column 120: [0.1223, 0.0452] -> [0.1221, 0.0452]
+    row 0.1, column 125: [0.1498, 0.0427] -> [0.1496, 0.0427]
+    row 0.2, column 40: [0.0354, 0.0487] -> [0.0353, 0.0487]
+    row 0.2, column 80: [0.0413, 0.0507] -> [0.0414, 0.0507]
+    row 0.2, column 120: [0.112, 0.0475] -> [0.1118, 0.0475]
+    row 0.2, column 125: [0.1326, 0.0447] -> [0.1325, 0.0448]
+    row 0.3, column 55: [0.0355, 0.0433] -> [0.0356, 0.0433]
+    row 0.3, column 110: [0.0678, 0.0539] -> [0.0677, 0.0539]
+    row 0.3, column 120: [0.0981, 0.0509] -> [0.0978, 0.0509]
+    row 0.3, column 125: [0.1167, 0.0473] -> [0.1166, 0.0474]
+    row 0.4, column 40: [0.0474, 0.0348] -> [0.0473, 0.0348]
+    row 0.4, column 70: [0.0453, 0.0367] -> [0.0452, 0.0367]
+    row 0.4, column 80: [0.0217, 0.0426] -> [0.0218, 0.0426]
+    row 0.4, column 90: [0.0342, 0.0477] -> [0.0342, 0.0478]
+    row 0.4, column 120: [0.0807, 0.0533] -> [0.0804, 0.0532]
+    row 0.4, column 125: [0.0969, 0.0491] -> [0.0967, 0.0492]
+    row 0.5, column 0: [0.0312, 0.0166] -> [0.0311, 0.0179]
+    row 0.5, column 10: [0.0329, 0.0024] -> [0.0332, 0.0018]
+    row 0.5, column 20: [0.0249, 0.0165] -> [0.0243, 0.0168]
+    row 0.5, column 40: [0.054, 0.027] -> [0.0559, 0.0267]
+    row 0.5, column 55: [0.0091, 0.0305] -> [0.0066, 0.0309]
+    row 0.5, column 70: [0.0462, 0.029] -> [0.0479, 0.0288]
+    row 0.5, column 80: [0.0096, 0.037] -> [0.0094, 0.0371]
+    row 0.5, column 90: [0.0209, 0.0424] -> [0.0205, 0.0425]
+    row 0.5, column 100: [0.0267, 0.0519] -> [0.027, 0.0519]
+    row 0.5, column 110: [0.0341, 0.0547] -> [0.0339, 0.0546]
+    row 0.5, column 120: [0.059, 0.0554] -> [0.0588, 0.0553]
+    row 0.5, column 125: [0.0723, 0.0519] -> [0.0719, 0.0521]
+    row 0.6, column 0: [0.029, -0.0027] -> [0.029, -0.0028]
+    row 0.6, column 10: [0.0318, 0.0048] -> [0.0318, 0.0049]
+    row 0.6, column 20: [0.0332, 0.0058] -> [0.0333, 0.0057]
+    row 0.6, column 80: [0.0072, 0.0283] -> [0.0073, 0.0283]
+    row 0.6, column 120: [0.0325, 0.0607] -> [0.0322, 0.0605]
+    row 0.6, column 125: [0.047, 0.0525] -> [0.0467, 0.0527]
+    row 0.7, column 0: [0.0297, -0.0115] -> [0.0297, -0.0116]
+    row 0.7, column 10: [0.0313, 0.002] -> [0.0313, 0.0021]
+    row 0.7, column 20: [0.0374, -0.0023] -> [0.0374, -0.0024]
+    row 0.7, column 70: [0.0017, 0.0148] -> [0.0016, 0.0148]
+    row 0.7, column 80: [-0.008, 0.0209] -> [-0.0079, 0.0209]
+    row 0.7, column 90: [-0.0136, 0.0307] -> [-0.0136, 0.0308]
+    row 0.7, column 100: [-0.011, 0.0415] -> [-0.0109, 0.0415]
+    row 0.7, column 110: [-0.0074, 0.0475] -> [-0.0074, 0.0474]
+    row 0.7, column 120: [0.0057, 0.0617] -> [0.0054, 0.0613]
+    row 0.7, column 125: [0.0165, 0.0573] -> [0.0161, 0.0573]
+    row 0.8, column 0: [0.0297, -0.0091] -> [0.0297, -0.0093]
+    row 0.8, column 10: [0.0313, -0.0035] -> [0.0313, -0.0034]
+    row 0.8, column 80: [-0.0453, 0.0139] -> [-0.0454, 0.0139]
+    row 0.8, column 90: [-0.0278, 0.0258] -> [-0.028, 0.0257]
+    row 0.8, column 100: [-0.0401, 0.0372] -> [-0.04, 0.0372]
+    row 0.8, column 120: [-0.0243, 0.051] -> [-0.0247, 0.0508]
+    row 0.8, column 125: [-0.0141, 0.0547] -> [-0.0144, 0.0546]
+    row 0.85, column 0: [0.0297, -0.0109] -> [0.0297, -0.0111]
+    row 0.85, column 10: [0.0313, -0.0058] -> [0.0313, -0.0057]
+    row 0.85, column 100: [-0.0813, 0.0345] -> [-0.0813, 0.0346]
+    row 0.85, column 120: [-0.0738, 0.0458] -> [-0.0742, 0.0458]
+    row 0.85, column 125: [-0.0702, 0.0478] -> [-0.0706, 0.0476]
+2026-12-28 23:29:14  helisim_simpleRotor.hpp  type=main  rollLiftCoefTable[]  33 cells changed
+    row 0, column 0: [0.0361, 0.0259] -> [0.036, 0.0259]
+    row 0, column 120: [0.0357, 0.0379] -> [0.0357, 0.0378]
+    row 0.1, column 125: [0.0351, 0.0383] -> [0.035, 0.0384]
+    row 0.2, column 0: [0.0197, 0.0453] -> [0.0196, 0.0453]
+    row 0.2, column 10: [0.0284, 0.0351] -> [0.0285, 0.0351]
+    row 0.2, column 20: [0.0271, 0.0345] -> [0.0271, 0.0344]
+    row 0.2, column 125: [0.0346, 0.039] -> [0.0345, 0.039]
+    row 0.3, column 0: [0.027, 0.0384] -> [0.0268, 0.0385]
+    row 0.3, column 10: [0.0239, 0.0334] -> [0.024, 0.0335]
+    row 0.3, column 120: [0.0345, 0.0392] -> [0.0345, 0.0391]
+    row 0.3, column 125: [0.0337, 0.0391] -> [0.0336, 0.0391]
+    row 0.4, column 0: [0.0195, 0.0366] -> [0.0193, 0.0367]
+    row 0.4, column 70: [0.0158, 0.0316] -> [0.0157, 0.0316]
+    row 0.4, column 120: [0.0343, 0.0396] -> [0.0343, 0.0395]
+    row 0.4, column 125: [0.0349, 0.039] -> [0.0348, 0.039]
+    row 0.5, column 10: [0.0219, 0.0316] -> [0.0218, 0.0316]
+    row 0.5, column 40: [0.0169, 0.03] -> [0.0169, 0.0301]
+    row 0.5, column 55: [0.0171, 0.032] -> [0.0171, 0.0319]
+    row 0.5, column 70: [0.0163, 0.035] -> [0.0163, 0.0351]
+    row 0.5, column 120: [0.037, 0.0378] -> [0.0369, 0.0378]
+    row 0.5, column 125: [0.0296, 0.0387] -> [0.0297, 0.0387]
+    row 0.6, column 0: [0.0206, 0.0277] -> [0.0216, 0.0277]
+    row 0.6, column 120: [0.0284, 0.0341] -> [0.0282, 0.034]
+    row 0.7, column 0: [0.0243, 0.0316] -> [0.0242, 0.0316]
+    row 0.7, column 120: [0.0118, 0.0325] -> [0.0118, 0.0326]
+    row 0.7, column 125: [0.02, 0.0317] -> [0.0197, 0.0316]
+    row 0.8, column 120: [0.0158, 0.0414] -> [0.0157, 0.0415]
+    row 0.8, column 125: [0.0141, 0.0394] -> [0.0141, 0.0395]
+    row 0.85, column 80: [0.0049, 0.0413] -> [0.005, 0.0413]
+    row 0.85, column 90: [0.0113, 0.0787] -> [0.0114, 0.0787]
+    row 0.85, column 100: [0.0025, 0.0538] -> [0.0027, 0.0538]
+    row 0.85, column 120: [0.0158, 0.0414] -> [0.0157, 0.0415]
+    row 0.85, column 125: [0.0141, 0.0451] -> [0.0141, 0.0458]
+2026-12-28 23:29:57  helisim_simpleRotor.hpp  type=main  liftCoefTable[]  28 cells changed
+    row 0, column 160: 0.0371 -> 0.0372
+    row 0, column 180: 0.0303 -> 0.0305
+    row 0.85, column 90: 0.6827 -> 0.6828
+    row 0.85, column 120: 0.4775 -> 0.4772
+    row 0.85, column 140: 0.4137 -> 0.414
+    row 0.85, column 150: 0.3818 -> 0.3823
+    row 0.85, column 160: 0.3499 -> 0.3507
+    row 0.85, column 180: 0.286 -> 0.2874
+    row 0.9, column 20: 0.3648 -> 0.3649
+    row 0.9, column 120: 0.457 -> 0.4567
+    row 0.9, column 130: 0.4265 -> 0.4264
+    row 0.9, column 140: 0.3959 -> 0.3962
+    row 0.9, column 150: 0.3654 -> 0.3659
+    row 0.9, column 160: 0.3348 -> 0.3356
+    row 0.9, column 180: 0.2737 -> 0.2751
+    row 0.95, column 30: 0.4025 -> 0.4024
+    row 0.95, column 120: 0.4217 -> 0.4214
+    row 0.95, column 130: 0.3935 -> 0.3934
+    row 0.95, column 140: 0.3653 -> 0.3655
+    row 0.95, column 150: 0.3371 -> 0.3376
+    row 0.95, column 160: 0.3089 -> 0.3097
+    row 0.95, column 180: 0.2526 -> 0.2538
+    row 1, column 120: 0.3658 -> 0.3655
+    row 1, column 130: 0.3414 -> 0.3413
+    row 1, column 140: 0.3169 -> 0.3171
+    row 1, column 150: 0.2925 -> 0.2929
+    row 1, column 160: 0.268 -> 0.2686
+    row 1, column 180: 0.2191 -> 0.2202
+2026-12-28 23:29:57  helisim_simpleRotor.hpp  type=main  dragCoefTable[]  1 cell changed
+    row 0.9, column 120: 0.0367 -> 0.0368
+2026-12-28 23:29:57  helisim_simpleRotor.hpp  type=main  sideForceCorrection[]  6 cells changed
+    row 0, column 1: 0 -> -0.00573
+    row 40, column 1: -0.64862 -> -0.64859
+    row 70, column 1: -0.93159 -> -0.93157
+    row 90, column 1: -0.57599 -> -0.57613
+    row 120, column 1: -0.20787 -> -0.2068
+    row 130, column 1: -0.07951 -> -0.07939
+
+2026-12-28 23:29:57  helisim_simpleRotor.hpp sideForceCorrection 0 kt: -0.00573 -> 0.00000, by hand, the author's
+2026-12-28 23:29:58  helisim_simpleRotor.hpp  type=tail  liftCoefTable[]  6 cells changed
+    row 0, column 90: -0.0762 -> -0.0761
+    row 0, column 120: 0.0006 -> 0.0005
+    row 0, column 130: 0.0283 -> 0.0282
+    row 0, column 140: 0.0083 -> 0.0086
+    row 1, column 120: 0.6771 -> 0.6768
+    row 1, column 140: 0.7833 -> 0.7838
+2026-12-28 23:29:58  helisim_simpleRotor.hpp  type=tail  dragCoefTable[]  0 cells changed
+2026-12-28 23:30:00  helisim_simpleRotor.hpp  type=main  sideForceCorrection[]  1 cell changed
+    row 0, column 1: 0 -> -0.00573
+
+2026-12-28 23:30:00  helisim_simpleRotor.hpp sideForceCorrection 0 kt: -0.00573 -> 0.00000, by hand, the author's
+2026-12-28 23:30:01  helisim_simpleRotor.hpp  type=tail  liftCoefTable[]  0 cells changed
+2026-12-28 23:30:01  helisim_simpleRotor.hpp  type=tail  dragCoefTable[]  0 cells changed
+
+2026-12-28 23:30:34  helisim_flightControls.hpp, by hand: yaw rows are 22e3642's x 0.9447 (the tail's hover lift, 0.4839 over 0.5122); the hover's pedal over its collective, 0.674 / 0.689
+    pidRateCommandYaw: {0.008372, 0.02093, 0.00008372, 1.0} -> {0.009447, 0.02362, 0.00009447, 1.0}
+    pidAutoPedalHdg: {0.01674, 0.004186, 0.01674, 1.0000} -> {0.01889, 0.004724, 0.01889, 1.0000}
+    pidAutoPedalNtt: {0.01256, 0.003349, 0.002093, 18.750} -> {0.01417, 0.003779, 0.002362, 18.750}
+    pidAutoPedalAero: {0.1395, 0.02326, 0.01395, 0.4000} -> {0.1417, 0.02362, 0.01417, 0.4000}
+    autoPedalCollective: {0.87, 20} -> {0.978, 20}
+2026-12-29 08:03:38  helisim_simpleRotor.hpp  type=main  pitchLiftCoefTable[]  147 cells changed
+    row A/S, column 2: 10 -> 20
+    row A/S, column 3: 20 -> 40
+    row A/S, column 4: 40 -> 60
+    row A/S, column 5: 55 -> 80
+    row A/S, column 6: 70 -> 100
+    row A/S, column 7: 80 -> 115
+    row A/S, column 8: 90 -> 125
+    row 0, column 0: [0.0471, 0.0329] -> [0.05, 0.012]
+    row 0, column 20: [0.0414, 0.0347] -> [0.05, 0.012]
+    row 0, column 40: [0.0379, 0.0504] -> [0.05, 0.012]
+    row 0, column 60: none -> [0.05, 0.012]
+    row 0, column 80: [0.052, 0.0526] -> [0.05, 0.012]
+    row 0, column 100: [0.0766, 0.0532] -> [0.05, 0.012]
+    row 0, column 115: none -> [0.05, 0.012]
+    row 0, column 125: [0.1793, 0.0406] -> [0.05, 0.012]
+    row 0.25, column 0: none -> [0.05, 0.012]
+    row 0.25, column 20: none -> [0.05, 0.012]
+    row 0.25, column 40: none -> [0.05, 0.012]
+    row 0.25, column 60: none -> [0.05, 0.012]
+    row 0.25, column 80: none -> [0.05, 0.012]
+    row 0.25, column 100: none -> [0.05, 0.012]
+    row 0.25, column 115: none -> [0.05, 0.012]
+    row 0.25, column 125: none -> [0.05, 0.012]
+    row 0.5, column 0: [0.0311, 0.0179] -> [0.05, 0.012]
+    row 0.5, column 20: [0.0243, 0.0168] -> [0.05, 0.012]
+    row 0.5, column 40: [0.0559, 0.0267] -> [0.05, 0.012]
+    row 0.5, column 60: none -> [0.05, 0.012]
+    row 0.5, column 80: [0.0094, 0.0371] -> [0.05, 0.012]
+    row 0.5, column 100: [0.027, 0.0519] -> [0.05, 0.012]
+    row 0.5, column 115: none -> [0.05, 0.012]
+    row 0.5, column 125: [0.0719, 0.0521] -> [0.05, 0.012]
+    row 0.7, column 0: [0.0297, -0.0116] -> [0.05, 0.012]
+    row 0.7, column 20: [0.0374, -0.0024] -> [0.05, 0.012]
+    row 0.7, column 40: [0.0449, 0.0093] -> [0.05, 0.012]
+    row 0.7, column 60: none -> [0.05, 0.012]
+    row 0.7, column 80: [-0.0079, 0.0209] -> [0.05, 0.012]
+    row 0.7, column 100: [-0.0109, 0.0415] -> [0.05, 0.012]
+    row 0.7, column 115: none -> [0.05, 0.012]
+    row 0.7, column 125: [0.0161, 0.0573] -> [0.05, 0.012]
+    row 0.85, column 0: [0.0297, -0.0111] -> [0.05, 0.012]
+    row 0.85, column 20: [0.0374, -0.0102] -> [0.05, 0.012]
+    row 0.85, column 40: [0.0449, -0.0105] -> [0.05, 0.012]
+    row 0.85, column 60: none -> [0.05, 0.012]
+    row 0.85, column 80: [-0.049, 0.0093] -> [0.05, 0.012]
+    row 0.85, column 100: [-0.0813, 0.0346] -> [0.05, 0.012]
+    row 0.85, column 115: none -> [0.05, 0.012]
+    row 0.85, column 125: [-0.0706, 0.0476] -> [0.05, 0.012]
+    row A/S, column 9: 100 -> none
+    row A/S, column 10: 110 -> none
+    row A/S, column 11: 120 -> none
+    row A/S, column 12: 125 -> none
+    row 0, column 10: [0.0436, 0.0383] -> none
+    row 0, column 55: [0.0388, 0.058] -> none
+    row 0, column 70: [0.0474, 0.0537] -> none
+    row 0, column 90: [0.0625, 0.0529] -> none
+    row 0, column 110: [0.1004, 0.0482] -> none
+    row 0, column 120: [0.1432, 0.0431] -> none
+    row 0.1, column 0: [0.0373, 0.0432] -> none
+    row 0.1, column 10: [0.0463, 0.0199] -> none
+    row 0.1, column 20: [0.031, 0.036] -> none
+    row 0.1, column 40: [0.0366, 0.0527] -> none
+    row 0.1, column 55: [0.0353, 0.0551] -> none
+    row 0.1, column 70: [0.0462, 0.0526] -> none
+    row 0.1, column 80: [0.0469, 0.052] -> none
+    row 0.1, column 90: [0.0579, 0.0528] -> none
+    row 0.1, column 100: [0.0699, 0.0534] -> none
+    row 0.1, column 110: [0.0882, 0.0506] -> none
+    row 0.1, column 120: [0.1221, 0.0452] -> none
+    row 0.1, column 125: [0.1496, 0.0427] -> none
+    row 0.2, column 0: [0.0365, 0.0475] -> none
+    row 0.2, column 10: [0.0421, 0.008] -> none
+    row 0.2, column 20: [0.0274, 0.0359] -> none
+    row 0.2, column 40: [0.0353, 0.0487] -> none
+    row 0.2, column 55: [0.035, 0.0499] -> none
+    row 0.2, column 70: [0.0435, 0.0491] -> none
+    row 0.2, column 80: [0.0414, 0.0507] -> none
+    row 0.2, column 90: [0.0519, 0.0527] -> none
+    row 0.2, column 100: [0.0626, 0.0547] -> none
+    row 0.2, column 110: [0.0794, 0.0525] -> none
+    row 0.2, column 120: [0.1118, 0.0475] -> none
+    row 0.2, column 125: [0.1325, 0.0448] -> none
+    row 0.3, column 0: [0.0346, 0.0462] -> none
+    row 0.3, column 10: [0.0389, 0.0024] -> none
+    row 0.3, column 20: [0.0241, 0.032] -> none
+    row 0.3, column 40: [0.0381, 0.0426] -> none
+    row 0.3, column 55: [0.0356, 0.0433] -> none
+    row 0.3, column 70: [0.0392, 0.0441] -> none
+    row 0.3, column 80: [0.0354, 0.0471] -> none
+    row 0.3, column 90: [0.0436, 0.0509] -> none
+    row 0.3, column 100: [0.0531, 0.0547] -> none
+    row 0.3, column 110: [0.0677, 0.0539] -> none
+    row 0.3, column 120: [0.0978, 0.0509] -> none
+    row 0.3, column 125: [0.1166, 0.0474] -> none
+    row 0.4, column 0: [0.0329, 0.0368] -> none
+    row 0.4, column 10: [0.0358, 0.0002] -> none
+    row 0.4, column 20: [0.0232, 0.0256] -> none
+    row 0.4, column 40: [0.0473, 0.0348] -> none
+    row 0.4, column 55: [0.022, 0.0372] -> none
+    row 0.4, column 70: [0.0452, 0.0367] -> none
+    row 0.4, column 80: [0.0218, 0.0426] -> none
+    row 0.4, column 90: [0.0342, 0.0478] -> none
+    row 0.4, column 100: [0.0409, 0.0544] -> none
+    row 0.4, column 110: [0.0525, 0.054] -> none
+    row 0.4, column 120: [0.0804, 0.0532] -> none
+    row 0.4, column 125: [0.0967, 0.0492] -> none
+    row 0.5, column 10: [0.0332, 0.0018] -> none
+    row 0.5, column 55: [0.0066, 0.0309] -> none
+    row 0.5, column 70: [0.0479, 0.0288] -> none
+    row 0.5, column 90: [0.0205, 0.0425] -> none
+    row 0.5, column 110: [0.0339, 0.0546] -> none
+    row 0.5, column 120: [0.0588, 0.0553] -> none
+    row 0.6, column 0: [0.029, -0.0028] -> none
+    row 0.6, column 10: [0.0318, 0.0049] -> none
+    row 0.6, column 20: [0.0333, 0.0057] -> none
+    row 0.6, column 40: [0.0447, 0.02] -> none
+    row 0.6, column 55: [0.0279, 0.02] -> none
+    row 0.6, column 70: [0.0149, 0.0235] -> none
+    row 0.6, column 80: [0.0073, 0.0283] -> none
+    row 0.6, column 90: [0.0048, 0.0368] -> none
+    row 0.6, column 100: [0.0086, 0.0476] -> none
+    row 0.6, column 110: [0.015, 0.0527] -> none
+    row 0.6, column 120: [0.0322, 0.0605] -> none
+    row 0.6, column 125: [0.0467, 0.0527] -> none
+    row 0.7, column 10: [0.0313, 0.0021] -> none
+    row 0.7, column 55: [0.024, 0.011] -> none
+    row 0.7, column 70: [0.0016, 0.0148] -> none
+    row 0.7, column 90: [-0.0136, 0.0308] -> none
+    row 0.7, column 110: [-0.0074, 0.0474] -> none
+    row 0.7, column 120: [0.0054, 0.0613] -> none
+    row 0.8, column 0: [0.0297, -0.0093] -> none
+    row 0.8, column 10: [0.0313, -0.0034] -> none
+    row 0.8, column 20: [0.0374, -0.0074] -> none
+    row 0.8, column 40: [0.0449, -0.0049] -> none
+    row 0.8, column 55: [0.024, -0.0009] -> none
+    row 0.8, column 70: [-0.0054, 0.0046] -> none
+    row 0.8, column 80: [-0.0454, 0.0139] -> none
+    row 0.8, column 90: [-0.028, 0.0257] -> none
+    row 0.8, column 100: [-0.04, 0.0372] -> none
+    row 0.8, column 110: [-0.0301, 0.0436] -> none
+    row 0.8, column 120: [-0.0247, 0.0508] -> none
+    row 0.8, column 125: [-0.0144, 0.0546] -> none
+    row 0.85, column 10: [0.0313, -0.0057] -> none
+    row 0.85, column 55: [0.024, -0.0091] -> none
+    row 0.85, column 70: [-0.0054, 0.0016] -> none
+    row 0.85, column 90: [-0.0822, 0.0248] -> none
+    row 0.85, column 110: [-0.0844, 0.0435] -> none
+    row 0.85, column 120: [-0.0742, 0.0458] -> none
+2026-12-29 08:03:38  helisim_simpleRotor.hpp  type=main  rollLiftCoefTable[]  147 cells changed
+    row A/S, column 2: 10 -> 20
+    row A/S, column 3: 20 -> 40
+    row A/S, column 4: 40 -> 60
+    row A/S, column 5: 55 -> 80
+    row A/S, column 6: 70 -> 100
+    row A/S, column 7: 80 -> 115
+    row A/S, column 8: 90 -> 125
+    row 0, column 0: [0.036, 0.0259] -> [0.018, 0.035]
+    row 0, column 20: [0.0345, 0.0383] -> [0.018, 0.035]
+    row 0, column 40: [0.0366, 0.0385] -> [0.018, 0.035]
+    row 0, column 60: none -> [0.018, 0.035]
+    row 0, column 80: [0.0325, 0.038] -> [0.018, 0.035]
+    row 0, column 100: [0.0338, 0.0376] -> [0.018, 0.035]
+    row 0, column 115: none -> [0.018, 0.035]
+    row 0, column 125: [0.0354, 0.0395] -> [0.018, 0.035]
+    row 0.25, column 0: none -> [0.018, 0.035]
+    row 0.25, column 20: none -> [0.018, 0.035]
+    row 0.25, column 40: none -> [0.018, 0.035]
+    row 0.25, column 60: none -> [0.018, 0.035]
+    row 0.25, column 80: none -> [0.018, 0.035]
+    row 0.25, column 100: none -> [0.018, 0.035]
+    row 0.25, column 115: none -> [0.018, 0.035]
+    row 0.25, column 125: none -> [0.018, 0.035]
+    row 0.5, column 0: [0.0042, 0.0401] -> [0.018, 0.035]
+    row 0.5, column 20: [0.0208, 0.0304] -> [0.018, 0.035]
+    row 0.5, column 40: [0.0169, 0.0301] -> [0.018, 0.035]
+    row 0.5, column 60: none -> [0.018, 0.035]
+    row 0.5, column 80: [0.016, 0.0353] -> [0.018, 0.035]
+    row 0.5, column 100: [0.0145, 0.0308] -> [0.018, 0.035]
+    row 0.5, column 115: none -> [0.018, 0.035]
+    row 0.5, column 125: [0.0297, 0.0387] -> [0.018, 0.035]
+    row 0.7, column 0: [0.0242, 0.0316] -> [0.018, 0.035]
+    row 0.7, column 20: [0.0179, 0.0296] -> [0.018, 0.035]
+    row 0.7, column 40: [0.0186, 0.0318] -> [0.018, 0.035]
+    row 0.7, column 60: none -> [0.018, 0.035]
+    row 0.7, column 80: [0.0057, 0.0394] -> [0.018, 0.035]
+    row 0.7, column 100: [0.0123, 0.0421] -> [0.018, 0.035]
+    row 0.7, column 115: none -> [0.018, 0.035]
+    row 0.7, column 125: [0.0197, 0.0316] -> [0.018, 0.035]
+    row 0.85, column 0: [0.0184, 0.0316] -> [0.018, 0.035]
+    row 0.85, column 20: [0.0183, 0.032] -> [0.018, 0.035]
+    row 0.85, column 40: [0.0146, 0.031] -> [0.018, 0.035]
+    row 0.85, column 60: none -> [0.018, 0.035]
+    row 0.85, column 80: [0.005, 0.0413] -> [0.018, 0.035]
+    row 0.85, column 100: [0.0027, 0.0538] -> [0.018, 0.035]
+    row 0.85, column 115: none -> [0.018, 0.035]
+    row 0.85, column 125: [0.0141, 0.0458] -> [0.018, 0.035]
+    row A/S, column 9: 100 -> none
+    row A/S, column 10: 110 -> none
+    row A/S, column 11: 120 -> none
+    row A/S, column 12: 125 -> none
+    row 0, column 10: [0.0381, 0.038] -> none
+    row 0, column 55: [0.0345, 0.0387] -> none
+    row 0, column 70: [0.0328, 0.0382] -> none
+    row 0, column 90: [0.0328, 0.0378] -> none
+    row 0, column 110: [0.0347, 0.0375] -> none
+    row 0, column 120: [0.0357, 0.0378] -> none
+    row 0.1, column 0: [0.0211, 0.0562] -> none
+    row 0.1, column 10: [0.0318, 0.0372] -> none
+    row 0.1, column 20: [0.0301, 0.0362] -> none
+    row 0.1, column 40: [0.0342, 0.036] -> none
+    row 0.1, column 55: [0.0355, 0.0351] -> none
+    row 0.1, column 70: [0.0348, 0.0358] -> none
+    row 0.1, column 80: [0.0337, 0.0376] -> none
+    row 0.1, column 90: [0.0331, 0.0384] -> none
+    row 0.1, column 100: [0.0335, 0.0384] -> none
+    row 0.1, column 110: [0.0337, 0.0383] -> none
+    row 0.1, column 120: [0.0345, 0.0385] -> none
+    row 0.1, column 125: [0.035, 0.0384] -> none
+    row 0.2, column 0: [0.0196, 0.0453] -> none
+    row 0.2, column 10: [0.0285, 0.0351] -> none
+    row 0.2, column 20: [0.0271, 0.0344] -> none
+    row 0.2, column 40: [0.0303, 0.0335] -> none
+    row 0.2, column 55: [0.0303, 0.0325] -> none
+    row 0.2, column 70: [0.032, 0.0332] -> none
+    row 0.2, column 80: [0.0342, 0.035] -> none
+    row 0.2, column 90: [0.0341, 0.0374] -> none
+    row 0.2, column 100: [0.034, 0.039] -> none
+    row 0.2, column 110: [0.0341, 0.0387] -> none
+    row 0.2, column 120: [0.0337, 0.0389] -> none
+    row 0.2, column 125: [0.0345, 0.039] -> none
+    row 0.3, column 0: [0.0268, 0.0385] -> none
+    row 0.3, column 10: [0.024, 0.0335] -> none
+    row 0.3, column 20: [0.0259, 0.0332] -> none
+    row 0.3, column 40: [0.0251, 0.0314] -> none
+    row 0.3, column 55: [0.0222, 0.0302] -> none
+    row 0.3, column 70: [0.0218, 0.0302] -> none
+    row 0.3, column 80: [0.0257, 0.0317] -> none
+    row 0.3, column 90: [0.032, 0.0342] -> none
+    row 0.3, column 100: [0.0348, 0.0374] -> none
+    row 0.3, column 110: [0.0343, 0.0392] -> none
+    row 0.3, column 120: [0.0345, 0.0391] -> none
+    row 0.3, column 125: [0.0336, 0.0391] -> none
+    row 0.4, column 0: [0.0193, 0.0367] -> none
+    row 0.4, column 10: [0.0222, 0.0323] -> none
+    row 0.4, column 20: [0.0241, 0.0321] -> none
+    row 0.4, column 40: [0.0186, 0.0295] -> none
+    row 0.4, column 55: [0.0154, 0.0296] -> none
+    row 0.4, column 70: [0.0157, 0.0316] -> none
+    row 0.4, column 80: [0.0145, 0.0309] -> none
+    row 0.4, column 90: [0.0193, 0.0302] -> none
+    row 0.4, column 100: [0.0293, 0.0339] -> none
+    row 0.4, column 110: [0.0353, 0.0371] -> none
+    row 0.4, column 120: [0.0343, 0.0395] -> none
+    row 0.4, column 125: [0.0348, 0.039] -> none
+    row 0.5, column 10: [0.0218, 0.0316] -> none
+    row 0.5, column 55: [0.0171, 0.0319] -> none
+    row 0.5, column 70: [0.0163, 0.0351] -> none
+    row 0.5, column 90: [0.0156, 0.0347] -> none
+    row 0.5, column 110: [0.0261, 0.0332] -> none
+    row 0.5, column 120: [0.0369, 0.0378] -> none
+    row 0.6, column 0: [0.0216, 0.0277] -> none
+    row 0.6, column 10: [0.0206, 0.0302] -> none
+    row 0.6, column 20: [0.0172, 0.0291] -> none
+    row 0.6, column 40: [0.0181, 0.0313] -> none
+    row 0.6, column 55: [0.0167, 0.0343] -> none
+    row 0.6, column 70: [0.0134, 0.0369] -> none
+    row 0.6, column 80: [0.0129, 0.0383] -> none
+    row 0.6, column 90: [0.0141, 0.0391] -> none
+    row 0.6, column 100: [0.0155, 0.0376] -> none
+    row 0.6, column 110: [0.0136, 0.0335] -> none
+    row 0.6, column 120: [0.0282, 0.034] -> none
+    row 0.6, column 125: [0.0337, 0.036] -> none
+    row 0.7, column 10: [0.0176, 0.0291] -> none
+    row 0.7, column 55: [0.0143, 0.035] -> none
+    row 0.7, column 70: [0.0075, 0.0376] -> none
+    row 0.7, column 90: [0.0081, 0.0414] -> none
+    row 0.7, column 110: [0.0149, 0.0407] -> none
+    row 0.7, column 120: [0.0118, 0.0326] -> none
+    row 0.8, column 0: [0.0163, 0.0316] -> none
+    row 0.8, column 10: [0.0178, 0.031] -> none
+    row 0.8, column 20: [0.0186, 0.0305] -> none
+    row 0.8, column 40: [0.0163, 0.0315] -> none
+    row 0.8, column 55: [0.0077, 0.0332] -> none
+    row 0.8, column 70: [-0.0023, 0.035] -> none
+    row 0.8, column 80: [-0.006, 0.0363] -> none
+    row 0.8, column 90: [-0.0044, 0.0449] -> none
+    row 0.8, column 100: [-0.0001, 0.0538] -> none
+    row 0.8, column 110: [0.0079, 0.0515] -> none
+    row 0.8, column 120: [0.0157, 0.0415] -> none
+    row 0.8, column 125: [0.0141, 0.0395] -> none
+    row 0.85, column 10: [0.0185, 0.031] -> none
+    row 0.85, column 55: [0.0077, 0.0293] -> none
+    row 0.85, column 70: [-0.0023, 0.0287] -> none
+    row 0.85, column 90: [0.0114, 0.0787] -> none
+    row 0.85, column 110: [0.0079, 0.0515] -> none
+    row 0.85, column 120: [0.0157, 0.0415] -> none
+2026-12-29 08:07:56  helisim_simpleRotor.hpp  type=main  pitchLiftCoefTable[]  40 cells changed
+    row 0, column 0: [0.05, 0.012] -> [0.0285, 0.005]
+    row 0, column 20: [0.05, 0.012] -> [0.0258, 0.005]
+    row 0, column 40: [0.05, 0.012] -> [0.0375, 0.005]
+    row 0, column 60: [0.05, 0.012] -> [0.0578, 0.0109]
+    row 0, column 80: [0.05, 0.012] -> [0.0721, 0.0168]
+    row 0, column 100: [0.05, 0.012] -> [0.0831, 0.0224]
+    row 0, column 115: [0.05, 0.012] -> [0.0844, 0.024]
+    row 0, column 125: [0.05, 0.012] -> [0.0788, 0.0244]
+    row 0.25, column 0: [0.05, 0.012] -> [0.0267, 0.005]
+    row 0.25, column 20: [0.05, 0.012] -> [0.0334, 0.005]
+    row 0.25, column 40: [0.05, 0.012] -> [0.054, 0.005]
+    row 0.25, column 60: [0.05, 0.012] -> [0.0693, 0.0062]
+    row 0.25, column 80: [0.05, 0.012] -> [0.0758, 0.0133]
+    row 0.25, column 100: [0.05, 0.012] -> [0.0807, 0.0229]
+    row 0.25, column 115: [0.05, 0.012] -> [0.0795, 0.0276]
+    row 0.25, column 125: [0.05, 0.012] -> [0.0741, 0.0287]
+    row 0.5, column 0: [0.05, 0.012] -> [0.0248, 0.005]
+    row 0.5, column 20: [0.05, 0.012] -> [0.051, 0.005]
+    row 0.5, column 40: [0.05, 0.012] -> [0.0754, 0.005]
+    row 0.5, column 60: [0.05, 0.012] -> [0.079, 0.005]
+    row 0.5, column 80: [0.05, 0.012] -> [0.0702, 0.0071]
+    row 0.5, column 100: [0.05, 0.012] -> [0.0619, 0.0207]
+    row 0.5, column 115: [0.05, 0.012] -> [0.0569, 0.0316]
+    row 0.5, column 125: [0.05, 0.012] -> [0.0543, 0.0367]
+    row 0.7, column 0: [0.05, 0.012] -> [0.0276, 0.005]
+    row 0.7, column 20: [0.05, 0.012] -> [0.0672, 0.005]
+    row 0.7, column 40: [0.05, 0.012] -> [0.0898, 0.005]
+    row 0.7, column 60: [0.05, 0.012] -> [0.0807, 0.005]
+    row 0.7, column 80: [0.05, 0.012] -> [0.0602, 0.006]
+    row 0.7, column 100: [0.05, 0.012] -> [0.0481, 0.0168]
+    row 0.7, column 115: [0.05, 0.012] -> [0.0439, 0.0276]
+    row 0.7, column 125: [0.05, 0.012] -> [0.045, 0.0368]
+    row 0.85, column 0: [0.05, 0.012] -> [0.0313, 0.005]
+    row 0.85, column 20: [0.05, 0.012] -> [0.0766, 0.005]
+    row 0.85, column 40: [0.05, 0.012] -> [0.0935, 0.005]
+    row 0.85, column 60: [0.05, 0.012] -> [0.0723, 0.005]
+    row 0.85, column 80: [0.05, 0.012] -> [0.0528, 0.0139]
+    row 0.85, column 100: [0.05, 0.012] -> [0.0438, 0.026]
+    row 0.85, column 115: [0.05, 0.012] -> [0.0424, 0.0312]
+    row 0.85, column 125: [0.05, 0.012] -> [0.0445, 0.035]
+2026-12-29 08:07:56  helisim_simpleRotor.hpp  type=main  rollLiftCoefTable[]  40 cells changed
+    row 0, column 0: [0.018, 0.035] -> [0.0057, 0.027]
+    row 0, column 20: [0.018, 0.035] -> [0.0051, 0.0292]
+    row 0, column 40: [0.018, 0.035] -> [0.0065, 0.0315]
+    row 0, column 60: [0.018, 0.035] -> [0.0059, 0.0328]
+    row 0, column 80: [0.018, 0.035] -> [0.005, 0.0323]
+    row 0, column 100: [0.018, 0.035] -> [0.005, 0.0322]
+    row 0, column 115: [0.018, 0.035] -> [0.005, 0.0348]
+    row 0, column 125: [0.018, 0.035] -> [0.005, 0.0412]
+    row 0.25, column 0: [0.018, 0.035] -> [0.0067, 0.0284]
+    row 0.25, column 20: [0.018, 0.035] -> [0.0071, 0.0315]
+    row 0.25, column 40: [0.018, 0.035] -> [0.0086, 0.0336]
+    row 0.25, column 60: [0.018, 0.035] -> [0.0088, 0.0346]
+    row 0.25, column 80: [0.018, 0.035] -> [0.0076, 0.0357]
+    row 0.25, column 100: [0.018, 0.035] -> [0.005, 0.0353]
+    row 0.25, column 115: [0.018, 0.035] -> [0.005, 0.0342]
+    row 0.25, column 125: [0.018, 0.035] -> [0.005, 0.0364]
+    row 0.5, column 0: [0.018, 0.035] -> [0.0079, 0.0302]
+    row 0.5, column 20: [0.018, 0.035] -> [0.0094, 0.0332]
+    row 0.5, column 40: [0.018, 0.035] -> [0.0136, 0.0372]
+    row 0.5, column 60: [0.018, 0.035] -> [0.0208, 0.0443]
+    row 0.5, column 80: [0.018, 0.035] -> [0.0201, 0.0481]
+    row 0.5, column 100: [0.018, 0.035] -> [0.008, 0.0427]
+    row 0.5, column 115: [0.018, 0.035] -> [0.005, 0.0382]
+    row 0.5, column 125: [0.018, 0.035] -> [0.005, 0.0369]
+    row 0.7, column 0: [0.018, 0.035] -> [0.0077, 0.0319]
+    row 0.7, column 20: [0.018, 0.035] -> [0.0139, 0.0361]
+    row 0.7, column 40: [0.018, 0.035] -> [0.0255, 0.0437]
+    row 0.7, column 60: [0.018, 0.035] -> [0.0366, 0.0545]
+    row 0.7, column 80: [0.018, 0.035] -> [0.0401, 0.0638]
+    row 0.7, column 100: [0.018, 0.035] -> [0.0333, 0.0656]
+    row 0.7, column 115: [0.018, 0.035] -> [0.0204, 0.0575]
+    row 0.7, column 125: [0.018, 0.035] -> [0.005, 0.0445]
+    row 0.85, column 0: [0.018, 0.035] -> [0.0094, 0.0365]
+    row 0.85, column 20: [0.018, 0.035] -> [0.0195, 0.0396]
+    row 0.85, column 40: [0.018, 0.035] -> [0.0333, 0.0462]
+    row 0.85, column 60: [0.018, 0.035] -> [0.0476, 0.0577]
+    row 0.85, column 80: [0.018, 0.035] -> [0.0544, 0.0689]
+    row 0.85, column 100: [0.018, 0.035] -> [0.0491, 0.0737]
+    row 0.85, column 115: [0.018, 0.035] -> [0.0366, 0.0726]
+    row 0.85, column 125: [0.018, 0.035] -> [0.0225, 0.068]
+2026-12-29 08:08:01  helisim_simpleRotor.hpp  type=main  liftCoefTable[]  85 cells changed
+    row 0, column 10: 0.0351 -> 0.035
+    row 0, column 20: 0.0404 -> 0.0402
+    row 0, column 30: 0.0483 -> 0.0481
+    row 0, column 40: 0.056 -> 0.0557
+    row 0, column 50: 0.0645 -> 0.0636
+    row 0, column 60: 0.0709 -> 0.0697
+    row 0, column 70: 0.077 -> 0.0761
+    row 0, column 80: 0.0761 -> 0.0757
+    row 0, column 90: 0.0724 -> 0.0712
+    row 0, column 100: 0.0649 -> 0.0625
+    row 0, column 110: 0.0596 -> 0.0566
+    row 0, column 120: 0.0506 -> 0.0472
+    row 0, column 130: 0.0472 -> 0.0444
+    row 0, column 140: 0.0439 -> 0.0415
+    row 0, column 150: 0.0405 -> 0.0387
+    row 0, column 160: 0.0372 -> 0.0358
+    row 0, column 180: 0.0305 -> 0.0301
+    row 0.85, column 10: 0.3308 -> 0.3304
+    row 0.85, column 20: 0.3812 -> 0.3795
+    row 0.85, column 30: 0.4558 -> 0.4536
+    row 0.85, column 40: 0.5284 -> 0.5257
+    row 0.85, column 50: 0.6084 -> 0.6001
+    row 0.85, column 60: 0.6688 -> 0.6577
+    row 0.85, column 70: 0.7266 -> 0.7177
+    row 0.85, column 80: 0.7179 -> 0.7138
+    row 0.85, column 90: 0.6828 -> 0.6721
+    row 0.85, column 100: 0.6123 -> 0.5893
+    row 0.85, column 110: 0.5623 -> 0.5342
+    row 0.85, column 120: 0.4772 -> 0.4456
+    row 0.85, column 130: 0.4456 -> 0.4187
+    row 0.85, column 140: 0.414 -> 0.3918
+    row 0.85, column 150: 0.3823 -> 0.3648
+    row 0.85, column 160: 0.3507 -> 0.3379
+    row 0.85, column 180: 0.2874 -> 0.2841
+    row 0.9, column 10: 0.3166 -> 0.3162
+    row 0.9, column 20: 0.3649 -> 0.3632
+    row 0.9, column 30: 0.4362 -> 0.4341
+    row 0.9, column 40: 0.5057 -> 0.5031
+    row 0.9, column 50: 0.5822 -> 0.5743
+    row 0.9, column 60: 0.64 -> 0.6295
+    row 0.9, column 70: 0.6954 -> 0.6868
+    row 0.9, column 80: 0.6871 -> 0.6831
+    row 0.9, column 90: 0.6534 -> 0.6432
+    row 0.9, column 100: 0.586 -> 0.564
+    row 0.9, column 110: 0.5381 -> 0.5113
+    row 0.9, column 120: 0.4567 -> 0.4265
+    row 0.9, column 130: 0.4264 -> 0.4007
+    row 0.9, column 140: 0.3962 -> 0.3749
+    row 0.9, column 150: 0.3659 -> 0.3492
+    row 0.9, column 160: 0.3356 -> 0.3234
+    row 0.9, column 180: 0.2751 -> 0.2719
+    row 0.95, column 10: 0.2921 -> 0.2918
+    row 0.95, column 20: 0.3366 -> 0.3351
+    row 0.95, column 30: 0.4024 -> 0.4006
+    row 0.95, column 40: 0.4666 -> 0.4642
+    row 0.95, column 50: 0.5372 -> 0.5299
+    row 0.95, column 60: 0.5905 -> 0.5808
+    row 0.95, column 70: 0.6416 -> 0.6337
+    row 0.95, column 80: 0.6339 -> 0.6303
+    row 0.95, column 90: 0.6029 -> 0.5934
+    row 0.95, column 100: 0.5407 -> 0.5204
+    row 0.95, column 110: 0.4965 -> 0.4717
+    row 0.95, column 120: 0.4214 -> 0.3935
+    row 0.95, column 130: 0.3934 -> 0.3697
+    row 0.95, column 140: 0.3655 -> 0.3459
+    row 0.95, column 150: 0.3376 -> 0.3222
+    row 0.95, column 160: 0.3097 -> 0.2984
+    row 0.95, column 180: 0.2538 -> 0.2508
+    row 1, column 10: 0.2534 -> 0.2531
+    row 1, column 20: 0.292 -> 0.2907
+    row 1, column 30: 0.3491 -> 0.3475
+    row 1, column 40: 0.4048 -> 0.4027
+    row 1, column 50: 0.466 -> 0.4597
+    row 1, column 60: 0.5123 -> 0.5038
+    row 1, column 70: 0.5566 -> 0.5497
+    row 1, column 80: 0.5499 -> 0.5467
+    row 1, column 90: 0.523 -> 0.5148
+    row 1, column 100: 0.4691 -> 0.4514
+    row 1, column 110: 0.4307 -> 0.4092
+    row 1, column 120: 0.3655 -> 0.3413
+    row 1, column 130: 0.3413 -> 0.3207
+    row 1, column 140: 0.3171 -> 0.3001
+    row 1, column 150: 0.2929 -> 0.2795
+    row 1, column 160: 0.2686 -> 0.2589
+    row 1, column 180: 0.2202 -> 0.2176
+2026-12-29 08:08:01  helisim_simpleRotor.hpp  type=main  dragCoefTable[]  72 cells changed
+    row 0.85, column 0: 0.0292 -> 0.029
+    row 0.85, column 10: 0.0289 -> 0.0287
+    row 0.85, column 20: 0.0284 -> 0.0282
+    row 0.85, column 30: 0.0279 -> 0.0277
+    row 0.85, column 40: 0.0278 -> 0.0276
+    row 0.85, column 50: 0.0278 -> 0.0276
+    row 0.85, column 60: 0.0278 -> 0.0276
+    row 0.85, column 70: 0.0278 -> 0.0276
+    row 0.85, column 80: 0.0278 -> 0.0276
+    row 0.85, column 90: 0.0278 -> 0.0276
+    row 0.85, column 100: 0.0278 -> 0.0276
+    row 0.85, column 110: 0.0278 -> 0.0276
+    row 0.85, column 120: 0.0283 -> 0.0281
+    row 0.85, column 130: 0.0292 -> 0.029
+    row 0.85, column 140: 0.0292 -> 0.029
+    row 0.85, column 150: 0.0292 -> 0.029
+    row 0.85, column 160: 0.0292 -> 0.029
+    row 0.85, column 180: 0.0292 -> 0.029
+    row 0.9, column 0: 0.038 -> 0.0377
+    row 0.9, column 10: 0.0375 -> 0.0373
+    row 0.9, column 20: 0.0369 -> 0.0366
+    row 0.9, column 30: 0.0362 -> 0.036
+    row 0.9, column 40: 0.0361 -> 0.0359
+    row 0.9, column 50: 0.0361 -> 0.0359
+    row 0.9, column 60: 0.0361 -> 0.0359
+    row 0.9, column 70: 0.0361 -> 0.0359
+    row 0.9, column 80: 0.0361 -> 0.0359
+    row 0.9, column 90: 0.0361 -> 0.0359
+    row 0.9, column 100: 0.0361 -> 0.0359
+    row 0.9, column 110: 0.0361 -> 0.0359
+    row 0.9, column 120: 0.0368 -> 0.0365
+    row 0.9, column 130: 0.038 -> 0.0377
+    row 0.9, column 140: 0.038 -> 0.0377
+    row 0.9, column 150: 0.038 -> 0.0377
+    row 0.9, column 160: 0.038 -> 0.0377
+    row 0.9, column 180: 0.038 -> 0.0377
+    row 0.95, column 0: 0.0526 -> 0.0523
+    row 0.95, column 10: 0.052 -> 0.0516
+    row 0.95, column 20: 0.0511 -> 0.0507
+    row 0.95, column 30: 0.0502 -> 0.0498
+    row 0.95, column 40: 0.05 -> 0.0496
+    row 0.95, column 50: 0.05 -> 0.0496
+    row 0.95, column 60: 0.05 -> 0.0496
+    row 0.95, column 70: 0.05 -> 0.0496
+    row 0.95, column 80: 0.05 -> 0.0496
+    row 0.95, column 90: 0.05 -> 0.0496
+    row 0.95, column 100: 0.05 -> 0.0496
+    row 0.95, column 110: 0.05 -> 0.0496
+    row 0.95, column 120: 0.0509 -> 0.0505
+    row 0.95, column 130: 0.0526 -> 0.0523
+    row 0.95, column 140: 0.0526 -> 0.0523
+    row 0.95, column 150: 0.0526 -> 0.0523
+    row 0.95, column 160: 0.0526 -> 0.0523
+    row 0.95, column 180: 0.0526 -> 0.0523
+    row 1, column 0: 0.076 -> 0.0755
+    row 1, column 10: 0.0751 -> 0.0745
+    row 1, column 20: 0.0738 -> 0.0732
+    row 1, column 30: 0.0725 -> 0.0719
+    row 1, column 40: 0.0722 -> 0.0717
+    row 1, column 50: 0.0722 -> 0.0717
+    row 1, column 60: 0.0722 -> 0.0717
+    row 1, column 70: 0.0722 -> 0.0717
+    row 1, column 80: 0.0722 -> 0.0717
+    row 1, column 90: 0.0722 -> 0.0717
+    row 1, column 100: 0.0722 -> 0.0717
+    row 1, column 110: 0.0722 -> 0.0717
+    row 1, column 120: 0.0735 -> 0.073
+    row 1, column 130: 0.076 -> 0.0755
+    row 1, column 140: 0.076 -> 0.0755
+    row 1, column 150: 0.076 -> 0.0755
+    row 1, column 160: 0.076 -> 0.0755
+    row 1, column 180: 0.076 -> 0.0755
+2026-12-29 08:08:01  helisim_simpleRotor.hpp  type=main  sideForceCorrection[]  7 cells changed
+    row 0, column 1: 0 -> -0.00258
+    row 40, column 1: -0.64859 -> -0.58506
+    row 70, column 1: -0.93157 -> -0.81855
+    row 90, column 1: -0.57613 -> -0.44022
+    row 100, column 1: -0.36125 -> -0.22213
+    row 120, column 1: -0.2068 -> -0.02782
+    row 130, column 1: -0.07939 -> 0.068
+
+2026-12-29 08:08:01  helisim_simpleRotor.hpp sideForceCorrection 0 kt: -0.00258 -> 0.00000, by hand, the author's
+2026-12-29 08:12:06  helisim_simpleRotor.hpp  type=main  sideForceCorrection[]  1 cell changed
+    row 0, column 1: 0 -> -0.00258
+
+2026-12-29 08:12:06  helisim_simpleRotor.hpp sideForceCorrection 0 kt: -0.00258 -> 0.00000, by hand, the author's
+2026-12-29 08:12:07  helisim_simpleRotor.hpp  type=tail  liftCoefTable[]  28 cells changed
+    row 0, column 10: -0.0833 -> -0.0835
+    row 0, column 20: -0.0997 -> -0.1001
+    row 0, column 30: -0.1051 -> -0.1054
+    row 0, column 40: -0.1079 -> -0.1083
+    row 0, column 50: -0.1096 -> -0.1104
+    row 0, column 60: -0.1105 -> -0.1116
+    row 0, column 70: -0.1035 -> -0.1044
+    row 0, column 80: -0.0943 -> -0.0948
+    row 0, column 90: -0.0761 -> -0.0779
+    row 0, column 100: -0.0538 -> -0.0593
+    row 0, column 110: -0.0217 -> -0.0313
+    row 0, column 120: 0.0005 -> -0.0173
+    row 0, column 130: 0.0282 -> 0.0084
+    row 0, column 140: 0.0086 -> -0.01
+    row 1, column 10: 0.1148 -> 0.1144
+    row 1, column 20: 0.0638 -> 0.063
+    row 1, column 30: 0.0327 -> 0.032
+    row 1, column 40: 0.0304 -> 0.0298
+    row 1, column 50: 0.0638 -> 0.0621
+    row 1, column 60: 0.0985 -> 0.0963
+    row 1, column 70: 0.1489 -> 0.1472
+    row 1, column 80: 0.2297 -> 0.2286
+    row 1, column 90: 0.3279 -> 0.3244
+    row 1, column 100: 0.4375 -> 0.4265
+    row 1, column 110: 0.5681 -> 0.5491
+    row 1, column 120: 0.6768 -> 0.6414
+    row 1, column 130: 0.8033 -> 0.7637
+    row 1, column 140: 0.7838 -> 0.7467
+2026-12-29 08:12:07  helisim_simpleRotor.hpp  type=tail  dragCoefTable[]  6 cells changed
+    row 0, column 100: 0.0342 -> 0.0343
+    row 0, column 110: 0.0357 -> 0.0358
+    row 0, column 120: 0.0365 -> 0.0366
+    row 1, column 100: 0.0319 -> 0.032
+    row 1, column 110: 0.0318 -> 0.0319
+    row 1, column 120: 0.0326 -> 0.0328
+2026-12-29 08:12:09  helisim_simpleRotor.hpp  type=main  sideForceCorrection[]  2 cells changed
+    row 0, column 1: 0 -> -0.00258
+    row 90, column 1: -0.44022 -> -0.44021
+
+2026-12-29 08:12:09  helisim_simpleRotor.hpp sideForceCorrection 0 kt: -0.00258 -> 0.00000, by hand, the author's
+2026-12-29 08:12:11  helisim_simpleRotor.hpp  type=tail  liftCoefTable[]  0 cells changed
+2026-12-29 08:12:11  helisim_simpleRotor.hpp  type=tail  dragCoefTable[]  0 cells changed
+2026-12-29 08:12:41  helisim_simpleRotor.hpp  type=main  liftCoefTable[]  44 cells changed
+    row 0.85, column 10: 0.3304 -> 0.3305
+    row 0.85, column 20: 0.3795 -> 0.3796
+    row 0.85, column 30: 0.4536 -> 0.4537
+    row 0.85, column 50: 0.6001 -> 0.6002
+    row 0.85, column 60: 0.6577 -> 0.6578
+    row 0.85, column 90: 0.6721 -> 0.672
+    row 0.85, column 100: 0.5893 -> 0.5895
+    row 0.85, column 110: 0.5342 -> 0.5344
+    row 0.85, column 120: 0.4456 -> 0.4457
+    row 0.85, column 130: 0.4187 -> 0.4188
+    row 0.85, column 140: 0.3918 -> 0.3919
+    row 0.85, column 150: 0.3648 -> 0.365
+    row 0.85, column 160: 0.3379 -> 0.338
+    row 0.85, column 180: 0.2841 -> 0.2842
+    row 0.9, column 30: 0.4341 -> 0.4342
+    row 0.9, column 50: 0.5743 -> 0.5744
+    row 0.9, column 70: 0.6868 -> 0.6869
+    row 0.9, column 90: 0.6432 -> 0.6431
+    row 0.9, column 100: 0.564 -> 0.5642
+    row 0.9, column 110: 0.5113 -> 0.5114
+    row 0.9, column 130: 0.4007 -> 0.4008
+    row 0.9, column 140: 0.3749 -> 0.375
+    row 0.9, column 150: 0.3492 -> 0.3493
+    row 0.9, column 160: 0.3234 -> 0.3235
+    row 0.9, column 180: 0.2719 -> 0.272
+    row 0.95, column 20: 0.3351 -> 0.3352
+    row 0.95, column 70: 0.6337 -> 0.6338
+    row 0.95, column 100: 0.5204 -> 0.5205
+    row 0.95, column 110: 0.4717 -> 0.4719
+    row 0.95, column 130: 0.3697 -> 0.3698
+    row 0.95, column 140: 0.3459 -> 0.346
+    row 0.95, column 150: 0.3222 -> 0.3223
+    row 0.95, column 160: 0.2984 -> 0.2985
+    row 0.95, column 180: 0.2508 -> 0.251
+    row 1, column 60: 0.5038 -> 0.5039
+    row 1, column 70: 0.5497 -> 0.5498
+    row 1, column 80: 0.5467 -> 0.5468
+    row 1, column 100: 0.4514 -> 0.4516
+    row 1, column 110: 0.4092 -> 0.4093
+    row 1, column 120: 0.3413 -> 0.3414
+    row 1, column 130: 0.3207 -> 0.3208
+    row 1, column 140: 0.3001 -> 0.3002
+    row 1, column 150: 0.2795 -> 0.2796
+    row 1, column 180: 0.2176 -> 0.2177
+2026-12-29 08:12:41  helisim_simpleRotor.hpp  type=main  dragCoefTable[]  0 cells changed
+2026-12-29 08:12:42  helisim_simpleRotor.hpp  type=main  sideForceCorrection[]  6 cells changed
+    row 0, column 1: 0 -> -0.00258
+    row 40, column 1: -0.58506 -> -0.58507
+    row 90, column 1: -0.44021 -> -0.44006
+    row 100, column 1: -0.22213 -> -0.22245
+    row 120, column 1: -0.02782 -> -0.02804
+    row 130, column 1: 0.068 -> 0.0677
+
+2026-12-29 08:12:42  helisim_simpleRotor.hpp sideForceCorrection 0 kt: -0.00258 -> 0.00000, by hand, the author's
+2026-12-29 08:12:43  helisim_simpleRotor.hpp  type=tail  liftCoefTable[]  14 cells changed
+    row 0, column 10: -0.0835 -> -0.0834
+    row 0, column 20: -0.1001 -> -0.1
+    row 0, column 100: -0.0593 -> -0.0592
+    row 0, column 110: -0.0313 -> -0.0312
+    row 0, column 120: -0.0173 -> -0.0172
+    row 0, column 130: 0.0084 -> 0.0085
+    row 0, column 140: -0.01 -> -0.0099
+    row 1, column 10: 0.1144 -> 0.1147
+    row 1, column 20: 0.063 -> 0.0632
+    row 1, column 30: 0.032 -> 0.0321
+    row 1, column 110: 0.5491 -> 0.5492
+    row 1, column 120: 0.6414 -> 0.6415
+    row 1, column 130: 0.7637 -> 0.7638
+    row 1, column 140: 0.7467 -> 0.7469
+2026-12-29 08:12:43  helisim_simpleRotor.hpp  type=tail  dragCoefTable[]  0 cells changed
+2026-12-29 09:46:26  helisim_simpleRotor.hpp  type=main  liftCoefTable[]  46 cells changed
+    row 0, column 90: 0.0712 -> 0.0713
+    row 0, column 100: 0.0625 -> 0.0626
+    row 0, column 110: 0.0566 -> 0.0568
+    row 0, column 120: 0.0472 -> 0.0474
+    row 0, column 130: 0.0444 -> 0.0447
+    row 0, column 140: 0.0415 -> 0.0419
+    row 0, column 150: 0.0387 -> 0.0392
+    row 0, column 160: 0.0358 -> 0.0365
+    row 0, column 180: 0.0301 -> 0.031
+    row 0.85, column 90: 0.672 -> 0.6723
+    row 0.85, column 100: 0.5895 -> 0.5902
+    row 0.85, column 110: 0.5344 -> 0.5356
+    row 0.85, column 120: 0.4457 -> 0.4474
+    row 0.85, column 130: 0.4188 -> 0.4215
+    row 0.85, column 140: 0.3919 -> 0.3956
+    row 0.85, column 150: 0.365 -> 0.3697
+    row 0.85, column 160: 0.338 -> 0.3439
+    row 0.85, column 180: 0.2842 -> 0.2921
+    row 0.9, column 90: 0.6431 -> 0.6433
+    row 0.9, column 100: 0.5642 -> 0.5648
+    row 0.9, column 110: 0.5114 -> 0.5126
+    row 0.9, column 120: 0.4265 -> 0.4281
+    row 0.9, column 130: 0.4008 -> 0.4034
+    row 0.9, column 140: 0.375 -> 0.3786
+    row 0.9, column 150: 0.3493 -> 0.3538
+    row 0.9, column 160: 0.3235 -> 0.3291
+    row 0.9, column 180: 0.272 -> 0.2795
+    row 0.95, column 50: 0.5299 -> 0.53
+    row 0.95, column 90: 0.5934 -> 0.5936
+    row 0.95, column 100: 0.5205 -> 0.5211
+    row 0.95, column 110: 0.4719 -> 0.473
+    row 0.95, column 120: 0.3935 -> 0.395
+    row 0.95, column 130: 0.3698 -> 0.3722
+    row 0.95, column 140: 0.346 -> 0.3493
+    row 0.95, column 150: 0.3223 -> 0.3265
+    row 0.95, column 160: 0.2985 -> 0.3036
+    row 0.95, column 180: 0.251 -> 0.2579
+    row 1, column 90: 0.5148 -> 0.5149
+    row 1, column 100: 0.4516 -> 0.4521
+    row 1, column 110: 0.4093 -> 0.4103
+    row 1, column 120: 0.3414 -> 0.3427
+    row 1, column 130: 0.3208 -> 0.3229
+    row 1, column 140: 0.3002 -> 0.3031
+    row 1, column 150: 0.2796 -> 0.2832
+    row 1, column 160: 0.2589 -> 0.2634
+    row 1, column 180: 0.2177 -> 0.2238
+2026-12-29 09:46:26  helisim_simpleRotor.hpp  type=main  dragCoefTable[]  0 cells changed
+2026-12-29 09:46:27  helisim_simpleRotor.hpp  type=main  sideForceCorrection[]  7 cells changed
+    row 0, column 1: 0 -> -0.00255
+    row 40, column 1: -0.58507 -> -0.58536
+    row 70, column 1: -0.81855 -> -0.81832
+    row 90, column 1: -0.44006 -> -0.43907
+    row 100, column 1: -0.22245 -> -0.22117
+    row 120, column 1: -0.02804 -> -0.02767
+    row 130, column 1: 0.0677 -> 0.06723
+
+2026-12-29 09:46:27  helisim_simpleRotor.hpp sideForceCorrection 0 kt: -0.00255 -> 0.00000, by hand, the author's
+2026-12-29 09:46:28  helisim_simpleRotor.hpp  type=tail  liftCoefTable[]  12 cells changed
+    row 0, column 90: -0.0779 -> -0.0778
+    row 0, column 100: -0.0592 -> -0.0591
+    row 0, column 110: -0.0312 -> -0.0308
+    row 0, column 120: -0.0172 -> -0.0162
+    row 0, column 130: 0.0085 -> 0.0105
+    row 0, column 140: -0.0099 -> -0.0065
+    row 1, column 90: 0.3244 -> 0.3245
+    row 1, column 100: 0.4265 -> 0.4269
+    row 1, column 110: 0.5492 -> 0.5501
+    row 1, column 120: 0.6415 -> 0.6435
+    row 1, column 130: 0.7638 -> 0.7679
+    row 1, column 140: 0.7469 -> 0.7536
+2026-12-29 09:46:28  helisim_simpleRotor.hpp  type=tail  dragCoefTable[]  0 cells changed
+2026-12-29 09:46:29  helisim_simpleRotor.hpp  type=main  sideForceCorrection[]  1 cell changed
+    row 0, column 1: 0 -> -0.00255
+
+2026-12-29 09:46:29  helisim_simpleRotor.hpp sideForceCorrection 0 kt: -0.00255 -> 0.00000, by hand, the author's
+2026-12-29 09:46:31  helisim_simpleRotor.hpp  type=tail  liftCoefTable[]  0 cells changed
+2026-12-29 09:46:31  helisim_simpleRotor.hpp  type=tail  dragCoefTable[]  0 cells changed
+
+2026-12-29 09:48:23  BY HAND: zc01_ratefit.txt's tables, which ratefit.py did not write: on the floor forward 73 for 74 at 60 kt, aft 67 for 69 in the hover, left 79 for 92 at 125
+2026-12-29 09:48:23  helisim_simpleRotor.hpp  type=main  pitchLiftCoefTable[]  40 cells changed
+    row 0, column 0: [0.0285, 0.005] -> [0.0289, 0.005]
+    row 0, column 20: [0.0258, 0.005] -> [0.0225, 0.005]
+    row 0, column 40: [0.0375, 0.005] -> [0.04, 0.005]
+    row 0, column 60: [0.0578, 0.0109] -> [0.0803, 0.01]
+    row 0, column 80: [0.0721, 0.0168] -> [0.1119, 0.0171]
+    row 0, column 100: [0.0831, 0.0224] -> [0.1218, 0.0289]
+    row 0, column 115: [0.0844, 0.024] -> [0.1058, 0.0393]
+    row 0, column 125: [0.0788, 0.0244] -> [0.0855, 0.0467]
+    row 0.25, column 0: [0.0267, 0.005] -> [0.0249, 0.005]
+    row 0.25, column 20: [0.0334, 0.005] -> [0.0342, 0.005]
+    row 0.25, column 40: [0.054, 0.005] -> [0.0616, 0.005]
+    row 0.25, column 60: [0.0693, 0.0062] -> [0.0947, 0.0054]
+    row 0.25, column 80: [0.0758, 0.0133] -> [0.121, 0.0136]
+    row 0.25, column 100: [0.0807, 0.0229] -> [0.1253, 0.0294]
+    row 0.25, column 115: [0.0795, 0.0276] -> [0.1065, 0.0425]
+    row 0.25, column 125: [0.0741, 0.0287] -> [0.0866, 0.0507]
+    row 0.5, column 0: [0.0248, 0.005] -> [0.0222, 0.005]
+    row 0.5, column 20: [0.051, 0.005] -> [0.0559, 0.005]
+    row 0.5, column 40: [0.0754, 0.005] -> [0.0867, 0.005]
+    row 0.5, column 60: [0.079, 0.005] -> [0.1084, 0.005]
+    row 0.5, column 80: [0.0702, 0.0071] -> [0.123, 0.0072]
+    row 0.5, column 100: [0.0619, 0.0207] -> [0.119, 0.0269]
+    row 0.5, column 115: [0.0569, 0.0316] -> [0.1007, 0.0447]
+    row 0.5, column 125: [0.0543, 0.0367] -> [0.0825, 0.0555]
+    row 0.7, column 0: [0.0276, 0.005] -> [0.0254, 0.005]
+    row 0.7, column 20: [0.0672, 0.005] -> [0.0761, 0.005]
+    row 0.7, column 40: [0.0898, 0.005] -> [0.1064, 0.005]
+    row 0.7, column 60: [0.0807, 0.005] -> [0.119, 0.005]
+    row 0.7, column 80: [0.0602, 0.006] -> [0.1227, 0.0051]
+    row 0.7, column 100: [0.0481, 0.0168] -> [0.1124, 0.0219]
+    row 0.7, column 115: [0.0439, 0.0276] -> [0.0949, 0.0417]
+    row 0.7, column 125: [0.045, 0.0368] -> [0.0783, 0.0553]
+    row 0.85, column 0: [0.0313, 0.005] -> [0.0311, 0.005]
+    row 0.85, column 20: [0.0766, 0.005] -> [0.0874, 0.005]
+    row 0.85, column 40: [0.0935, 0.005] -> [0.1161, 0.005]
+    row 0.85, column 60: [0.0723, 0.005] -> [0.1248, 0.005]
+    row 0.85, column 80: [0.0528, 0.0139] -> [0.1226, 0.013]
+    row 0.85, column 100: [0.0438, 0.026] -> [0.1098, 0.0257]
+    row 0.85, column 115: [0.0424, 0.0312] -> [0.0927, 0.038]
+    row 0.85, column 125: [0.0445, 0.035] -> [0.0768, 0.0509]
+2026-12-29 09:48:23  helisim_simpleRotor.hpp  type=main  rollLiftCoefTable[]  38 cells changed
+    row 0, column 0: [0.0057, 0.027] -> [0.006, 0.0265]
+    row 0, column 20: [0.0051, 0.0292] -> [0.0054, 0.0293]
+    row 0, column 60: [0.0059, 0.0328] -> [0.006, 0.0325]
+    row 0, column 100: [0.005, 0.0322] -> [0.005, 0.0324]
+    row 0, column 115: [0.005, 0.0348] -> [0.005, 0.033]
+    row 0, column 125: [0.005, 0.0412] -> [0.005, 0.0374]
+    row 0.25, column 0: [0.0067, 0.0284] -> [0.0069, 0.0281]
+    row 0.25, column 20: [0.0071, 0.0315] -> [0.0072, 0.0316]
+    row 0.25, column 40: [0.0086, 0.0336] -> [0.0082, 0.0337]
+    row 0.25, column 60: [0.0088, 0.0346] -> [0.0084, 0.0346]
+    row 0.25, column 80: [0.0076, 0.0357] -> [0.0071, 0.0354]
+    row 0.25, column 100: [0.005, 0.0353] -> [0.005, 0.0355]
+    row 0.25, column 115: [0.005, 0.0342] -> [0.005, 0.0344]
+    row 0.25, column 125: [0.005, 0.0364] -> [0.005, 0.0358]
+    row 0.5, column 0: [0.0079, 0.0302] -> [0.0079, 0.0301]
+    row 0.5, column 20: [0.0094, 0.0332] -> [0.0092, 0.0334]
+    row 0.5, column 40: [0.0136, 0.0372] -> [0.0135, 0.0375]
+    row 0.5, column 60: [0.0208, 0.0443] -> [0.0207, 0.0446]
+    row 0.5, column 80: [0.0201, 0.0481] -> [0.0197, 0.048]
+    row 0.5, column 100: [0.008, 0.0427] -> [0.0062, 0.0408]
+    row 0.5, column 115: [0.005, 0.0382] -> [0.005, 0.0377]
+    row 0.5, column 125: [0.005, 0.0369] -> [0.005, 0.0368]
+    row 0.7, column 0: [0.0077, 0.0319] -> [0.0073, 0.0318]
+    row 0.7, column 20: [0.0139, 0.0361] -> [0.0139, 0.0363]
+    row 0.7, column 40: [0.0255, 0.0437] -> [0.0259, 0.0442]
+    row 0.7, column 60: [0.0366, 0.0545] -> [0.0371, 0.0551]
+    row 0.7, column 80: [0.0401, 0.0638] -> [0.0389, 0.0639]
+    row 0.7, column 100: [0.0333, 0.0656] -> [0.0277, 0.0624]
+    row 0.7, column 115: [0.0204, 0.0575] -> [0.0116, 0.0509]
+    row 0.7, column 125: [0.005, 0.0445] -> [0.005, 0.0401]
+    row 0.85, column 0: [0.0094, 0.0365] -> [0.009, 0.0362]
+    row 0.85, column 20: [0.0195, 0.0396] -> [0.0197, 0.0399]
+    row 0.85, column 40: [0.0333, 0.0462] -> [0.0341, 0.0469]
+    row 0.85, column 60: [0.0476, 0.0577] -> [0.0479, 0.0587]
+    row 0.85, column 80: [0.0544, 0.0689] -> [0.0509, 0.0701]
+    row 0.85, column 100: [0.0491, 0.0737] -> [0.0418, 0.0742]
+    row 0.85, column 115: [0.0366, 0.0726] -> [0.0279, 0.068]
+    row 0.85, column 125: [0.0225, 0.068] -> [0.0145, 0.0574]
+2026-12-29 09:48:27  helisim_simpleRotor.hpp  type=main  liftCoefTable[]  81 cells changed
+    row 0, column 30: 0.0481 -> 0.048
+    row 0, column 40: 0.0557 -> 0.0556
+    row 0, column 50: 0.0636 -> 0.0634
+    row 0, column 60: 0.0697 -> 0.0693
+    row 0, column 70: 0.0761 -> 0.0755
+    row 0, column 80: 0.0757 -> 0.0755
+    row 0, column 90: 0.0713 -> 0.0714
+    row 0, column 100: 0.0626 -> 0.0631
+    row 0, column 110: 0.0568 -> 0.058
+    row 0, column 120: 0.0474 -> 0.0493
+    row 0, column 130: 0.0447 -> 0.0471
+    row 0, column 140: 0.0419 -> 0.0448
+    row 0, column 150: 0.0392 -> 0.0426
+    row 0, column 160: 0.0365 -> 0.0404
+    row 0, column 180: 0.031 -> 0.0359
+    row 0.85, column 10: 0.3305 -> 0.3304
+    row 0.85, column 20: 0.3796 -> 0.3793
+    row 0.85, column 30: 0.4537 -> 0.4532
+    row 0.85, column 40: 0.5257 -> 0.5248
+    row 0.85, column 50: 0.6002 -> 0.5977
+    row 0.85, column 60: 0.6578 -> 0.6538
+    row 0.85, column 70: 0.7177 -> 0.7124
+    row 0.85, column 80: 0.7138 -> 0.7121
+    row 0.85, column 90: 0.6723 -> 0.6736
+    row 0.85, column 100: 0.5902 -> 0.5953
+    row 0.85, column 110: 0.5356 -> 0.5474
+    row 0.85, column 120: 0.4474 -> 0.4653
+    row 0.85, column 130: 0.4215 -> 0.4441
+    row 0.85, column 140: 0.3956 -> 0.423
+    row 0.85, column 150: 0.3697 -> 0.4018
+    row 0.85, column 160: 0.3439 -> 0.3807
+    row 0.85, column 180: 0.2921 -> 0.3384
+    row 0.9, column 20: 0.3632 -> 0.363
+    row 0.9, column 30: 0.4342 -> 0.4337
+    row 0.9, column 40: 0.5031 -> 0.5022
+    row 0.9, column 50: 0.5744 -> 0.572
+    row 0.9, column 60: 0.6295 -> 0.6257
+    row 0.9, column 70: 0.6869 -> 0.6818
+    row 0.9, column 80: 0.6831 -> 0.6815
+    row 0.9, column 90: 0.6433 -> 0.6447
+    row 0.9, column 100: 0.5648 -> 0.5697
+    row 0.9, column 110: 0.5126 -> 0.5238
+    row 0.9, column 120: 0.4281 -> 0.4453
+    row 0.9, column 130: 0.4034 -> 0.425
+    row 0.9, column 140: 0.3786 -> 0.4048
+    row 0.9, column 150: 0.3538 -> 0.3845
+    row 0.9, column 160: 0.3291 -> 0.3643
+    row 0.9, column 180: 0.2795 -> 0.3238
+    row 0.95, column 10: 0.2918 -> 0.2917
+    row 0.95, column 20: 0.3352 -> 0.335
+    row 0.95, column 30: 0.4006 -> 0.4001
+    row 0.95, column 40: 0.4642 -> 0.4634
+    row 0.95, column 50: 0.53 -> 0.5278
+    row 0.95, column 60: 0.5808 -> 0.5773
+    row 0.95, column 70: 0.6338 -> 0.629
+    row 0.95, column 80: 0.6303 -> 0.6288
+    row 0.95, column 90: 0.5936 -> 0.5948
+    row 0.95, column 100: 0.5211 -> 0.5257
+    row 0.95, column 110: 0.473 -> 0.4833
+    row 0.95, column 120: 0.395 -> 0.4109
+    row 0.95, column 130: 0.3722 -> 0.3922
+    row 0.95, column 140: 0.3493 -> 0.3735
+    row 0.95, column 150: 0.3265 -> 0.3548
+    row 0.95, column 160: 0.3036 -> 0.3361
+    row 0.95, column 180: 0.2579 -> 0.2988
+    row 1, column 20: 0.2907 -> 0.2906
+    row 1, column 30: 0.3475 -> 0.3471
+    row 1, column 40: 0.4027 -> 0.402
+    row 1, column 50: 0.4597 -> 0.4579
+    row 1, column 60: 0.5039 -> 0.5008
+    row 1, column 70: 0.5498 -> 0.5457
+    row 1, column 80: 0.5468 -> 0.5455
+    row 1, column 90: 0.5149 -> 0.516
+    row 1, column 100: 0.4521 -> 0.456
+    row 1, column 110: 0.4103 -> 0.4193
+    row 1, column 120: 0.3427 -> 0.3564
+    row 1, column 130: 0.3229 -> 0.3402
+    row 1, column 140: 0.3031 -> 0.324
+    row 1, column 150: 0.2832 -> 0.3078
+    row 1, column 160: 0.2634 -> 0.2916
+    row 1, column 180: 0.2238 -> 0.2592
+2026-12-29 09:48:27  helisim_simpleRotor.hpp  type=main  dragCoefTable[]  0 cells changed
+2026-12-29 09:48:28  helisim_simpleRotor.hpp  type=main  sideForceCorrection[]  7 cells changed
+    row 0, column 1: 0 -> -0.00312
+    row 40, column 1: -0.58536 -> -0.58272
+    row 70, column 1: -0.81832 -> -0.81463
+    row 90, column 1: -0.43907 -> -0.44622
+    row 100, column 1: -0.22117 -> -0.24195
+    row 120, column 1: -0.02767 -> -0.08487
+    row 130, column 1: 0.06723 -> -0.00154
+
+2026-12-29 09:48:28  helisim_simpleRotor.hpp sideForceCorrection 0 kt: -0.00312 -> 0.00000, by hand, the author's
+2026-12-29 09:48:29  helisim_simpleRotor.hpp  type=tail  liftCoefTable[]  44 cells changed
+    row -1, column 0: -0.2915 -> -0.2914
+    row -1, column 10: -0.2814 -> -0.2813
+    row -1, column 20: -0.2632 -> -0.2631
+    row -1, column 30: -0.2428 -> -0.2427
+    row -1, column 40: -0.2463 -> -0.2462
+    row -1, column 50: -0.2829 -> -0.2828
+    row -1, column 60: -0.3195 -> -0.3194
+    row -1, column 70: -0.356 -> -0.3559
+    row -1, column 80: -0.4182 -> -0.4181
+    row -1, column 90: -0.4802 -> -0.48
+    row -1, column 100: -0.545 -> -0.5448
+    row -1, column 110: -0.6116 -> -0.6114
+    row -1, column 120: -0.6759 -> -0.6757
+    row -1, column 130: -0.7468 -> -0.7465
+    row -1, column 140: -0.7666 -> -0.7663
+    row 0, column 10: -0.0834 -> -0.0835
+    row 0, column 20: -0.1 -> -0.1002
+    row 0, column 30: -0.1054 -> -0.1055
+    row 0, column 40: -0.1083 -> -0.1084
+    row 0, column 50: -0.1104 -> -0.1106
+    row 0, column 60: -0.1116 -> -0.112
+    row 0, column 70: -0.1044 -> -0.1049
+    row 0, column 80: -0.0948 -> -0.095
+    row 0, column 90: -0.0778 -> -0.0777
+    row 0, column 100: -0.0591 -> -0.0578
+    row 0, column 110: -0.0308 -> -0.0268
+    row 0, column 120: -0.0162 -> -0.0062
+    row 0, column 130: 0.0105 -> 0.0265
+    row 0, column 140: -0.0065 -> 0.0169
+    row 1, column 0: 0.2207 -> 0.2206
+    row 1, column 10: 0.1147 -> 0.1143
+    row 1, column 20: 0.0632 -> 0.0628
+    row 1, column 30: 0.0321 -> 0.0318
+    row 1, column 40: 0.0298 -> 0.0295
+    row 1, column 50: 0.0621 -> 0.0616
+    row 1, column 60: 0.0963 -> 0.0955
+    row 1, column 70: 0.1472 -> 0.146
+    row 1, column 80: 0.2286 -> 0.228
+    row 1, column 90: 0.3245 -> 0.3247
+    row 1, column 100: 0.4269 -> 0.4291
+    row 1, column 110: 0.5501 -> 0.5577
+    row 1, column 120: 0.6435 -> 0.6634
+    row 1, column 130: 0.7679 -> 0.7996
+    row 1, column 140: 0.7536 -> 0.8002
+2026-12-29 09:48:29  helisim_simpleRotor.hpp  type=tail  dragCoefTable[]  1 cell changed
+    row 0, column 120: 0.0366 -> 0.0365
+2026-12-29 09:48:30  helisim_simpleRotor.hpp  type=main  sideForceCorrection[]  2 cells changed
+    row 0, column 1: 0 -> -0.00312
+    row 70, column 1: -0.81463 -> -0.81462
+
+2026-12-29 09:48:30  helisim_simpleRotor.hpp sideForceCorrection 0 kt: -0.00312 -> 0.00000, by hand, the author's
+2026-12-29 09:48:32  helisim_simpleRotor.hpp  type=tail  liftCoefTable[]  6 cells changed
+    row 0, column 120: -0.0062 -> -0.0061
+    row 1, column 30: 0.0318 -> 0.0317
+    row 1, column 80: 0.228 -> 0.2281
+    row 1, column 110: 0.5577 -> 0.5578
+    row 1, column 130: 0.7996 -> 0.7995
+    row 1, column 140: 0.8002 -> 0.8001
+2026-12-29 09:48:32  helisim_simpleRotor.hpp  type=tail  dragCoefTable[]  0 cells changed
+2026-12-29 09:48:37  helisim_simpleRotor.hpp  type=main  liftCoefTable[]  21 cells changed
+    row 0.85, column 40: 0.5248 -> 0.5247
+    row 0.85, column 120: 0.4653 -> 0.4652
+    row 0.85, column 150: 0.4018 -> 0.4019
+    row 0.85, column 160: 0.3807 -> 0.3809
+    row 0.85, column 180: 0.3384 -> 0.3387
+    row 0.9, column 80: 0.6815 -> 0.6814
+    row 0.9, column 110: 0.5238 -> 0.5239
+    row 0.9, column 120: 0.4453 -> 0.4452
+    row 0.9, column 150: 0.3845 -> 0.3847
+    row 0.9, column 160: 0.3643 -> 0.3645
+    row 0.9, column 180: 0.3238 -> 0.3241
+    row 0.95, column 110: 0.4833 -> 0.4834
+    row 0.95, column 120: 0.4109 -> 0.4108
+    row 0.95, column 150: 0.3548 -> 0.3549
+    row 0.95, column 160: 0.3361 -> 0.3363
+    row 0.95, column 180: 0.2988 -> 0.2991
+    row 1, column 80: 0.5455 -> 0.5454
+    row 1, column 120: 0.3564 -> 0.3563
+    row 1, column 150: 0.3078 -> 0.3079
+    row 1, column 160: 0.2916 -> 0.2917
+    row 1, column 180: 0.2592 -> 0.2594
+2026-12-29 09:48:37  helisim_simpleRotor.hpp  type=main  dragCoefTable[]  0 cells changed
+2026-12-29 09:48:37  helisim_simpleRotor.hpp  type=main  sideForceCorrection[]  5 cells changed
+    row 0, column 1: 0 -> -0.00312
+    row 40, column 1: -0.58272 -> -0.58241
+    row 70, column 1: -0.81462 -> -0.81463
+    row 120, column 1: -0.08487 -> -0.08468
+    row 130, column 1: -0.00154 -> -0.00153
+
+2026-12-29 09:48:37  helisim_simpleRotor.hpp sideForceCorrection 0 kt: -0.00312 -> 0.00000, by hand, the author's
+2026-12-29 09:48:39  helisim_simpleRotor.hpp  type=tail  liftCoefTable[]  3 cells changed
+    row 0, column 120: -0.0061 -> -0.0062
+    row 1, column 40: 0.0295 -> 0.0294
+    row 1, column 120: 0.6634 -> 0.6633
+2026-12-29 09:48:39  helisim_simpleRotor.hpp  type=tail  dragCoefTable[]  0 cells changed
+
+2026-12-29 09:56:12  BY HAND: the aft cells made even with speed, in place of ones that hit 98 deg/s at half a second and sagged
+2026-12-29 09:56:12  helisim_simpleRotor.hpp  type=main  pitchLiftCoefTable[]  40 cells changed
+    row 0, column 0: [0.0289, 0.005] -> [0.028, 0.005]
+    row 0, column 20: [0.0225, 0.005] -> [0.034, 0.005]
+    row 0, column 40: [0.04, 0.005] -> [0.044, 0.005]
+    row 0, column 60: [0.0803, 0.01] -> [0.053, 0.01]
+    row 0, column 80: [0.1119, 0.0171] -> [0.06, 0.0171]
+    row 0, column 100: [0.1218, 0.0289] -> [0.07, 0.0289]
+    row 0, column 115: [0.1058, 0.0393] -> [0.088, 0.0393]
+    row 0, column 125: [0.0855, 0.0467] -> [0.1, 0.0467]
+    row 0.25, column 0: [0.0249, 0.005] -> [0.032, 0.005]
+    row 0.25, column 20: [0.0342, 0.005] -> [0.038, 0.005]
+    row 0.25, column 40: [0.0616, 0.005] -> [0.05, 0.005]
+    row 0.25, column 60: [0.0947, 0.0054] -> [0.0565, 0.0054]
+    row 0.25, column 80: [0.121, 0.0136] -> [0.06, 0.0136]
+    row 0.25, column 100: [0.1253, 0.0294] -> [0.065, 0.0294]
+    row 0.25, column 115: [0.1065, 0.0425] -> [0.074, 0.0425]
+    row 0.25, column 125: [0.0866, 0.0507] -> [0.08, 0.0507]
+    row 0.5, column 0: [0.0222, 0.005] -> [0.036, 0.005]
+    row 0.5, column 20: [0.0559, 0.005] -> [0.042, 0.005]
+    row 0.5, column 40: [0.0867, 0.005] -> [0.056, 0.005]
+    row 0.5, column 60: [0.1084, 0.005] -> [0.06, 0.005]
+    row 0.5, column 80: [0.123, 0.0072] -> [0.06, 0.0072]
+    row 0.5, column 100: [0.119, 0.0269] -> [0.06, 0.0269]
+    row 0.5, column 115: [0.1007, 0.0447] -> [0.06, 0.0447]
+    row 0.5, column 125: [0.0825, 0.0555] -> [0.06, 0.0555]
+    row 0.7, column 0: [0.0254, 0.005] -> [0.036, 0.005]
+    row 0.7, column 20: [0.0761, 0.005] -> [0.042, 0.005]
+    row 0.7, column 40: [0.1064, 0.005] -> [0.056, 0.005]
+    row 0.7, column 60: [0.119, 0.005] -> [0.06, 0.005]
+    row 0.7, column 80: [0.1227, 0.0051] -> [0.06, 0.0051]
+    row 0.7, column 100: [0.1124, 0.0219] -> [0.06, 0.0219]
+    row 0.7, column 115: [0.0949, 0.0417] -> [0.06, 0.0417]
+    row 0.7, column 125: [0.0783, 0.0553] -> [0.06, 0.0553]
+    row 0.85, column 0: [0.0311, 0.005] -> [0.036, 0.005]
+    row 0.85, column 20: [0.0874, 0.005] -> [0.042, 0.005]
+    row 0.85, column 40: [0.1161, 0.005] -> [0.056, 0.005]
+    row 0.85, column 60: [0.1248, 0.005] -> [0.06, 0.005]
+    row 0.85, column 80: [0.1226, 0.013] -> [0.06, 0.013]
+    row 0.85, column 100: [0.1098, 0.0257] -> [0.06, 0.0257]
+    row 0.85, column 115: [0.0927, 0.038] -> [0.06, 0.038]
+    row 0.85, column 125: [0.0768, 0.0509] -> [0.06, 0.0509]
+2026-12-29 09:56:18  helisim_simpleRotor.hpp  type=main  liftCoefTable[]  43 cells changed
+    row 0, column 20: 0.0402 -> 0.0403
+    row 0, column 30: 0.048 -> 0.0482
+    row 0, column 40: 0.0556 -> 0.0559
+    row 0, column 50: 0.0634 -> 0.0639
+    row 0, column 60: 0.0693 -> 0.0701
+    row 0, column 70: 0.0755 -> 0.0764
+    row 0, column 80: 0.0755 -> 0.0757
+    row 0.85, column 10: 0.3304 -> 0.3306
+    row 0.85, column 20: 0.3793 -> 0.3801
+    row 0.85, column 30: 0.4532 -> 0.4546
+    row 0.85, column 40: 0.5247 -> 0.5272
+    row 0.85, column 50: 0.5977 -> 0.6024
+    row 0.85, column 60: 0.6538 -> 0.6609
+    row 0.85, column 70: 0.7124 -> 0.7209
+    row 0.85, column 80: 0.7121 -> 0.7145
+    row 0.85, column 90: 0.6736 -> 0.6735
+    row 0.9, column 10: 0.3162 -> 0.3164
+    row 0.9, column 20: 0.363 -> 0.3638
+    row 0.9, column 30: 0.4337 -> 0.435
+    row 0.9, column 40: 0.5022 -> 0.5045
+    row 0.9, column 50: 0.572 -> 0.5765
+    row 0.9, column 60: 0.6257 -> 0.6325
+    row 0.9, column 70: 0.6818 -> 0.6899
+    row 0.9, column 80: 0.6814 -> 0.6838
+    row 0.9, column 90: 0.6447 -> 0.6446
+    row 0.95, column 10: 0.2917 -> 0.2919
+    row 0.95, column 20: 0.335 -> 0.3357
+    row 0.95, column 30: 0.4001 -> 0.4014
+    row 0.95, column 40: 0.4634 -> 0.4655
+    row 0.95, column 50: 0.5278 -> 0.5319
+    row 0.95, column 60: 0.5773 -> 0.5836
+    row 0.95, column 70: 0.629 -> 0.6366
+    row 0.95, column 80: 0.6288 -> 0.6309
+    row 0.95, column 90: 0.5948 -> 0.5947
+    row 1, column 10: 0.2531 -> 0.2532
+    row 1, column 20: 0.2906 -> 0.2912
+    row 1, column 30: 0.3471 -> 0.3482
+    row 1, column 40: 0.402 -> 0.4038
+    row 1, column 50: 0.4579 -> 0.4614
+    row 1, column 60: 0.5008 -> 0.5063
+    row 1, column 70: 0.5457 -> 0.5522
+    row 1, column 80: 0.5454 -> 0.5473
+    row 1, column 90: 0.516 -> 0.5159
+2026-12-29 09:56:18  helisim_simpleRotor.hpp  type=main  dragCoefTable[]  0 cells changed
+2026-12-29 09:56:18  helisim_simpleRotor.hpp  type=main  sideForceCorrection[]  4 cells changed
+    row 0, column 1: 0 -> -0.0028
+    row 40, column 1: -0.58241 -> -0.5848
+    row 70, column 1: -0.81463 -> -0.82148
+    row 90, column 1: -0.44622 -> -0.44611
+
+2026-12-29 09:56:18  helisim_simpleRotor.hpp sideForceCorrection 0 kt: -0.00280 -> 0.00000, by hand, the author's
+2026-12-29 09:56:20  helisim_simpleRotor.hpp  type=tail  liftCoefTable[]  42 cells changed
+    row -1, column 0: -0.2914 -> -0.2915
+    row -1, column 10: -0.2813 -> -0.2814
+    row -1, column 20: -0.2631 -> -0.2632
+    row -1, column 30: -0.2427 -> -0.2428
+    row -1, column 40: -0.2462 -> -0.2463
+    row -1, column 50: -0.2828 -> -0.2829
+    row -1, column 60: -0.3194 -> -0.3196
+    row -1, column 70: -0.3559 -> -0.3561
+    row -1, column 80: -0.4181 -> -0.4183
+    row -1, column 90: -0.48 -> -0.4802
+    row -1, column 100: -0.5448 -> -0.5451
+    row -1, column 110: -0.6114 -> -0.6117
+    row -1, column 120: -0.6757 -> -0.676
+    row -1, column 130: -0.7465 -> -0.7469
+    row -1, column 140: -0.7663 -> -0.7667
+    row 0, column 10: -0.0835 -> -0.0833
+    row 0, column 20: -0.1002 -> -0.0999
+    row 0, column 30: -0.1055 -> -0.1052
+    row 0, column 40: -0.1084 -> -0.1081
+    row 0, column 50: -0.1106 -> -0.1102
+    row 0, column 60: -0.112 -> -0.1113
+    row 0, column 70: -0.1049 -> -0.1041
+    row 0, column 80: -0.095 -> -0.0947
+    row 0, column 90: -0.0777 -> -0.0776
+    row 0, column 120: -0.0062 -> -0.0061
+    row 0, column 130: 0.0265 -> 0.0266
+    row 0, column 140: 0.0169 -> 0.017
+    row 1, column 0: 0.2206 -> 0.2207
+    row 1, column 10: 0.1143 -> 0.1148
+    row 1, column 20: 0.0628 -> 0.0634
+    row 1, column 30: 0.0317 -> 0.0324
+    row 1, column 40: 0.0294 -> 0.0302
+    row 1, column 50: 0.0616 -> 0.0626
+    row 1, column 60: 0.0955 -> 0.097
+    row 1, column 70: 0.146 -> 0.1478
+    row 1, column 80: 0.2281 -> 0.2289
+    row 1, column 90: 0.3247 -> 0.3249
+    row 1, column 100: 0.4291 -> 0.4295
+    row 1, column 110: 0.5578 -> 0.5582
+    row 1, column 120: 0.6633 -> 0.6639
+    row 1, column 130: 0.7995 -> 0.8001
+    row 1, column 140: 0.8001 -> 0.8007
+2026-12-29 09:56:20  helisim_simpleRotor.hpp  type=tail  dragCoefTable[]  0 cells changed
+2026-12-29 09:56:22  helisim_simpleRotor.hpp  type=main  sideForceCorrection[]  2 cells changed
+    row 0, column 1: 0 -> -0.0028
+    row 70, column 1: -0.82148 -> -0.82149
+
+2026-12-29 09:56:22  helisim_simpleRotor.hpp sideForceCorrection 0 kt: -0.00280 -> 0.00000, by hand, the author's
+2026-12-29 09:56:23  helisim_simpleRotor.hpp  type=tail  liftCoefTable[]  11 cells changed
+    row 0, column 90: -0.0776 -> -0.0777
+    row 1, column 10: 0.1148 -> 0.1147
+    row 1, column 20: 0.0634 -> 0.0633
+    row 1, column 30: 0.0324 -> 0.0323
+    row 1, column 40: 0.0302 -> 0.0301
+    row 1, column 60: 0.097 -> 0.0971
+    row 1, column 70: 0.1478 -> 0.1479
+    row 1, column 80: 0.2289 -> 0.2288
+    row 1, column 120: 0.6639 -> 0.6638
+    row 1, column 130: 0.8001 -> 0.8002
+    row 1, column 140: 0.8007 -> 0.8008
+2026-12-29 09:56:23  helisim_simpleRotor.hpp  type=tail  dragCoefTable[]  0 cells changed
+2026-12-29 09:56:30  helisim_simpleRotor.hpp  type=main  liftCoefTable[]  2 cells changed
+    row 0.85, column 60: 0.6609 -> 0.661
+    row 1, column 50: 0.4614 -> 0.4615
+2026-12-29 09:56:30  helisim_simpleRotor.hpp  type=main  dragCoefTable[]  0 cells changed
+2026-12-29 09:56:31  helisim_simpleRotor.hpp  type=main  sideForceCorrection[]  1 cell changed
+    row 0, column 1: 0 -> -0.0028
+
+2026-12-29 09:56:31  helisim_simpleRotor.hpp sideForceCorrection 0 kt: -0.00280 -> 0.00000, by hand, the author's
+2026-12-29 09:56:32  helisim_simpleRotor.hpp  type=tail  liftCoefTable[]  0 cells changed
+2026-12-29 09:56:32  helisim_simpleRotor.hpp  type=tail  dragCoefTable[]  0 cells changed

@@ -1,0 +1,161 @@
+/////////////////////////////////////////////////////////////////////////////////////////////
+// Rotors - Simple //////////////////////////////////////////////////////////////////////////
+/////////////////////////////////////////////////////////////////////////////////////////////
+
+//Geometry is the UH-60's. Main rotor solved in Core's airframe.py rig: sea level, 15 C,
+//CoM [0.028, 1.787, 0.300]. Disc tilt values are the AH-64D's. Fitted whole on Core's rigid body:
+//Core's python/dev/fits/uh60.txt and uh60_targets.txt.
+//If pedal yaw comes out reversed, flip the tail liftCoefTable signs.
+
+    numSimpleRotors = 2;
+    nrLimits[]         = {0.90, 1.05, 1.10, 1.10};
+    nrLimitsPowerOn[]  = {0.95, 1.01, 1.07, 1.07};    //fn_updateLimits
+    nrLimitsPowerOff[] = {0.90, 1.05, 1.10, 1.10};
+    //Cyclic lift coefficients against collective - {scale at the floor, collective at the floor, collective at full}
+    cyclicFade[]       = {0.5, 0.20, 0.30};
+    //Gross mass the main rotor tables were fitted at - 18,000 lb. Core adjusts lift for weight from it.
+    fitGrossMass       = 8165; //kg
+    //The turn rates, deg/s at full control, the SAS off, at fitGrossMass: pitchRate and rollRate in the main rotor, yawRate, the hover
+    //against the torque, in the tail. The tools tune to them, and a held key asks them, a tap a quarter. A new number needs a refit.
+    //Core writes them to the RPT beside what is typical of the class, pitch / roll / yaw: cargo 10-20 / 20-40 / 20-40,
+    //utility 20-35 / 40-65 / 40-60, light 30-45 / 50-80 / 50-80, attack 35-55+ / 70-110+ / 60-95+.
+    rateClass          = "utility";
+    class SimpleRotors {
+        class SimpleRotor01 {
+            type             = "main";
+            pitchRate        = 80;        //deg/s
+            rollRate         = 80;
+            direction        = "ccw";
+            damageRole       = "mainRotor";
+            numBlades        = 4;
+            pivot[]          = {0.00, 1.81, 1.50};
+            rotation[]       = {-3.00, 0.00, 0.00};   //3 deg forward
+            mastLength       = 0.00;      //m
+            gearRatio        = 80.99;
+            torqueTau        = 0.10;      //s
+
+            bladeRadius      = 8.178;     //m
+            bladeChord       = 0.527;     //m
+            bladeMass        = 107.226;    //kg
+
+            pitchFlapMin     = -10.0;     //deg
+            pitchFlapMid     =   0.0;
+            pitchFlapMax     =  20.0;
+            rollFlapMin      = -10.5;
+            rollFlapMid      =   0.0;
+            rollFlapMax      =   7.0;
+
+            coneAngle        = 7.5;   //deg at full collective - 4.4 in the hover, from the blade's Lock number (8.19)
+            //The cyclic's lift, stick by airspeed: full stick has it turning 80 deg/s in pitch and 80 in roll one second later, SAS off, the same at every
+            //speed - ratefit.py, each side its own number. The author's rates. 2026-12-28, NOT FLOWN
+            pitchLiftCoefTable[] =
+            {
+             {"A/S",      0,     20,     40,     70,     90,    100,    120,    130,    140}
+            ,{-1.00, 0.1327, 0.1366, 0.1504, 0.1736, 0.1488, 0.1678, 0.1642, 0.1977, 0.3290}
+            ,{ 0.00, 0.1177, 0.1175, 0.1419, 0.1620, 0.1488, 0.1630, 0.1526, 0.1420, 0.1355}
+            ,{ 1.00, 0.1177, 0.1175, 0.1419, 0.1620, 0.1694, 0.1630, 0.1526, 0.1420, 0.1355}
+            };
+            rollLiftCoefTable[] =
+            {
+             {"A/S",      0,     20,     40,     70,     90,    100,    120,    130,    140}
+            ,{-1.00, 0.0879, 0.0851, 0.0902, 0.0851, 0.0815, 0.0806, 0.0792, 0.0790, 0.0798}
+            ,{ 0.00, 0.0879, 0.0851, 0.0902, 0.0851, 0.0815, 0.0806, 0.0792, 0.0790, 0.0798}
+            ,{ 1.00, 0.0938, 0.0889, 0.0979, 0.0872, 0.0866, 0.0860, 0.0846, 0.0838, 0.0828}
+            };
+            gndEffValue      = 1.280;   //the hub at the ground, fading to 1.0 one rotor diameter up
+            reacTqScalar     = 1.00;
+            autoTorque       = 0.4064;    //per fpm of descent
+            //Side force to the retreating side, {in-plane airspeed kt, share of the torque on the airframe over the radius} - sidefit.py:
+            //hover 2.4 deg left side low; ball centered 21 / 2.5 / -0.5 deg of sideslip at 40 / 70 / 90 kt and up. Refitted 2026-12-28, NOT FLOWN
+            sideForceCorrection[] =
+            {
+             {  0, 0.25908}
+            ,{ 40, 0.46696}
+            ,{ 70, 0.78741}
+            ,{ 90, 1.05046}
+            ,{100, 1.09068}
+            ,{120, 1.16871}
+            ,{130, 1.19995}
+            ,{140, 1.21105}
+            };
+
+            //Airfoil-style collective shape: lift rises in a straight line to its peak at 0.85, then
+            //falls off; drag bends up through the hover points and climbs past the peak. Sea level,
+            //15 C, OGE: 18,000 lb 0.603 / 81%, 22,000 lb 0.760 / 105%, 23,500 lb 0.818 / 115%.
+            //Each airspeed column (one per power curve point, kt) scales that shape: drag held, bar a
+            //5% fall through ETL, flat to max range (129 kt), so a collective is a torque; lift solved so
+            //18,000 lb flies the power curve. Generated by Core's
+            //python/dev/rotortables.py from python/dev/fits/uh60_targets.txt; 150 kt and up is extrapolated, not fitted.
+            //Refitted 2026-12-28, NOT FLOWN. Full-down
+            //collective falls from the hover's idle torque to 1/36 of it by 60 kt, so power-on autos
+            //overrun the engines.
+            liftCoefTable[] =
+            {
+             {"A/S",      0,     10,     20,     30,     40,     50,     60,     68,     70,     80,     90,    100,    110,    120,    130,    140,    150,    160,    180}
+            ,{0.000, 0.0385, 0.0422, 0.0489, 0.0564, 0.0645, 0.0694, 0.0758, 0.0797, 0.0807, 0.0857, 0.0892, 0.0883, 0.0859, 0.0783, 0.0688, 0.0615, 0.0542, 0.0469, 0.0323}
+            ,{0.850, 0.3632, 0.3983, 0.4611, 0.5324, 0.6084, 0.6546, 0.7150, 0.7518, 0.7613, 0.8085, 0.8414, 0.8330, 0.8100, 0.7390, 0.6487, 0.5798, 0.5110, 0.4421, 0.3043}
+            ,{0.900, 0.3476, 0.3812, 0.4413, 0.5095, 0.5823, 0.6265, 0.6843, 0.7194, 0.7286, 0.7738, 0.8052, 0.7972, 0.7752, 0.7073, 0.6208, 0.5549, 0.4890, 0.4231, 0.2913}
+            ,{0.950, 0.3207, 0.3517, 0.4072, 0.4701, 0.5373, 0.5780, 0.6314, 0.6638, 0.6722, 0.7139, 0.7429, 0.7355, 0.7152, 0.6526, 0.5728, 0.5120, 0.4512, 0.3904, 0.2687}
+            ,{1.000, 0.2782, 0.3051, 0.3532, 0.4078, 0.4661, 0.5014, 0.5477, 0.5759, 0.5831, 0.6193, 0.6445, 0.6381, 0.6205, 0.5661, 0.4969, 0.4442, 0.3914, 0.3386, 0.2331}
+            };
+            dragCoefTable[] =
+            {
+             {"A/S",      0,     10,     20,     30,     40,     50,     60,     68,     70,     80,     90,    100,    110,    120,    130,    140,    150,    160,    180}
+            ,{0.000, 0.0078, 0.0039, 0.0020, 0.0013, 0.0007, 0.0004, 0.0002, 0.0002, 0.0002, 0.0002, 0.0002, 0.0002, 0.0002, 0.0002, 0.0002, 0.0002, 0.0002, 0.0002, 0.0002}
+            ,{0.603, 0.0334, 0.0330, 0.0324, 0.0319, 0.0317, 0.0317, 0.0317, 0.0317, 0.0317, 0.0317, 0.0317, 0.0317, 0.0317, 0.0317, 0.0319, 0.0334, 0.0334, 0.0334, 0.0334}
+            ,{0.760, 0.0439, 0.0434, 0.0427, 0.0420, 0.0417, 0.0417, 0.0417, 0.0417, 0.0417, 0.0417, 0.0417, 0.0417, 0.0417, 0.0417, 0.0419, 0.0439, 0.0439, 0.0439, 0.0439}
+            ,{0.850, 0.0507, 0.0501, 0.0492, 0.0485, 0.0482, 0.0482, 0.0482, 0.0482, 0.0482, 0.0482, 0.0482, 0.0482, 0.0482, 0.0482, 0.0484, 0.0507, 0.0507, 0.0507, 0.0507}
+            ,{0.900, 0.0659, 0.0651, 0.0640, 0.0630, 0.0626, 0.0626, 0.0626, 0.0626, 0.0626, 0.0626, 0.0626, 0.0626, 0.0626, 0.0626, 0.0629, 0.0659, 0.0659, 0.0659, 0.0659}
+            ,{0.950, 0.0912, 0.0902, 0.0886, 0.0873, 0.0867, 0.0867, 0.0867, 0.0867, 0.0867, 0.0867, 0.0867, 0.0867, 0.0867, 0.0867, 0.0871, 0.0912, 0.0912, 0.0912, 0.0912}
+            ,{1.000, 0.1318, 0.1303, 0.1280, 0.1261, 0.1252, 0.1252, 0.1252, 0.1252, 0.1252, 0.1252, 0.1252, 0.1252, 0.1252, 0.1252, 0.1258, 0.1318, 0.1318, 0.1318, 0.1318}
+            };
+        };
+
+        class SimpleRotor02 {
+            type             = "tail";
+            yawRate          = 80;        //deg/s, one second after full pedal
+            direction        = "ccw";
+            damageRole       = "tailRotor";
+            numBlades        = 4;
+            pivot[]          = {0.35, -7.99, 1.77};
+            rotation[]       = {0.00, 70.00, 0.000};
+            mastLength       = 0.00;     //m
+            gearRatio        = 17.57;
+            torqueTau        = 0.10;      //s
+
+            bladeRadius      = 1.676;     //m
+            bladeChord       = 0.247;     //m
+            bladeMass        = 7.018;     //kg
+
+            pitchFlapMin     = 0.0;
+            pitchFlapMid     = 0.0;
+            pitchFlapMax     = 0.0;
+            rollFlapMin      = 0.0;
+            rollFlapMid      = 0.0;
+            rollFlapMax      = 0.0;
+
+            coneAngle        = 0.0;
+            gndEffValue      = 1.0;
+            reacTqScalar     = 1.00;
+            autoTorque       = 0.0;
+
+            //The tail rotor command is the table key: pedal and mixes, -1 / +1 the head's 36.5 / 4.5 deg stops
+            //(ControlMixing). Fitted by tailfit.py at 18,000 lb, sea level, 15 C: the pedal at its stop has an OGE hover turning 80 deg/s against the torque one second later, SAS off, the author, 2026-12-27; zero pedal
+            //cancels the fly torque on the ground, the collective full down; an OGE hover at 18,250 lb is centered on CollectiveToYaw,
+            //neutral again at 90 kt, 0.25 left at 140. Refitted 2026-12-28, NOT FLOWN.
+            liftCoefTable[] =
+            {
+             {"A/S",       0,      10,      20,      30,      40,      50,      60,      70,      80,      90,     100,     110,     120,     130,     140}
+            ,{-1.00,  1.1684,  1.1591,  1.1089,  1.0332,  1.6194,  1.2646,  1.0872,  1.0015,  0.8647,  0.7879,  0.7543,  0.6880,  0.6491,  0.5744,  0.5038}
+            ,{ 0.00,  0.3904,  0.3925,  0.3791,  0.3565,  0.5932,  0.4515,  0.3764,  0.3274,  0.2606,  0.2077,  0.1721,  0.1267,  0.0822,  0.0342, -0.0021}
+            ,{ 1.00, -0.3877, -0.3741, -0.3506, -0.3202, -0.4331, -0.3616, -0.3345, -0.3468, -0.3435, -0.3725, -0.4101, -0.4347, -0.4848, -0.5060, -0.5080}
+            };
+            dragCoefTable[] =
+            {
+             {"A/S",      0,     10,     20,     30,     40,     50,     60,     70,     80,     90,    100,    110,    120,    130,    140}
+            ,{-1.00, 0.0655, 0.0606, 0.0559, 0.0508, 0.0702, 0.0565, 0.0496, 0.0458, 0.0402, 0.0383, 0.0337, 0.0313, 0.0293, 0.0259, 0.0246}
+            ,{ 0.00, 0.0335, 0.0324, 0.0311, 0.0306, 0.0386, 0.0332, 0.0302, 0.0283, 0.0268, 0.0264, 0.0228, 0.0223, 0.0218, 0.0217, 0.0221}
+            ,{ 1.00, 0.0191, 0.0199, 0.0205, 0.0210, 0.0228, 0.0219, 0.0210, 0.0198, 0.0205, 0.0207, 0.0175, 0.0180, 0.0181, 0.0194, 0.0206}
+            };
+        };
+    };

@@ -1,0 +1,119 @@
+998 kg, 0 ft. pitch: 75 deg/s at full stick; roll: 80 deg/s at full stick.
+
+As written:
+   kt | fwd stick (real) | left stick (real)
+    0 | -0.298    (-0.13) | +0.176     (+0.04)
+   20 | -0.162    (     ) | +0.196     (     )
+   40 | -0.214    (     ) | +0.100     (     )
+   70 | -0.199    (     ) | +0.102     (     )
+   90 | -0.196    (     ) | +0.123     (     )
+  100 | -0.103    (+0.39) | +0.114     (+0.17)
+  120 | +0.116    (     ) | +0.107     (     )
+  130 | +0.204    (+0.72) | +0.105     (+0.34)
+  140 | does not trim: it does not balance, with 15 Nm of nose right moment left over
+Turn rate one second after full stick, deg/s, the SAS off, and the net torque that is, inertia x rate / time, N m. Asked: pitch 1552 N m, roll 579 N m:
+   kt | forward | aft | left | right | aft, the collective on the floor |  forward |     aft |    left |   right
+    0 |      75 |  75 |   80 |    80 |                               58 |     1561 |    1553 |     579 |     581
+   20 |      75 |  75 |   80 |    80 |                               55 |     1548 |    1554 |     579 |     579
+   40 |      75 |  75 |   80 |    80 |                               56 |     1552 |    1551 |     580 |     580
+   70 |      75 |  74 |   80 |    81 |                               69 |     1554 |    1535 |     580 |     584
+   90 |      71 |  72 |   80 |    81 |                               18 |     1468 |    1499 |     577 |     587
+  100 |      83 |  78 |   80 |    80 |                               12 |     1721 |    1616 |     576 |     583
+  120 |      81 |  86 |   81 |    80 |                               -2 |     1686 |    1775 |     587 |     583
+  130 |      79 |  87 |   82 |    81 |                               -6 |     1632 |    1805 |     597 |     584
+
+The fit. Solved at 0, 20, 40, 70, 90, 100, 120, 130 kt.
+   140 kt is left out and takes the next slower column: it is past the targets' torque curve, extrapolated.
+
+Pass 1. Turn rate one second after full stick, deg/s, for 75 in pitch, 80 in roll, and the trim it starts from:
+   kt | forward / aft            | left / right             |  coll  | fwd stick | left stick | pedal  |  nose  | torque
+    0 |  75 on 0.0031 /  75 on 0.0271 |  80 on 0.0283 /  80 on 0.0197 |  0.688 |  -0.298   |   +0.176   | -0.599 |  +0.00 |   62.1%
+   20 |  75 on 0.0114 /  75 on 0.0305 |  80 on 0.0288 /  80 on 0.0198 |  0.531 |  -0.162   |   +0.196   | -0.358 |  +0.62 |   48.0%
+   40 |  75 on 0.0515 /  75 on 0.0321 |  80 on 0.0307 /  80 on 0.0333 |  0.376 |  -0.214   |   +0.100   | -0.030 |  -0.48 |   35.0%
+   70 |  75 on 0.4508 /  74 on 0.0401 |  80 on 0.0330 /  81 on 0.0328 |  0.323 |  -0.199   |   +0.102   | +0.121 |  -2.54 |   31.0%
+   90 |  71 on 0.0082 /  72 on 0.0193 |  80 on 0.0342 /  81 on 0.0322 |  0.411 |  -0.196   |   +0.123   | +0.075 |  -4.85 |   38.0%
+  100 |  83 on 0.0656 /  78 on 0.0211 |  80 on 0.0340 /  80 on 0.0313 |  0.486 |  -0.103   |   +0.114   | -0.000 |  -5.46 |   44.1%
+  120 |  81 on 0.0580 /  86 on 0.0020 |  81 on 0.0331 /  80 on 0.0284 |  0.679 |  +0.116   |   +0.107   | -0.164 |  -6.21 |   59.9%
+  130 |  79 on 0.0807 /  87 on 0.0020 |  82 on 0.0330 /  81 on 0.0276 |  0.766 |  +0.204   |   +0.105   | -0.227 |  -6.68 |   71.0%
+Pass 1: the worst miss is +12 deg/s at 130 kt, aft, 61 in all.
+
+Pass 2. Turn rate one second after full stick, deg/s, for 75 in pitch, 80 in roll, and the trim it starts from:
+   kt | forward / aft            | left / right             |  coll  | fwd stick | left stick | pedal  |  nose  | torque
+    0 |  75 on 0.0031 /  75 on 0.0271 |  80 on 0.0283 /  80 on 0.0197 |  0.688 |  -0.298   |   +0.177   | -0.599 |  +0.00 |   62.1%
+   20 |  75 on 0.0114 /  75 on 0.0305 |  80 on 0.0288 /  80 on 0.0198 |  0.531 |  -0.162   |   +0.195   | -0.358 |  +0.63 |   48.0%
+   40 |  75 on 0.0515 /  75 on 0.0321 |  80 on 0.0307 /  80 on 0.0332 |  0.376 |  -0.214   |   +0.101   | -0.030 |  -0.48 |   35.0%
+   70 |  76 on 0.4503 /  74 on 0.0405 |  80 on 0.0329 /  80 on 0.0325 |  0.323 |  -0.198   |   +0.103   | +0.124 |  -2.52 |   31.0%
+   90 |  74 on 0.0087 /  74 on 0.0200 |  80 on 0.0343 /  80 on 0.0318 |  0.411 |  -0.193   |   +0.125   | +0.078 |  -4.82 |   38.0%
+  100 |  55 on 0.0592 /  78 on 0.0203 |  80 on 0.0342 /  80 on 0.0311 |  0.486 |  -0.103   |   +0.114   | +0.001 |  -5.47 |   44.1%
+  120 |  45 on 0.0534 /  84 on 0.0020 |  81 on 0.0327 /  80 on 0.0282 |  0.679 |  +0.117   |   +0.107   | -0.163 |  -6.20 |   59.9%
+  130 |  39 on 0.0767 /  86 on 0.0020 |  81 on 0.0320 /  80 on 0.0274 |  0.765 |  +0.206   |   +0.105   | -0.225 |  -6.65 |   70.9%
+Pass 2: the worst miss is -36 deg/s at 130 kt, forward, 118 in all.
+
+Pass 3. Turn rate one second after full stick, deg/s, for 75 in pitch, 80 in roll, and the trim it starts from:
+   kt | forward / aft            | left / right             |  coll  | fwd stick | left stick | pedal  |  nose  | torque
+    0 |  75 on 0.0031 /  75 on 0.0271 |  80 on 0.0283 /  80 on 0.0196 |  0.688 |  -0.298   |   +0.177   | -0.599 |  +0.00 |   62.1%
+   20 |  75 on 0.0115 /  75 on 0.0305 |  80 on 0.0288 /  80 on 0.0198 |  0.531 |  -0.161   |   +0.195   | -0.358 |  +0.63 |   48.0%
+   40 |  75 on 0.0515 /  75 on 0.0322 |  80 on 0.0307 /  80 on 0.0332 |  0.376 |  -0.213   |   +0.101   | -0.030 |  -0.48 |   35.0%
+   70 |  75 on 0.4468 /  75 on 0.0410 |  80 on 0.0329 /  80 on 0.0324 |  0.323 |  -0.197   |   +0.103   | +0.126 |  -2.51 |   31.0%
+   90 |  74 on 0.0089 /  75 on 0.0205 |  80 on 0.0344 /  80 on 0.0316 |  0.410 |  -0.192   |   +0.125   | +0.080 |  -4.81 |   38.0%
+  100 |  74 on 0.0640 /  77 on 0.0192 |  80 on 0.0343 /  80 on 0.0311 |  0.487 |  -0.105   |   +0.115   | +0.000 |  -5.48 |   44.1%
+  120 |  73 on 0.0573 /  84 on 0.0020 |  80 on 0.0324 /  80 on 0.0282 |  0.679 |  +0.117   |   +0.108   | -0.163 |  -6.20 |   59.9%
+  130 |  75 on 0.0820 /  87 on 0.0020 |  80 on 0.0313 /  80 on 0.0273 |  0.766 |  +0.205   |   +0.106   | -0.225 |  -6.67 |   71.0%
+Pass 3: the worst miss is +12 deg/s at 130 kt, aft, 30 in all.
+Solved on pass 3, but past the rate with nothing left to take off:
+   130 kt, aft: 87 deg/s for 75, +12, on 0.0020, the least it may be. The passes before it: 87, 86
+   120 kt, aft: 84 deg/s for 75, +9, on 0.0020, the least it may be. The passes before it: 86, 84
+
+            pitchLiftCoefTable[] =
+            {
+             {"A/S",      0,     20,     40,     70,     90,    100,    120,    130,    140}
+            ,{-1.00, 0.0271, 0.0305, 0.0322, 0.0410, 0.0205, 0.0192, 0.0020, 0.0020, 0.0020}
+            ,{ 0.00, 0.0031, 0.0115, 0.0322, 0.0410, 0.0089, 0.0192, 0.0020, 0.0020, 0.0020}
+            ,{ 1.00, 0.0031, 0.0115, 0.0515, 0.4468, 0.0089, 0.0640, 0.0573, 0.0820, 0.0820}
+            };
+
+            rollLiftCoefTable[] =
+            {
+             {"A/S",      0,     20,     40,     70,     90,    100,    120,    130,    140}
+            ,{-1.00, 0.0196, 0.0198, 0.0332, 0.0324, 0.0316, 0.0311, 0.0282, 0.0273, 0.0273}
+            ,{ 0.00, 0.0196, 0.0198, 0.0307, 0.0324, 0.0316, 0.0311, 0.0282, 0.0273, 0.0273}
+            ,{ 1.00, 0.0283, 0.0288, 0.0307, 0.0329, 0.0344, 0.0343, 0.0324, 0.0313, 0.0313}
+            };
+helisim_simpleRotor.hpp: pitchLiftCoefTable[] (type main) written, 16 cells changed, logged to D:\bmkhs_oh6a\addons\helisim\logs\refit_2026-12-28\writes.log
+helisim_simpleRotor.hpp: rollLiftCoefTable[] (type main) written, 21 cells changed, logged to D:\bmkhs_oh6a\addons\helisim\logs\refit_2026-12-28\writes.log
+
+Check, the new rows in place:
+   kt | fwd stick (real) | left stick (real)
+    0 | -0.298    (-0.13) | +0.177     (+0.04)
+   20 | -0.161    (     ) | +0.196     (     )
+   40 | -0.213    (     ) | +0.100     (     )
+   70 | -0.196    (     ) | +0.103     (     )
+   90 | -0.192    (     ) | +0.125     (     )
+  100 | -0.105    (+0.39) | +0.115     (+0.17)
+  120 | +0.117    (     ) | +0.108     (     )
+  130 | +0.205    (+0.72) | +0.106     (+0.34)
+  140 | does not trim: it does not balance, with 18 Nm of nose right moment left over
+Turn rate one second after full stick, deg/s, the SAS off, and the net torque that is, inertia x rate / time, N m. Asked: pitch 1552 N m, roll 579 N m:
+   kt | forward | aft | left | right | aft, the collective on the floor |  forward |     aft |    left |   right
+    0 |      75 |  75 |   80 |    80 |                               58 |     1562 |    1553 |     580 |     580
+   20 |      75 |  75 |   80 |    80 |                               55 |     1550 |    1554 |     579 |     579
+   40 |      75 |  75 |   80 |    80 |                               56 |     1553 |    1553 |     580 |     579
+   70 |      75 |  75 |   80 |    80 |                               70 |     1556 |    1548 |     580 |     581
+   90 |      74 |  75 |   80 |    80 |                               20 |     1541 |    1552 |     580 |     580
+  100 |      74 |  77 |   80 |    80 |                               11 |     1528 |    1604 |     579 |     579
+  120 |      73 |  84 |   80 |    80 |                               -2 |     1508 |    1730 |     581 |     580
+  130 |      75 |  87 |   80 |    80 |                               -6 |     1558 |    1803 |     582 |     581
+
+Aft stick with the collective on the floor, deg/s at full stick, as written to now:
+    0 |  58 to  58
+   20 |  55 to  55
+   40 |  56 to  56
+   70 |  69 to  70
+   90 |  18 to  20
+  100 |  12 to  11   LESS
+  120 |  -2 to  -2   LESS
+  130 |  -6 to  -6   LESS
+
+2 PROBLEMS - written as reached:
+  - 120 kt: aft 84 deg/s for 75, its cell at 0.0020, the least it may be
+  - 130 kt: aft 87 deg/s for 75, its cell at 0.0020, the least it may be

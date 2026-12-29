@@ -1,0 +1,79 @@
+998 kg, 0 ft. Full left pedal for 60 deg/s against the torque in the hover: lift -0.3227, the pack had -0.3227. Zero pedal on the ground: -0.0354. The hover needs -0.2080: pedal -0.601.
+Level flight on the targets file's pedalCurve:
+   kt | pedal  | full left  zero       full right
+    0 | -0.601 | -0.3227    -0.0354    +0.2519
+   10 | -0.494 | -0.3267    -0.0497    +0.2272
+   20 | -0.360 | -0.3138    -0.0701    +0.1735
+   30 | -0.188 | -0.2859    -0.0929    +0.1000
+   40 | -0.030 | -0.4758    -0.2387    -0.0015
+   50 | +0.058 | -0.3510    -0.2074    -0.0638
+   60 | +0.080 | -0.4623    -0.2344    -0.0064
+   70 | +0.054 | -0.4953    -0.2471    +0.0011
+   80 | +0.000 | -0.6045    -0.2818    +0.0409
+   90 | -0.061 | -0.7047    -0.3147    +0.0753
+  100 | -0.120 | -0.8091    -0.3848    +0.0396
+  110 | -0.170 | -0.8461    -0.4504    -0.0548
+  120 | -0.212 | -1.0370    -0.6013    -0.1657
+  130 | -0.250 | -1.2236    -0.7482    -0.2727
+  140 | -0.250 | -1.3622    -2.0168    -2.6714
+
+            liftCoefTable[] =
+            {
+             {"A/S",       0,      10,      20,      30,      40,      50,      60,      70,      80,      90,     100,     110,     120,     130,     140}
+            ,{-1.00, -0.3227, -0.3267, -0.3138, -0.2859, -0.4758, -0.3510, -0.4623, -0.4953, -0.6045, -0.7047, -0.8091, -0.8461, -1.0370, -1.2236, -1.3622}
+            ,{ 0.00, -0.0354, -0.0497, -0.0701, -0.0929, -0.2387, -0.2074, -0.2344, -0.2471, -0.2818, -0.3147, -0.3848, -0.4504, -0.6013, -0.7482, -2.0168}
+            ,{ 1.00,  0.2519,  0.2272,  0.1735,  0.1000, -0.0015, -0.0638, -0.0064,  0.0011,  0.0409,  0.0753,  0.0396, -0.0548, -0.1657, -0.2727, -2.6714}
+            };
+
+            dragCoefTable[] =
+            {
+             {"A/S",      0,     10,     20,     30,     40,     50,     60,     70,     80,     90,    100,    110,    120,    130,    140}
+            ,{-1.00, 0.0380, 0.0367, 0.0355, 0.0345, 0.0387, 0.0356, 0.0377, 0.0382, 0.0395, 0.0406, 0.0429, 0.0426, 0.0442, 0.0458, 0.0468}
+            ,{ 0.00, 0.0324, 0.0321, 0.0312, 0.0308, 0.0335, 0.0330, 0.0337, 0.0344, 0.0352, 0.0360, 0.0379, 0.0392, 0.0405, 0.0418, 0.0522}
+            ,{ 1.00, 0.0298, 0.0312, 0.0307, 0.0300, 0.0305, 0.0310, 0.0310, 0.0315, 0.0322, 0.0325, 0.0339, 0.0362, 0.0373, 0.0382, 0.0576}
+            };
+helisim_simpleRotor.hpp: liftCoefTable[] (type tail) written, 11 cells changed, logged to D:\bmkhs_oh6a\addons\helisim\logs\refit_2026-12-28\writes.log
+helisim_simpleRotor.hpp: dragCoefTable[] (type tail) written, 6 cells changed, logged to D:\bmkhs_oh6a\addons\helisim\logs\refit_2026-12-28\writes.log
+
+Check, the new rows in place:
+On the ground, the collective full down, the rotor at operating speed, 998 kg, zero pedal: the main rotor -0.44 kNm, the tail 0.44, -0.000 left over, + nose left.
+   kt | pedal, the curve's | sideslip | torque
+    0 | -0.601   -0.601   |  +0.0    |  62.1% 
+   10 | -0.494   -0.494   |  +0.0    |  56.0% 
+   20 | -0.360   -0.360   |  +0.0    |  48.0% 
+   30 | -0.188   -0.188   |  +0.0    |  39.9% 
+   40 | -0.030   -0.030   | +22.0    |  35.1% 
+   50 | +0.059   +0.058   | +15.8    |  32.1% 
+   60 | +0.080   +0.080   | +12.7    |  31.2% 
+   70 | +0.054   +0.054   | +11.1    |  31.3% 
+   80 | +0.000   +0.000   | +10.8    |  34.7% 
+   90 | -0.061   -0.061   | +10.7    |  39.5% 
+  100 | -0.120   -0.120   | +10.9    |  45.6% 
+  110 | -0.169   -0.170   | +10.6    |  52.4% 
+  120 | -0.212   -0.212   | +10.8    |  63.0% 
+  130 | -0.250   -0.250   | +10.7    |  74.7% 
+  140 | +1.000   -0.250   | +13.1    | 116.1% NO: the pedal is at +1.000 and stops at +1; it does not balance, with 9 N of force to the right, 2 N of forward force, 4 N of force up, 3 Nm of nose up moment, 3 Nm of roll left moment, 7 Nm of nose right moment left over
+  150 | +1.180   -0.250   | +11.9    | 106.1% NO: the pedal is at +1.180 and stops at +1; it does not balance, with 846 N of force to the right, 1298 N of force down, 4603 Nm of nose left moment left over
+  160 | +1.180   -0.250   | +11.4    | 111.0% NO: the pedal is at +1.180 and stops at +1; it does not balance, with 599 N of force to the right, 615 N of aft force, 2342 N of force down, 612 Nm of nose down moment, 3603 Nm of nose left moment left over
+Turn rate one second after full pedal, deg/s, the SAS off:
+   kt | left | right | net torque, N m, inertia x rate / time: left | right. The hover against the torque is asked 60 deg/s, 978 N m
+    0 |   60 |  240  |     978 |    3912
+   10 |   61 |  217  |     999 |    3532
+   20 |   57 |  168  |     937 |    2736
+   30 |   49 |  117  |     803 |    1900
+   40 |    9 |   82  |     154 |    1335
+   50 |   17 |   30  |     272 |     485
+   60 |   -0 |   46  |      -6 |     753
+   70 |   -4 |   46  |     -73 |     756
+   80 |   -9 |   51  |    -150 |     825
+   90 |   -8 |   46  |    -125 |     752
+  100 |   -3 |   50  |     -53 |     816
+  110 |    2 |   21  |      32 |     349
+  120 |    3 |    8  |      50 |     134
+  130 |    3 |    9  |      55 |     140
+Hover, turn rate after the pedal goes to its stop, second by second, deg/s, the SAS off:
+  left  0.0 s 0  0.5 s 36  1.0 s 60  1.5 s 76  2.0 s 85  2.5 s 89  3.0 s 89  3.5 s 89  4.0 s 94  4.5 s 103  5.0 s 111  5.5 s 110  6.0 s 100  6.5 s 90  7.0 s 89  7.5 s 96  8.0 s 106  | nose and bank off trim at the end -7 -2 deg
+  right 0.0 s -0  0.5 s 151  1.0 s 240  1.5 s 240  2.0 s 240  2.5 s 236  3.0 s 221  3.5 s 213  4.0 s 218  4.5 s 227  5.0 s 232  5.5 s 230  6.0 s 229  6.5 s 228  7.0 s 228  7.5 s 232  8.0 s 229  | nose and bank off trim at the end -14 +31 deg
+
+PROBLEMS - written as they are:
+  - 140 kt: full left -1.3622 does not push harder than full right -2.6714, so the pedals work backwards there

@@ -1,0 +1,50 @@
+Max range 115.0 kt
+Hover column (sea level, 15 C, OGE), peak 0.850:
+      998 kg (  2200 lb)  62% at collective 0.689
+     1157 kg (  2550 lb)  76% at collective 0.815
+     1197 kg (  2640 lb)  80% at collective 0.850
+  column  10.0 kt: target  56.0%,  56.0%  (0.1 s)
+  column  20.0 kt: target  48.0%,  48.0%  (0.1 s)
+  column  30.0 kt: target  40.0%,  40.0%  (0.1 s)
+  column  40.0 kt: target  35.0%,  35.0%  (0.1 s)
+  column  50.0 kt: target  32.0%,  32.0%  (0.1 s)
+  column  60.0 kt: target  31.0%,  31.0%  (0.1 s)
+  column  70.0 kt: target  31.0%,  31.0%  (0.1 s)
+  column  80.0 kt: target  34.0%,  34.0%  (0.1 s)
+  column  90.0 kt: target  38.0%,  38.0%  (0.1 s)
+  column 100.0 kt: target  44.0%,  44.0%  (0.2 s)
+  column 110.0 kt: target  50.0%,  50.0%  (0.2 s)
+  column 120.0 kt: target  60.0%,  60.0%  (0.2 s)
+  column 130.0 kt: target  71.0%,  71.0%  (0.2 s)
+columns, pass 0: largest change 0.000000
+
+The tables as written, 998 kg (2200 lb), sea level, 15 C, trim6 (no sideslip below 200 kt, wings level from it):
+    kt   target   rig   coll   pitch
+    0.0   62.0%   62.0%  0.689   +0.9 
+   10.0   56.0%   56.0%  0.621   +1.4 
+   20.0   48.0%   47.9%  0.533   +1.4 
+   30.0   40.0%   40.0%  0.440   +1.1 
+   40.0   35.0%   35.0%  0.380   +0.7 
+   50.0   32.0%   32.0%  0.341   +0.2 
+   60.0   31.0%   31.0%  0.329   -0.4 
+   70.0   31.0%   31.0%  0.328   -1.2 
+   80.0   34.0%   34.0%  0.365   -1.9 
+   90.0   38.0%   38.0%  0.416   -2.4 
+  100.0   44.0%   44.0%  0.491   -2.6 
+  110.0   50.0%   50.0%  0.566   -2.9 
+  120.0   60.0%   60.1%  0.683   -3.2 
+  130.0   71.0%   70.9%  0.764   -3.5 
+  140.0  (extr)   79.6%  0.837   -3.7 
+  150.0  (extr)  116.0%  0.917   -3.9 
+  160.0  (extr)  199.2%  1.000   -4.0 NO
+  FAILED: the extrapolated 160 kt column does not trim: the collective is at +1.000 and stops at +1; it does not balance, with 1 N of force to the left, 11 N of aft force, 14 N of force down, 8 Nm of nose down moment, 5 Nm of nose right moment left over
+  180.0  (extr)  199.2%  1.031   -3.0 NO
+Hovers:
+      998 kg (  2200 lb)  target  62.0%  rig  62.0% at 0.689 
+     1157 kg (  2550 lb)  target  76.0%  rig  75.9% at 0.815 
+     1197 kg (  2640 lb)  target  80.0%  rig  79.9% at 0.847 
+helisim_simpleRotor.hpp: liftCoefTable[] (type main) written, 46 cells changed, logged to D:\bmkhs_oh6a\addons\helisim\logs\refit_2026-12-28\collective_tables\writes.log
+helisim_simpleRotor.hpp: dragCoefTable[] (type main) written, 0 cells changed, logged to D:\bmkhs_oh6a\addons\helisim\logs\refit_2026-12-28\collective_tables\writes.log
+
+1 PROBLEM - these tables are not a good fit:
+  - the extrapolated 160 kt column does not trim: the collective is at +1.000 and stops at +1; it does not balance, with 1 N of force to the left, 11 N of aft force, 14 N of force down, 8 Nm of nose down moment, 5 Nm of nose right moment left over

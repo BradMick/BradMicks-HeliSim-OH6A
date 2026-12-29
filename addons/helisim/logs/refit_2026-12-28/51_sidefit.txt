@@ -1,0 +1,10 @@
+998 kg, 0 ft. Sideslip and bank imposed; the side force share solved.
+   kt | sideslip  bank | share    (pack now) | then trims at: pedal (real)   cyc left (real)   pitch   coll   torque
+    0 |   +0.0    -3.0 |  -0.2597  (-0.2597)  |                -0.601 (-0.600)   +0.177 (+0.04)    +0.00  0.688   62.1% 
+  100 |   +0.1    -2.1 |  -0.6839  (-0.6838)  |                +0.689 (+0.367)   +0.232 (+0.17)    -2.96  0.410   37.9% 
+  130 |   +0.3    -3.0 |  -0.4430  (-0.4113)  |                +1.000 (+0.182)   +0.287 (+0.34)    -4.12  0.665   60.4% NO: the pedal is at +1.000 and stops at +1; it does not balance, with 290 N of force to the right, 253 Nm of nose up moment, 134 Nm of roll right moment, 972 Nm of nose left moment left over
+
+helisim_simpleRotor.hpp: sideForceCorrection[] (type main) written, 2 cells changed, logged to D:\bmkhs_oh6a\addons\helisim\logs\refit_2026-12-28\writes.log
+
+1 PROBLEM - written as reached:
+  - 130 kt does not solve: the pedal is at +1.000 and stops at +1; it does not balance, with 290 N of force to the right, 253 Nm of nose up moment, 134 Nm of roll right moment, 972 Nm of nose left moment left over

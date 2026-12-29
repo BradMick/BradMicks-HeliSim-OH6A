@@ -1,0 +1,9 @@
+2026-12-28 18:20:50  helisim_simpleRotor.hpp  type=main  sideForceCorrection[]  7 cells changed
+    row 0, column 1: 0 -> -0.00017
+    row 40, column 1: 0.40189 -> -0.60072
+    row 70, column 1: 0.2744 -> -0.89558
+    row 90, column 1: 0.37224 -> -0.54372
+    row 100, column 1: 0.42445 -> -0.34823
+    row 120, column 1: 0.61903 -> -0.12748
+    row 130, column 1: 0.63312 -> -0.04995
+2026-12-28 18:20:50  by hand, the author's: sideForceCorrection[] row 0 -> 0.00000
