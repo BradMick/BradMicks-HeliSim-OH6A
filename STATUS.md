@@ -14,13 +14,13 @@ Started 2026-10-26 on HeliSim Core 1.4.0.0. Built from the Bo 105 pack (`E:\bmkh
 
 ## Refitted to 75 / 80 / 45 - FLOWN AND ACCEPTED, 2026-12-29
 
-The user: "very good, it's stable and even across the envelope" (`Arma3_x64_2026-12-29_10-40-31.rpt`, on the DLL, to 113 kt, 70 deg of bank, 2.8 g).
+The user: "very good, it's stable and even across the envelope" (`Arma3_x64_2026-12-29_10-40-31.rpt`, on the DLL and a minute on the SQF, to 113 kt, 70 deg of bank, 2.8 g, collective 0.32 to 0.87).
 The simple rotor of the 09:56 build. It is the baseline: a change is compared with it, one at a time.
 
 The rates are the pack's, `helisim_simpleRotor.hpp`: pitch, roll and yaw, deg/s one second after full control at 2,200 lb. The cyclic's tables go by
 collective and airspeed. Forward flight is 2 to 3 deg of left bank at no sideslip; the hover is left to the physics.
 
-Not done: the pitch and roll key gains are not scaled to these rates.
+Not done: the pitch and roll key gains are not scaled to these rates. Aft stick was weak with the collective down at 10:04 the same day, on this same build, and was not flown again.
 
 ## Auto pedal moves with the collective - FLOWN IN ARMA AND DCS, 2026-12-24
 
